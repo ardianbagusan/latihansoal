@@ -1,0 +1,76 @@
+{
+ "id": "management-trainee",
+ "kind": "simulasi",
+ "order": 4,
+ "title": "Management Trainee",
+ "design": "rancangan-sendiri",
+ "desc": "Lima bagian untuk calon pemimpin, termasuk situasi kerja.",
+ "sections": [
+  {
+   "name": "Numerik",
+   "skill": "numerik",
+   "count": 15,
+   "seconds": 1200,
+   "mix": {
+    "tiu-deret": 4,
+    "tiu-berhitung": 2,
+    "tiu-cerita": 3,
+    "num-tabel": 4,
+    "num-matriks": 2
+   }
+  },
+  {
+   "name": "Verbal",
+   "skill": "verbal",
+   "count": 15,
+   "seconds": 900,
+   "mix": {
+    "ver-sinonim": 3,
+    "ver-antonim": 3,
+    "tiu-analogi": 3,
+    "ver-beda": 2,
+    "ver-kalimat": 2,
+    "ver-bacaan": 2
+   }
+  },
+  {
+   "name": "Logika",
+   "skill": "logika",
+   "count": 15,
+   "seconds": 1200,
+   "mix": {
+    "log-tdd": 5,
+    "tiu-silogisme": 5,
+    "tiu-analitis": 5
+   }
+  },
+  {
+   "name": "Figural",
+   "skill": "figural",
+   "count": 15,
+   "seconds": 900,
+   "mix": {
+    "tiu-figural-serial": 4,
+    "fig-matriks": 4,
+    "tiu-figural-rotasi": 2,
+    "fig-kelompok": 2,
+    "fig-kubus": 2,
+    "fig-potongan": 1
+   }
+  },
+  {
+   "name": "Situasi kerja",
+   "skill": "situasional",
+   "count": 15,
+   "seconds": 1200,
+   "mix": {
+    "sit-kerja": 15
+   }
+  }
+ ],
+ "levels": [
+  2,
+  2,
+  3
+ ]
+}

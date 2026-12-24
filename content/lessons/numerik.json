@@ -1,0 +1,675 @@
+[
+ {
+  "id": "tiu-deret",
+  "sub": "TIU",
+  "title": "Deret Angka & Huruf",
+  "mins": 12,
+  "goal": "Mengenali pola deret secara sistematis: selisih, rasio, bertingkat, lompat, dan rekursif.",
+  "sections": [
+   {
+    "h": "Urutan uji pola (checklist)",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "<b>Selisih</b> antarsuku: konstan? Jika tidak, hitung selisih tingkat 2.",
+       "<b>Rasio</b> (×, ÷) jika suku tumbuh cepat.",
+       "<b>Deret lompat</b>: pisahkan suku ganjil dan genap, terutama jika naik-turun.",
+       "<b>Bilangan khusus</b>: kuadrat, kubik, prima, Fibonacci.",
+       "<b>Rekursif</b>: suku = gabungan suku-suku sebelumnya (a + b, a + b + k, a × b …)."
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Jangan menebak dari satu pasangan suku. Pola harus berlaku untuk <b>semua</b> suku."
+     }
+    ]
+   },
+   {
+    "h": "Contoh pola",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Deret",
+       "Pola",
+       "Berikutnya"
+      ],
+      "rows": [
+       [
+        "2, 3, 7, 16, 32, 57",
+        "Selisih 1², 2², 3², 4², 5²",
+        "57 + 36 = 93"
+       ],
+       [
+        "3, 8, 6, 16, 12, 32, 24",
+        "Ganjil ×2 (3, 6, 12, 24); genap ×2 (8, 16, 32)",
+        "64"
+       ],
+       [
+        "4, 9, 25, 49, 121, 169",
+        "Kuadrat bilangan prima",
+        "17² = 289"
+       ],
+       [
+        "2, 5, 9, 16, 27, 45",
+        "Suku = dua suku sebelumnya + 2",
+        "74"
+       ],
+       [
+        "A, C, F, J, O",
+        "Lompatan +2, +3, +4, +5",
+        "+6 → U"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Deret huruf",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Ubah huruf menjadi angka: A=1 … Z=26. Lalu perlakukan sebagai deret angka. Jika melewati Z, kurangi 26."
+     },
+     {
+      "t": "table",
+      "head": [
+       "A B C D E F G H I J K L M",
+       "N O P Q R S T U V W X Y Z"
+      ],
+      "rows": [
+       [
+        "1 … 13",
+        "14 … 26"
+       ]
+      ]
+     },
+     {
+      "t": "tip",
+      "html": "Hafalkan titik jangkar: E=5, J=10, O=15, T=20, Y=25."
+     }
+    ]
+   },
+   {
+    "h": "Latihan tanpa batas",
+    "blocks": [
+     {
+      "t": "widget",
+      "name": "gen",
+      "cfg": {
+       "kind": "deret",
+       "n": 4
+      }
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "tiu-deret"
+  ]
+ },
+ {
+  "id": "tiu-berhitung",
+  "sub": "TIU",
+  "title": "Berhitung Cepat",
+  "mins": 12,
+  "goal": "Menghitung pecahan, persen, akar, pangkat, dan angka satuan tanpa kalkulator.",
+  "sections": [
+   {
+    "h": "Pecahan ↔ desimal ↔ persen (hafalkan)",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Pecahan",
+       "Desimal",
+       "Persen"
+      ],
+      "rows": [
+       [
+        "1/2",
+        "0,5",
+        "50%"
+       ],
+       [
+        "1/3",
+        "0,333…",
+        "33⅓%"
+       ],
+       [
+        "1/4",
+        "0,25",
+        "25%"
+       ],
+       [
+        "1/5",
+        "0,2",
+        "20%"
+       ],
+       [
+        "1/6",
+        "0,1666…",
+        "16⅔%"
+       ],
+       [
+        "1/7",
+        "0,142857…",
+        "≈14,29%"
+       ],
+       [
+        "1/8",
+        "0,125",
+        "12,5%"
+       ],
+       [
+        "1/9",
+        "0,111…",
+        "11,1%"
+       ],
+       [
+        "1/12",
+        "0,0833…",
+        "8⅓%"
+       ],
+       [
+        "1/16",
+        "0,0625",
+        "6,25%"
+       ]
+      ]
+     },
+     {
+      "t": "tip",
+      "html": "Contoh: 12,5% × 64 = 64 ÷ 8 = 8. Ubah persen “aneh” menjadi pecahan sederhana."
+     }
+    ]
+   },
+   {
+    "h": "Persentase berantai",
+    "blocks": [
+     {
+      "t": "key",
+      "html": "Perubahan berturut-turut <b>dikalikan</b>, bukan dijumlahkan: naik a% lalu turun b% → × (1 + a)(1 − b)."
+     },
+     {
+      "t": "ex",
+      "title": "Contoh terurai",
+      "problem": "Harga naik 20%, turun 20%, lalu naik 25%. Perubahan total?",
+      "steps": [
+       "1,2 × 0,8 = 0,96",
+       "0,96 × 1,25 = 1,2"
+      ],
+      "answer": "<b>Naik 20%</b>. Jebakan: “naik 25%” karena menganggap +20% dan −20% saling menghapus."
+     }
+    ]
+   },
+   {
+    "h": "Akar, pangkat, desimal",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "√0,0144 = 0,12 (jumlah desimal di bawah akar dibagi 2).",
+       "∛0,008 = 0,2 (jumlah desimal dibagi 3).",
+       "a<sup>−n</sup> = 1/a<sup>n</sup>, sehingga (0,5)<sup>−2</sup> = 4.",
+       "a<sup>m</sup> × a<sup>n</sup> = a<sup>m+n</sup>; (a<sup>m</sup>)<sup>n</sup> = a<sup>mn</sup>."
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "(0,5)<sup>−2</sup> bukan 0,25 dan bukan −0,25."
+     }
+    ]
+   },
+   {
+    "h": "Angka satuan (siklus)",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Basis",
+       "Siklus angka satuan",
+       "Periode"
+      ],
+      "rows": [
+       [
+        "2",
+        "2, 4, 8, 6",
+        "4"
+       ],
+       [
+        "3",
+        "3, 9, 7, 1",
+        "4"
+       ],
+       [
+        "4",
+        "4, 6",
+        "2"
+       ],
+       [
+        "7",
+        "7, 9, 3, 1",
+        "4"
+       ],
+       [
+        "8",
+        "8, 4, 2, 6",
+        "4"
+       ],
+       [
+        "9",
+        "9, 1",
+        "2"
+       ],
+       [
+        "0, 1, 5, 6",
+        "tetap",
+        "1"
+       ]
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Contoh terurai",
+      "problem": "Angka satuan 7<sup>2026</sup> + 3<sup>2026</sup>?",
+      "steps": [
+       "2026 mod 4 = 2.",
+       "Posisi ke-2 siklus 7 → 9; siklus 3 → 9.",
+       "9 + 9 = 18."
+      ],
+      "answer": "<b>8</b>."
+     }
+    ]
+   },
+   {
+    "h": "Perbandingan bertingkat",
+    "blocks": [
+     {
+      "t": "ex",
+      "title": "Samakan penghubung",
+      "problem": "a : b = 3 : 4, b : c = 2 : 5. Berapa (a + c) : b?",
+      "steps": [
+       "Samakan b: KPK(4, 2) = 4, sehingga b : c = 4 : 10.",
+       "a : b : c = 3 : 4 : 10.",
+       "(3 + 10) : 4."
+      ],
+      "answer": "<b>13 : 4</b>."
+     },
+     {
+      "t": "widget",
+      "name": "gen",
+      "cfg": {
+       "kind": "hitung",
+       "n": 3
+      }
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "tiu-berhitung"
+  ]
+ },
+ {
+  "id": "tiu-cerita",
+  "sub": "TIU",
+  "title": "Soal Cerita: Kerja, Kecepatan, Peluang, Umur",
+  "mins": 14,
+  "goal": "Mengubah cerita menjadi persamaan dengan pola yang tepat.",
+  "sections": [
+   {
+    "h": "Pekerjaan bersama",
+    "blocks": [
+     {
+      "t": "key",
+      "html": "Kecepatan kerja = 1/waktu. Bersama: 1/a + 1/b. Kerjakan per bagian jika ada yang berhenti di tengah."
+     },
+     {
+      "t": "ex",
+      "title": "Contoh terurai",
+      "problem": "A selesai 12 hari, B 18 hari. Bersama 4 hari, lalu A berhenti. Total waktu?",
+      "steps": [
+       "Bersama: 1/12 + 1/18 = 5/36 per hari.",
+       "4 hari → 20/36 = 5/9.",
+       "Sisa 4/9 oleh B: (4/9) × 18 = 8 hari."
+      ],
+      "answer": "Total <b>12 hari</b>."
+     }
+    ]
+   },
+   {
+    "h": "Kecepatan & rata-rata",
+    "blocks": [
+     {
+      "t": "key",
+      "html": "Jarak sama, kecepatan berbeda → rata-rata <b>harmonik</b>: 2v₁v₂/(v₁ + v₂), <b>bukan</b> (v₁ + v₂)/2."
+     },
+     {
+      "t": "ex",
+      "title": "Contoh terurai",
+      "problem": "Pergi 60 km/jam, pulang 40 km/jam, total 5 jam. Jarak satu arah?",
+      "steps": [
+       "d/60 + d/40 = 5",
+       "(2d + 3d)/120 = 5 → 5d = 600"
+      ],
+      "answer": "<b>d = 120 km</b> (rata-rata 48 km/jam, bukan 50)."
+     }
+    ]
+   },
+   {
+    "h": "Peluang",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "C(n, r) = n! / (r!(n − r)!)",
+       "P(paling sedikit …) = 1 − P(kebalikannya). Sering jauh lebih cepat.",
+       "Ambil sekaligus = kombinasi; urutan penting = permutasi."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Contoh terurai",
+      "problem": "4 merah, 3 putih, 2 hijau; ambil 3 sekaligus. P(paling sedikit dua warna)?",
+      "steps": [
+       "Total C(9,3) = 84.",
+       "Ketiganya sewarna: merah C(4,3) = 4, putih C(3,3) = 1, hijau mustahil.",
+       "1 − 5/84."
+      ],
+      "answer": "<b>79/84</b>."
+     }
+    ]
+   },
+   {
+    "h": "Umur, perbandingan, untung-rugi",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Selisih umur <b>selalu tetap</b>.",
+       "Untung% = (jual − beli)/beli × 100%, dihitung dari harga <b>beli</b>.",
+       "Diskon berturut-turut dikalikan: 20% + 10% → 0,8 × 0,9 = 0,72 (diskon total 28%, bukan 30%).",
+       "Perbandingan senilai: a₁/b₁ = a₂/b₂. Berbalik nilai (pekerja–hari): a₁ × b₁ = a₂ × b₂."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Contoh terurai",
+      "problem": "Ayah : anak = 7 : 2; 10 tahun lagi 9 : 4. Umur ayah saat anak lahir?",
+      "steps": [
+       "(7k + 10)/(2k + 10) = 9/4 → 28k + 40 = 18k + 90 → k = 5.",
+       "Ayah 35, anak 10."
+      ],
+      "answer": "Selisih umur = <b>25 tahun</b>."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "tiu-cerita"
+  ]
+ },
+ {
+  "id": "num-tabel",
+  "sub": null,
+  "title": "Tabel dan Diagram",
+  "mins": 10,
+  "goal": "Membaca data dengan cepat, lalu memilih hitungan yang tepat.",
+  "sections": [
+   {
+    "h": "Baca dulu, hitung kemudian",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Baca <b>pertanyaannya</b> lebih dulu, baru lihat datanya. Kamu jadi tahu angka mana yang perlu dicari.",
+       "Periksa <b>judul dan satuan</b>. “Dalam ribu unit” berarti angka 25 bernilai 25.000 unit.",
+       "Tandai hanya baris dan kolom yang dipakai. Data lain sering ada untuk mengecoh."
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Kebanyakan kesalahan di soal tabel bukan salah hitung, tetapi <b>salah ambil angka</b> atau salah pembagi."
+     }
+    ]
+   },
+   {
+    "h": "Empat hitungan yang paling sering dipakai",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Yang ditanya",
+       "Cara menghitung"
+      ],
+      "rows": [
+       [
+        "Selisih",
+        "nilai besar − nilai kecil"
+       ],
+       [
+        "Persentase perubahan",
+        "(baru − <b>lama</b>) ÷ <b>lama</b> × 100%"
+       ],
+       [
+        "Porsi atau bagian",
+        "bagian ÷ <b>total</b> × 100%"
+       ],
+       [
+        "Rata-rata",
+        "jumlah semua nilai ÷ banyaknya nilai"
+       ]
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "Pada persentase perubahan, pembaginya selalu nilai <b>lama</b> (nilai awal), bukan nilai baru."
+     }
+    ]
+   },
+   {
+    "h": "Contoh terurai",
+    "blocks": [
+     {
+      "t": "ex",
+      "title": "Persentase perubahan",
+      "problem": "Penjualan naik dari 80 unit menjadi 100 unit. Berapa persen kenaikannya?",
+      "steps": [
+       "Selisih: 100 − 80 = 20.",
+       "Pembagi adalah nilai lama, yaitu 80.",
+       "20 ÷ 80 = 0,25."
+      ],
+      "answer": "<b>25%</b>. Jebakan: 20% (dibagi 100)."
+     },
+     {
+      "t": "ex",
+      "title": "Pertumbuhan terbesar",
+      "problem": "Cabang P naik dari 40 ke 60 unit. Cabang Q naik dari 90 ke 120 unit. Cabang mana yang persentase kenaikannya lebih besar?",
+      "steps": [
+       "P: 20 ÷ 40 = 50%.",
+       "Q: 30 ÷ 90 = 33,3%.",
+       "Tambahan unit Q lebih banyak, tetapi persentasenya lebih kecil."
+      ],
+      "answer": "<b>Cabang P</b>."
+     },
+     {
+      "t": "tip",
+      "html": "Tidak perlu selalu menghitung sampai tepat. Kalau pilihan jawabannya berjauhan, perkiraan sudah cukup."
+     }
+    ]
+   },
+   {
+    "h": "Latihan tanpa batas",
+    "blocks": [
+     {
+      "t": "widget",
+      "name": "gen",
+      "cfg": {
+       "kind": "num-tabel",
+       "n": 3
+      }
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "num-tabel"
+  ]
+ },
+ {
+  "id": "num-matriks",
+  "sub": null,
+  "title": "Matriks Angka",
+  "mins": 8,
+  "goal": "Menemukan aturan yang menghubungkan angka dalam kotak 3×3.",
+  "sections": [
+   {
+    "h": "Cara mencari aturannya",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Mulai dari <b>baris yang lengkap</b>. Bagaimana angka ketiga didapat dari dua angka sebelumnya?",
+       "Coba dari yang sederhana: tambah, kurang, kali. Lalu coba kali-tambah, misalnya a × b + 1.",
+       "<b>Uji di baris kedua.</b> Aturan yang benar harus cocok di semua baris lengkap.",
+       "Kalau baris tidak menghasilkan apa-apa, coba baca ke bawah per kolom."
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "Satu baris saja tidak cukup. Baris 2, 4, 8 bisa berarti “2 × 4” atau “2 + 4 + 2”. Baris kedua yang menentukan."
+     }
+    ]
+   },
+   {
+    "h": "Contoh terurai",
+    "blocks": [
+     {
+      "t": "ex",
+      "title": "Aturan satu langkah",
+      "problem": "<table class=\"nm\"><tbody><tr><td>3</td><td>5</td><td>8</td></tr><tr><td>6</td><td>2</td><td>8</td></tr><tr><td>4</td><td>7</td><td>?</td></tr></tbody></table>",
+      "steps": [
+       "Baris 1: 3 + 5 = 8.",
+       "Baris 2: 6 + 2 = 8. Cocok.",
+       "Baris 3: 4 + 7."
+      ],
+      "answer": "<b>11</b>."
+     },
+     {
+      "t": "ex",
+      "title": "Aturan dua langkah",
+      "problem": "<table class=\"nm\"><tbody><tr><td>2</td><td>4</td><td>9</td></tr><tr><td>3</td><td>5</td><td>16</td></tr><tr><td>6</td><td>2</td><td>?</td></tr></tbody></table>",
+      "steps": [
+       "Tambah tidak cocok (2 + 4 = 6). Kali hampir cocok: 2 × 4 = 8, kurang 1.",
+       "Coba a × b + 1 di baris 2: 3 × 5 + 1 = 16. Cocok.",
+       "Baris 3: 6 × 2 + 1."
+      ],
+      "answer": "<b>13</b>."
+     },
+     {
+      "t": "tip",
+      "html": "Kalau hasil kali “hampir” cocok, lihat selisihnya. Selisih yang sama di dua baris adalah petunjuk."
+     }
+    ]
+   },
+   {
+    "h": "Latihan tanpa batas",
+    "blocks": [
+     {
+      "t": "widget",
+      "name": "gen",
+      "cfg": {
+       "kind": "num-matriks",
+       "n": 3
+      }
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "num-matriks"
+  ]
+ },
+ {
+  "id": "tiu-pk",
+  "sub": "TIU",
+  "title": "Perbandingan Kuantitatif",
+  "mins": 8,
+  "goal": "Membandingkan P dan Q dengan memperhitungkan semua kemungkinan nilai.",
+  "sections": [
+   {
+    "h": "Format opsi baku",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "A. P > Q",
+       "B. P < Q",
+       "C. P = Q",
+       "D. P = 2Q",
+       "E. Hubungan P dan Q tidak dapat ditentukan"
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Pilih E hanya jika hubungan P–Q <b>berubah</b> untuk nilai yang berbeda. Jika semua kemungkinan menghasilkan hubungan yang sama, jawabannya bukan E."
+     }
+    ]
+   },
+   {
+    "h": "Jebakan klasik",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Kasus",
+       "Jebakan"
+      ],
+      "rows": [
+       [
+        "x² = 49",
+        "x bisa 7 <b>atau −7</b>."
+       ],
+       [
+        "5/7 vs 0,714",
+        "5/7 = 0,714285…, sedikit lebih besar."
+       ],
+       [
+        "a + b tetap, ab maksimum",
+        "Maksimum saat a = b; jika disyaratkan a ≠ b, maksimum turun."
+       ],
+       [
+        "x bilangan bulat vs real",
+        "Bulat membatasi kemungkinan; real tidak."
+       ],
+       [
+        "Pecahan dengan x negatif",
+        "Mengalikan dengan bilangan negatif membalik tanda pertidaksamaan."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Contoh terurai",
+    "blocks": [
+     {
+      "t": "ex",
+      "title": "Uji dua kasus ekstrem",
+      "problem": "a, b bilangan bulat positif berbeda, a + b = 10. P = ab, Q = 25.",
+      "steps": [
+       "Pasangan sah: (1,9), (2,8), (3,7), (4,6) dan kebalikannya; (5,5) dilarang.",
+       "Hasil kali: 9, 16, 21, 24, semuanya < 25."
+      ],
+      "answer": "<b>P < Q</b>."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "tiu-pk"
+  ]
+ }
+]

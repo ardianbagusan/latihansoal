@@ -1,0 +1,332 @@
+[
+ {
+  "id": "tiu-030",
+  "skill": "tiu-figural-serial",
+  "sub": "TIU",
+  "cat": "Serial",
+  "q": "Tentukan gambar berikutnya dari serial berikut:<div class='figrow'><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"18\" cy=\"18\" r=\"8\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"50.0\" y1=\"38\" x2=\"50.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/></svg><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"82\" cy=\"18\" r=\"8\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"46.5\" y1=\"38\" x2=\"46.5\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"53.5\" y1=\"38\" x2=\"53.5\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/></svg><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"82\" cy=\"82\" r=\"8\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"43.0\" y1=\"38\" x2=\"43.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"50.0\" y1=\"38\" x2=\"50.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"57.0\" y1=\"38\" x2=\"57.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/></svg><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"18\" cy=\"82\" r=\"8\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"39.5\" y1=\"38\" x2=\"39.5\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"46.5\" y1=\"38\" x2=\"46.5\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"53.5\" y1=\"38\" x2=\"53.5\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"60.5\" y1=\"38\" x2=\"60.5\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/></svg><span class='qmark'>?</span></div>",
+  "opts": [
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"18\" cy=\"18\" r=\"8\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"36.0\" y1=\"38\" x2=\"36.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"43.0\" y1=\"38\" x2=\"43.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"50.0\" y1=\"38\" x2=\"50.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"57.0\" y1=\"38\" x2=\"57.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"64.0\" y1=\"38\" x2=\"64.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/></svg>",
+    "n": "Lingkaran kembali ke kiri atas (gerak searah jarum jam) dan jumlah garis menjadi 5."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"18\" cy=\"18\" r=\"8\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"39.5\" y1=\"38\" x2=\"39.5\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"46.5\" y1=\"38\" x2=\"46.5\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"53.5\" y1=\"38\" x2=\"53.5\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"60.5\" y1=\"38\" x2=\"60.5\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/></svg>",
+    "n": "Posisi lingkaran benar, tetapi jumlah garis tidak bertambah."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"18\" cy=\"82\" r=\"8\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"36.0\" y1=\"38\" x2=\"36.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"43.0\" y1=\"38\" x2=\"43.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"50.0\" y1=\"38\" x2=\"50.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"57.0\" y1=\"38\" x2=\"57.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"64.0\" y1=\"38\" x2=\"64.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/></svg>",
+    "n": "Lingkaran tidak berpindah dari posisi terakhir."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"82\" cy=\"82\" r=\"8\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"36.0\" y1=\"38\" x2=\"36.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"43.0\" y1=\"38\" x2=\"43.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"50.0\" y1=\"38\" x2=\"50.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"57.0\" y1=\"38\" x2=\"57.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"64.0\" y1=\"38\" x2=\"64.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/></svg>",
+    "n": "Lingkaran di kanan bawah: jebakan pola “bolak-balik”."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"82\" cy=\"18\" r=\"8\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"36.0\" y1=\"38\" x2=\"36.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"43.0\" y1=\"38\" x2=\"43.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"50.0\" y1=\"38\" x2=\"50.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"57.0\" y1=\"38\" x2=\"57.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/><line x1=\"64.0\" y1=\"38\" x2=\"64.0\" y2=\"62\" stroke=\"#111\" stroke-width=\"3\"/></svg>",
+    "n": "Lingkaran bergerak 2 langkah, bukan 1."
+   }
+  ],
+  "key": 0,
+  "exp": "Ada dua aturan yang berjalan <b>bersamaan</b>: (1) lingkaran berpindah satu sudut searah jarum jam (kiri atas → kanan atas → kanan bawah → kiri bawah → kiri atas); (2) jumlah garis vertikal bertambah 1. Gambar ke-5: lingkaran di kiri atas dengan 5 garis.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tiu-031",
+  "skill": "tiu-figural-serial",
+  "sub": "TIU",
+  "cat": "Serial",
+  "q": "Tentukan gambar berikutnya:<div class='figrow'><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,20.0 75.98,65.0 24.02,65.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,20.0 80.0,50.0 50.0,80.0 20.0,50.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,20.0 78.53,40.73 67.63,74.27 32.37,74.27 21.47,40.73\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,20.0 75.98,35.0 75.98,65.0 50.0,80.0 24.02,65.0 24.02,35.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg><span class='qmark'>?</span></div>",
+  "opts": [
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,20.0 78.53,40.73 67.63,74.27 32.37,74.27 21.47,40.73\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+    "n": "Mengulang pola dari awal."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,20.0 71.21,28.79 80.0,50.0 71.21,71.21 50.0,80.0 28.79,71.21 20.0,50.0 28.79,28.79\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+    "n": "Jumlah sisi melompat 2."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,20.0 73.45,31.3 79.25,56.68 63.02,77.03 36.98,77.03 20.75,56.68 26.55,31.3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+    "n": "Segi-7 (jumlah sisi +1) dan hitam (warna berselang)."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,20.0 75.98,35.0 75.98,65.0 50.0,80.0 24.02,65.0 24.02,35.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+    "n": "Jumlah sisi tidak bertambah."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,20.0 73.45,31.3 79.25,56.68 63.02,77.03 36.98,77.03 20.75,56.68 26.55,31.3\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+    "n": "Jumlah sisi benar, tetapi warna tidak berselang."
+   }
+  ],
+  "key": 2,
+  "exp": "Aturan 1: jumlah sisi 3, 4, 5, 6 → <b>7</b>. Aturan 2: warna hitam–putih berselang → <b>hitam</b>. Hitung sisi dengan teliti: segi-7 dan segi-8 tampak mirip pada ukuran kecil.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tiu-032",
+  "skill": "tiu-figural-rotasi",
+  "sub": "TIU",
+  "cat": "Analogi",
+  "q": "Gambar 1 berhubungan dengan gambar 2. Hubungan yang sama berlaku antara gambar 3 dan gambar …<div class='figrow'><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"30,18 30,82 40,82 40,56 74,44 40,32 40,18\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"24\" cy=\"24\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/></svg><span class='rel'>:</span><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"82.0,30.0 18.0,30.0 18.0,40.0 44.0,40.0 56.0,74.0 68.0,40.0 82.0,40.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"76.0\" cy=\"24.0\" r=\"5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg><span class='rel'>=</span><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"30,16 46,16 46,60 78,60 78,80 30,80\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/></svg><span class='rel'>:</span><span class='qmark'>?</span></div>",
+  "opts": [
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"70,16 54,16 54,60 22,60 22,80 70,80\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"62\" cy=\"26\" r=\"5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Dicerminkan, bukan diputar."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"16.0,70.0 16.0,54.0 60.0,54.0 60.0,22.0 80.0,22.0 80.0,70.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"26.0\" cy=\"62.0\" r=\"5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Diputar 90° <i>berlawanan</i> arah jarum jam."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"70.0,84.0 54.0,84.0 54.0,40.0 22.0,40.0 22.0,20.0 70.0,20.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"62.0\" cy=\"74.0\" r=\"5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Diputar 180°."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"84.0,30.0 84.0,46.0 40.0,46.0 40.0,78.0 20.0,78.0 20.0,30.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"74.0\" cy=\"38.0\" r=\"5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Diputar 90° searah jarum jam dan warnanya dibalik."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"84.0,30.0 84.0,46.0 40.0,46.0 40.0,78.0 20.0,78.0 20.0,30.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"74.0\" cy=\"38.0\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Rotasi benar, tetapi warna tidak dibalik."
+   }
+  ],
+  "key": 3,
+  "exp": "Transformasi 1 → 2: <b>rotasi 90° searah jarum jam</b> (tiang bendera yang tegak menjadi mendatar dengan bendera mengarah ke bawah) <b>dan pembalikan warna</b> (hitam ↔ putih, titik ikut berbalik). Terapkan keduanya pada gambar 3. Gunakan titik kecil sebagai penanda orientasi untuk membedakan rotasi dari pencerminan.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tiu-033",
+  "skill": "tiu-figural-rotasi",
+  "sub": "TIU",
+  "cat": "Analogi",
+  "q": "Gambar 1 : gambar 2 = gambar 3 : …<div class='figrow'><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"20,20 80,20 80,36 40,36 40,78 20,78\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"45.5\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"54.5\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg><span class='rel'>:</span><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"80,20 20,20 20,36 60,36 60,78 80,78\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"41.0\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"50.0\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"59.0\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg><span class='rel'>=</span><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"22,18 78,50 22,78 22,60 50,50 22,36\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"36.5\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"45.5\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"54.5\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"63.5\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg><span class='rel'>:</span><span class='qmark'>?</span></div>",
+  "opts": [
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"82.0,22.0 50.0,78.0 22.0,22.0 40.0,22.0 50.0,50.0 64.0,22.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"32.0\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"41.0\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"50.0\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"59.0\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"68.0\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Diputar 90°, bukan dicerminkan."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"78,18 22,50 78,78 78,60 50,50 78,36\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"36.5\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"45.5\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"54.5\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"63.5\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Cermin benar, tetapi jumlah titik tidak bertambah."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"22,18 78,50 22,78 22,60 50,50 22,36\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"32.0\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"41.0\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"50.0\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"59.0\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"68.0\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Titik benar, tetapi bentuk tidak dicerminkan."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"78,18 22,50 78,78 78,60 50,50 78,36\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"32.0\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"41.0\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"50.0\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"59.0\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"68.0\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Dicerminkan kiri–kanan dan titik bertambah satu (4 → 5)."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"78,18 22,50 78,78 78,60 50,50 78,36\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"27.5\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"36.5\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"45.5\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"54.5\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"63.5\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"72.5\" cy=\"92\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Titik bertambah dua."
+   }
+  ],
+  "key": 3,
+  "exp": "Transformasi 1 → 2: <b>pencerminan kiri–kanan</b> (bagian mendatar pindah sisi) dan <b>jumlah titik +1</b> (2 → 3). Terapkan pada gambar 3: cerminkan bentuk panah dan ubah 4 titik menjadi 5. Opsi rotasi 90° adalah jebakan karena sekilas bentuknya juga “berbalik arah”.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tiu-034",
+  "skill": "tiu-figural-rotasi",
+  "sub": "TIU",
+  "cat": "Ketidaksamaan",
+  "q": "Manakah gambar yang <b>berbeda</b> dari yang lain?",
+  "opts": [
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"82.0,30.0 18.0,30.0 18.0,40.0 44.0,40.0 56.0,74.0 68.0,40.0 82.0,40.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"76.0\" cy=\"24.0\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Rotasi 90° dari posisi dasar."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"30,18 30,82 40,82 40,56 74,44 40,32 40,18\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"24\" cy=\"24\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Posisi dasar."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"82.0,70.0 18.0,70.0 18.0,60.0 44.0,60.0 56.0,26.0 68.0,60.0 82.0,60.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"76.0\" cy=\"76.0\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Ini bayangan cermin (dicerminkan lalu diputar). Bentuk ini tidak bisa diperoleh dari bentuk lain hanya dengan rotasi."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"18.0,70.0 82.0,70.0 82.0,60.0 56.0,60.0 44.0,26.0 32.0,60.0 18.0,60.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"24.0\" cy=\"76.0\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Rotasi 270°."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"70.0,82.0 70.0,18.0 60.0,18.0 60.0,44.0 26.0,56.0 60.0,68.0 60.0,82.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"76.0\" cy=\"76.0\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Rotasi 180°."
+   }
+  ],
+  "key": 2,
+  "exp": "Empat gambar adalah <b>rotasi</b> dari satu bentuk yang sama. Satu gambar adalah <b>bayangan cermin</b>. Cara cepat: lihat posisi titik putih relatif terhadap arah bendera. Pada bentuk asli, jika bendera menunjuk “ke depan”, titik berada di sisi kiri tiang; pada bentuk cermin, titik berada di sisi kanan. Rotasi tidak pernah mengubah sisi ini.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tiu-035",
+  "skill": "tiu-figural-serial",
+  "sub": "TIU",
+  "cat": "Ketidaksamaan",
+  "q": "Manakah gambar yang <b>tidak</b> mengikuti aturan yang sama dengan gambar lainnya?",
+  "opts": [
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,18.0 76.0,44.0 50.0,70.0 24.0,44.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"36.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"45.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"54.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"63.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "4 + 4 = 8."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,18.0 74.73,35.97 65.28,65.03 34.72,65.03 25.27,35.97\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"41.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"50.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"59.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "5 + 3 = 8."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,18.0 72.52,57.0 27.48,57.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"32.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"41.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"50.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"59.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"68.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "3 + 5 = 8."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,18.0 72.52,31.0 72.52,57.0 50.0,70.0 27.48,57.0 27.48,31.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"45.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"54.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "6 + 2 = 8."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,18.0 70.33,27.79 75.35,49.79 61.28,67.43 38.72,67.43 24.65,49.79 29.67,27.79\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"45.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"54.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "7 sisi + 2 titik = 9; gambar lain berjumlah 8."
+   }
+  ],
+  "key": 4,
+  "exp": "Aturan tersembunyi: <b>jumlah sisi bangun + jumlah titik = 8</b>. Segi-7 dengan 2 titik berjumlah 9. Jebakan: peserta sering mencari pola “titik berkurang satu” lalu bingung karena ada dua gambar bertitik 2. Pembeda sebenarnya adalah jumlah totalnya.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tiu-049",
+  "skill": "tiu-figural-rotasi",
+  "sub": "TIU",
+  "cat": "Analogi",
+  "q": "Gambar 1 : gambar 2 = gambar 3 : …<div class='figrow'><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"30,18 30,82 40,82 40,56 74,44 40,32 40,18\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"24\" cy=\"24\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/></svg><span class='rel'>:</span><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"18.0,70.0 82.0,70.0 82.0,60.0 56.0,60.0 44.0,26.0 32.0,60.0 18.0,60.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"24.0\" cy=\"76.0\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/></svg><span class='rel'>=</span><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"16,42 58,42 58,26 86,50 58,74 58,58 34,58 34,74 16,74\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"26\" cy=\"50\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/></svg><span class='rel'>:</span><span class='qmark'>?</span></div>",
+  "opts": [
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"16,58 58,58 58,74 86,50 58,26 58,42 34,42 34,26 16,26\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"26\" cy=\"50\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Dicerminkan atas–bawah."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"84.0,58.0 42.0,58.0 42.0,74.0 14.0,50.0 42.0,26.0 42.0,42.0 66.0,42.0 66.0,26.0 84.0,26.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"74.0\" cy=\"50.0\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Rotasi 180°."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"42.0,84.0 42.0,42.0 26.0,42.0 50.0,14.0 74.0,42.0 58.0,42.0 58.0,66.0 74.0,66.0 74.0,84.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"50.0\" cy=\"74.0\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Rotasi 90° berlawanan arah jarum jam."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"42.0,84.0 42.0,42.0 26.0,42.0 50.0,14.0 74.0,42.0 58.0,42.0 58.0,66.0 74.0,66.0 74.0,84.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"50.0\" cy=\"74.0\" r=\"5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Rotasi benar, tetapi warna dibalik (tidak ada inversi pada gambar 1 → 2)."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"58.0,16.0 58.0,58.0 74.0,58.0 50.0,86.0 26.0,58.0 42.0,58.0 42.0,34.0 26.0,34.0 26.0,16.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"50.0\" cy=\"26.0\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Searah jarum jam."
+   }
+  ],
+  "key": 2,
+  "exp": "Bendera menunjuk ke kanan, lalu ke <b>atas</b>, sehingga rotasinya 90° <b>berlawanan</b> jarum jam tanpa perubahan warna. Terapkan pada panah: yang menunjuk ke kanan menjadi menunjuk ke atas, dengan titik penanda ikut berputar.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tiu-050",
+  "skill": "tiu-figural-rotasi",
+  "sub": "TIU",
+  "cat": "Ketidaksamaan",
+  "q": "Manakah gambar yang <b>berbeda</b> dari yang lain?",
+  "opts": [
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"16.0,70.0 16.0,54.0 60.0,54.0 60.0,22.0 80.0,22.0 80.0,70.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"26.0\" cy=\"62.0\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Rotasi 270°."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"30.0,84.0 46.0,84.0 46.0,40.0 78.0,40.0 78.0,20.0 30.0,20.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"38.0\" cy=\"74.0\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Bayangan cermin yang diputar, tidak bisa didapat hanya dengan rotasi."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"30,16 46,16 46,60 78,60 78,80 30,80\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Posisi dasar."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"84.0,30.0 84.0,46.0 40.0,46.0 40.0,78.0 20.0,78.0 20.0,30.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"74.0\" cy=\"38.0\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Rotasi 90°."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"70.0,84.0 54.0,84.0 54.0,40.0 22.0,40.0 22.0,20.0 70.0,20.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"62.0\" cy=\"74.0\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Rotasi 180°."
+   }
+  ],
+  "key": 1,
+  "exp": "Empat gambar adalah rotasi bentuk “L” yang sama; satu adalah bayangan cerminnya. Lacak titik putih: pada bentuk asli titik berada di batang tegak dan kaki “L” mengarah searah jarum jam dari batang. Pada bentuk cermin arahnya terbalik.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tiu-051",
+  "skill": "tiu-figural-serial",
+  "sub": "TIU",
+  "cat": "Serial",
+  "q": "Tentukan gambar berikutnya:<div class='figrow'><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"16,42 58,42 58,26 86,50 58,74 58,58 34,58 34,74 16,74\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"26\" cy=\"50\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"50.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"58.0,16.0 58.0,58.0 74.0,58.0 50.0,86.0 26.0,58.0 42.0,58.0 42.0,34.0 26.0,34.0 26.0,16.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"50.0\" cy=\"26.0\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"45.5\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"54.5\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"84.0,58.0 42.0,58.0 42.0,74.0 14.0,50.0 42.0,26.0 42.0,42.0 66.0,42.0 66.0,26.0 84.0,26.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"74.0\" cy=\"50.0\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"41.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"50.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"59.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"42.0,84.0 42.0,42.0 26.0,42.0 50.0,14.0 74.0,42.0 58.0,42.0 58.0,66.0 74.0,66.0 74.0,84.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"50.0\" cy=\"74.0\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"36.5\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"45.5\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"54.5\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"63.5\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg><span class='qmark'>?</span></div>",
+  "opts": [
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"58.0,16.0 58.0,58.0 74.0,58.0 50.0,86.0 26.0,58.0 42.0,58.0 42.0,34.0 26.0,34.0 26.0,16.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"50.0\" cy=\"26.0\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"32.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"41.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"50.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"59.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"68.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Rotasi berlebih."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"16,42 58,42 58,26 86,50 58,74 58,58 34,58 34,74 16,74\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"26\" cy=\"50\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"32.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"41.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"50.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"59.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"68.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Kembali menunjuk ke kanan (4 × 90°) dan titik bawah menjadi 5."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"42.0,84.0 42.0,42.0 26.0,42.0 50.0,14.0 74.0,42.0 58.0,42.0 58.0,66.0 74.0,66.0 74.0,84.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"50.0\" cy=\"74.0\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"32.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"41.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"50.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"59.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"68.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Tidak berputar."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"16,42 58,42 58,26 86,50 58,74 58,58 34,58 34,74 16,74\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"26\" cy=\"50\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"36.5\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"45.5\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"54.5\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"63.5\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Titik tidak bertambah."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"84,42 42,42 42,26 14,50 42,74 42,58 66,58 66,74 84,74\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"74\" cy=\"50\" r=\"5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"32.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"41.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"50.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"59.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"68.0\" cy=\"93\" r=\"2.6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Dicerminkan, bukan diputar."
+   }
+  ],
+  "key": 1,
+  "exp": "Aturan 1: panah berputar 90° searah jarum jam setiap langkah (kanan → bawah → kiri → atas → kanan). Aturan 2: jumlah titik di bawah bertambah 1.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tiu-052",
+  "skill": "tiu-figural-serial",
+  "sub": "TIU",
+  "cat": "Serial",
+  "q": "Tentukan gambar berikutnya:<div class='figrow'><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,18.0 68.38,25.62 76.0,44.0 68.38,62.38 50.0,70.0 31.62,62.38 24.0,44.0 31.62,25.62\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"50.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,18.0 70.33,27.79 75.35,49.79 61.28,67.43 38.72,67.43 24.65,49.79 29.67,27.79\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"45.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"54.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,18.0 72.52,31.0 72.52,57.0 50.0,70.0 27.48,57.0 27.48,31.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"41.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"50.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"59.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,18.0 74.73,35.97 65.28,65.03 34.72,65.03 25.27,35.97\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"36.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"45.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"54.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"63.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg><span class='qmark'>?</span></div>",
+  "opts": [
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,18.0 74.73,35.97 65.28,65.03 34.72,65.03 25.27,35.97\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"32.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"41.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"50.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"59.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"68.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Sisi tidak berkurang."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,18.0 72.52,57.0 27.48,57.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"32.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"41.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"50.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"59.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"68.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Sisi turun 2."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,18.0 76.0,44.0 50.0,70.0 24.0,44.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"36.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"45.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"54.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"63.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Titik tidak bertambah."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,18.0 76.0,44.0 50.0,70.0 24.0,44.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"32.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"41.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"50.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"59.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"68.0\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Sisi −1 (menjadi 4) dan titik +1 (menjadi 5); jumlah tetap 9."
+   },
+   {
+    "t": "<svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,18.0 76.0,44.0 50.0,70.0 24.0,44.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"27.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"36.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"45.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"54.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"63.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"72.5\" cy=\"88\" r=\"3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+    "n": "Titik naik 2."
+   }
+  ],
+  "key": 3,
+  "exp": "Dua aturan berjalan bersamaan: jumlah sisi berkurang 1 (8 → 7 → 6 → 5 → <b>4</b>) dan jumlah titik bertambah 1 (1 → 2 → 3 → 4 → <b>5</b>). Pemeriksa cepat: sisi + titik selalu 9.",
+  "origin": "asli",
+  "author": "skd-lab"
+ }
+]

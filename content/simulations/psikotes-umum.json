@@ -1,0 +1,75 @@
+{
+ "id": "psikotes-umum",
+ "kind": "simulasi",
+ "order": 2,
+ "title": "Psikotes Umum",
+ "design": "rancangan-sendiri",
+ "desc": "Gabungan yang sering dipakai untuk seleksi staf: kata, angka, gambar, ingatan, ketelitian, dan kepribadian.",
+ "sections": [
+  {
+   "name": "Verbal",
+   "skill": "verbal",
+   "count": 15,
+   "seconds": 600,
+   "mix": {
+    "ver-sinonim": 3,
+    "ver-antonim": 3,
+    "tiu-analogi": 3,
+    "ver-beda": 2,
+    "ver-kalimat": 2,
+    "ver-bacaan": 2
+   }
+  },
+  {
+   "name": "Numerik",
+   "skill": "numerik",
+   "count": 15,
+   "seconds": 900,
+   "mix": {
+    "tiu-deret": 4,
+    "tiu-berhitung": 2,
+    "tiu-cerita": 3,
+    "num-tabel": 4,
+    "num-matriks": 2
+   }
+  },
+  {
+   "name": "Figural",
+   "skill": "figural",
+   "count": 15,
+   "seconds": 720,
+   "mix": {
+    "tiu-figural-serial": 4,
+    "fig-matriks": 4,
+    "tiu-figural-rotasi": 2,
+    "fig-kelompok": 2,
+    "fig-kubus": 2,
+    "fig-potongan": 1
+   }
+  },
+  {
+   "name": "Memori",
+   "skill": "memori",
+   "type": "memori",
+   "sets": [
+    "mem-tabel"
+   ],
+   "perSet": 5,
+   "study": 60,
+   "seconds": 120
+  },
+  {
+   "name": "Penjumlahan kolom",
+   "skill": "ketelitian",
+   "type": "kolom",
+   "columns": 15,
+   "secondsPerColumn": 20
+  },
+  {
+   "name": "Kepribadian",
+   "skill": "kepribadian",
+   "type": "gaya",
+   "seconds": 300
+  }
+ ]
+}

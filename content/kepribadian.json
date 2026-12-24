@@ -1,0 +1,113 @@
+{
+ "scale": [
+  "Sangat tidak setuju",
+  "Tidak setuju",
+  "Netral",
+  "Setuju",
+  "Sangat setuju"
+ ],
+ "likert": [
+  [
+   "Saya membuat daftar pekerjaan sebelum memulai hari.",
+   "a",
+   1
+  ],
+  [
+   "Saya mudah memulai obrolan dengan orang yang baru dikenal.",
+   "b",
+   1
+  ],
+  [
+   "Saya tetap tenang ketika rencana berubah mendadak.",
+   "c",
+   1
+  ],
+  [
+   "Saya lebih suka mencoba cara baru daripada mengulang cara lama.",
+   "d",
+   1
+  ],
+  [
+   "Saya biasanya langsung bekerja tanpa menyusun rencana.",
+   "a",
+   -1
+  ],
+  [
+   "Saya memeriksa pekerjaan orang lain dengan hati-hati.",
+   "",
+   1
+  ],
+  [
+   "Di acara dengan banyak orang asing, saya menunggu disapa lebih dulu.",
+   "b",
+   -1
+  ],
+  [
+   "Saya nyaman meminta bantuan ketika tidak tahu.",
+   "",
+   1
+  ],
+  [
+   "Perubahan jadwal yang tiba-tiba membuat saya sulit berkonsentrasi.",
+   "c",
+   -1
+  ],
+  [
+   "Saya merasa lebih aman memakai cara yang sudah terbukti.",
+   "d",
+   -1
+  ]
+ ],
+ "pairs": [
+  [
+   "Saya suka menyelesaikan satu hal sampai tuntas.",
+   "Saya suka mengerjakan beberapa hal bergantian."
+  ],
+  [
+   "Saya memutuskan berdasarkan data.",
+   "Saya memutuskan berdasarkan pengalaman."
+  ],
+  [
+   "Saya bersemangat ketika memimpin.",
+   "Saya bersemangat ketika mendukung orang lain."
+  ],
+  [
+   "Saya lebih suka tugas dengan langkah yang jelas.",
+   "Saya lebih suka tugas yang bebas ditentukan caranya."
+  ],
+  [
+   "Saya cepat mengatakan pendapat.",
+   "Saya mendengarkan dulu sebelum berpendapat."
+  ],
+  [
+   "Saya puas kalau hasilnya rapi.",
+   "Saya puas kalau hasilnya cepat."
+  ]
+ ],
+ "groups": [
+  [
+   "Sabar menjelaskan hal rumit",
+   "Berani mengambil risiko",
+   "Teliti memeriksa angka",
+   "Mudah akrab dengan orang baru"
+  ],
+  [
+   "Menepati janji kecil",
+   "Cepat mengambil keputusan",
+   "Suka menganalisis masalah",
+   "Pandai mencairkan suasana"
+  ],
+  [
+   "Tekun pada pekerjaan yang berulang",
+   "Senang bersaing",
+   "Peka terhadap perasaan orang",
+   "Suka mencari ide baru"
+  ],
+  [
+   "Bekerja dengan jadwal",
+   "Berani menyampaikan keberatan",
+   "Mudah memaafkan",
+   "Penuh rasa ingin tahu"
+  ]
+ ]
+}

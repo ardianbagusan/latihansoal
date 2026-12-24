@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Pemeriksa generator</title><link rel="stylesheet" href="../css/app.css"></head>
+<body>
+<div class="wrap"><h1>Pemeriksa generator soal</h1><p class="muted">Setiap soal dibuat, dibaca ulang dari teks dan gambarnya, dikerjakan dari awal, lalu dibandingkan dengan kuncinya.</p>
+<div class="row"><label>Soal per tingkat <select id="n"><option>50</option><option selected>300</option><option>1000</option></select></label><button class="btn" id="go">Periksa</button><b id="sum" role="status"></b></div><div class="tbl" id="out"></div></div>
+<script src="../js/config.js"></script><script src="../data/index.js"></script><script src="../js/icons.js"></script><script src="../js/core.js"></script><script src="../js/ui.js"></script>
+<script src="../js/gen/base.js"></script><script src="../js/gen/numerik.js"></script><script src="../js/gen/verbal.js"></script><script src="../js/gen/logika.js"></script><script src="../js/gen/figural.js"></script><script src="../js/gen/ruang.js"></script><script src="../js/gen/ketelitian.js"></script><script src="../js/gen/memori.js"></script>
+<script src="cek-generator.js"></script>
+<script>
+document.getElementById("go").onclick = async () => {
+  const n = +document.getElementById("n").value, out = document.getElementById("out"), sum = document.getElementById("sum"); let rows = [];
+  for (const t of Object.keys(SL.gen.defs)) { sum.textContent = "Memeriksa " + t + " …"; await new Promise((r) => setTimeout(r, 10)); rows = rows.concat(SL.cek(n, [t])); }
+  const bad = rows.filter((r) => r.fail || r.none || r.uneven).length, total = rows.reduce((s, r) => s + r.n, 0);
+  sum.textContent = bad ? bad + " baris bermasalah" : total + " soal lolos";
+  out.innerHTML = '<table class="t"><tr><th>Topik</th><th>Tingkat</th><th>Soal</th><th>Dikerjakan ulang</th><th>Hitungan diperiksa</th><th>Berbeda</th><th>Kunci</th><th>Masalah</th></tr>' + rows.map((r) => `<tr><td>${r.topic}</td><td>${r.lv}</td><td>${r.n}</td><td>${r.solved}</td><td>${r.sums}</td><td>${r.uniq}</td><td>${Object.entries(r.keys).sort().map(([k, v]) => k + " " + Math.round((v / r.n) * 100) + "%").join(", ")}</td><td>${r.fail || r.none || r.uneven ? `<span class="fail">${r.fail} salah, ${r.none} gagal dibuat${r.uneven ? ", kunci tidak merata" : ""}</span><br>${r.err.map(SL.util.esc).join("<br>")}` : "tidak ada"}</td></tr>`).join("") + "</table>";
+};
+</script>
+</body>
+</html>

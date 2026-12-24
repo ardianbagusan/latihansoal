@@ -1,0 +1,11 @@
+# Kata yang tidak boleh ada di situs. Satu per baris. Baris dengan tanda pagar diabaikan.
+# Daftar ini sengaja umum karena bisa dibaca siapa saja. Daftar nama lengkap disimpan di luar repositori
+# dan dipakai dengan: python tools/build.py --private <file>
+# Kata yang seluruhnya huruf besar dicocokkan persis, kata lain tanpa membedakan huruf besar dan kecil.
+bocoran soal
+soal bocoran
+hmm
+perlu fix
+PLACEHOLDER
+TODO
+lorem ipsum

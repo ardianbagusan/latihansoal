@@ -1,0 +1,1645 @@
+[
+ {
+  "id": "meta-skd",
+  "sub": "SKD",
+  "title": "Mengenal SKD & Cara Belajar di Sini",
+  "mins": 6,
+  "goal": "Memahami format, sistem nilai, ambang batas, dan strategi waktu SKD.",
+  "sections": [
+   {
+    "h": "Format SKD dalam 1 layar",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "SKD (Seleksi Kompetensi Dasar) dikerjakan dengan sistem CAT: <b>110 soal dalam 100 menit</b>, terdiri atas tiga sub-tes."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Sub-tes",
+       "Soal",
+       "Nilai per soal",
+       "Maks",
+       "Ambang batas*"
+      ],
+      "rows": [
+       [
+        "TWK – Wawasan Kebangsaan",
+        "30",
+        "Benar 5 · salah/kosong 0",
+        "150",
+        "65"
+       ],
+       [
+        "TIU – Intelegensia Umum",
+        "35",
+        "Benar 5 · salah/kosong 0",
+        "175",
+        "80"
+       ],
+       [
+        "TKP – Karakteristik Pribadi",
+        "45",
+        "1–5 sesuai bobot · kosong 0",
+        "225",
+        "166 (CPNS) / 156 (Kedinasan 2026)"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "<small>*Formasi umum. CPNS: KepmenPANRB No. 321/2024. Sekolah Kedinasan TA 2026: KepmenPANRB No. 406/2026. Selalu cek pengumuman resmi tahun kamu.</small>"
+     },
+     {
+      "t": "key",
+      "html": "Ketiga ambang batas harus terpenuhi <b>sekaligus</b>. Nilai TKP 225 tidak bisa menolong TIU yang di bawah 80."
+     }
+    ]
+   },
+   {
+    "h": "Strategi nilai",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "<b>Tidak ada nilai minus</b>, jadi jangan pernah mengosongkan jawaban.",
+       "TWK aman di 65 = 13 soal benar dari 30 (43%). TIU 80 = 16 benar dari 35 (46%).",
+       "TKP 166 dari 225 berarti rata-rata ≥ 3,7 per soal. Kamu harus sering memilih opsi berbobot 4–5, bukan sekadar “tidak salah”.",
+       "Lolos ambang batas belum tentu lolos SKB: peringkat (umumnya maks. 3× formasi) ikut menentukan."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Hitung kebutuhan minimal",
+      "problem": "Berapa soal TIU yang harus benar untuk mencapai ambang 80?",
+      "steps": [
+       "Setiap soal TIU benar bernilai 5.",
+       "80 ÷ 5 = 16."
+      ],
+      "answer": "Minimal <b>16 soal benar</b> dari 35."
+     }
+    ]
+   },
+   {
+    "h": "Anggaran waktu (saran)",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "100 menit untuk 110 soal berarti rata-rata ±55 detik per soal. Waktu yang dibutuhkan tiap sub-tes berbeda:"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Sub-tes",
+       "Saran waktu",
+       "Alasan"
+      ],
+      "rows": [
+       [
+        "TKP (45)",
+        "±20–25 menit",
+        "Tidak ada hitungan; baca kasus, pilih opsi paling solutif."
+       ],
+       [
+        "TWK (30)",
+        "±20 menit",
+        "Sebagian hafalan, sebagian analisis kasus."
+       ],
+       [
+        "TIU (35)",
+        "±50–55 menit",
+        "Paling banyak menghitung dan menalar."
+       ]
+      ]
+     },
+     {
+      "t": "tip",
+      "html": "Ini <i>saran</i>, bukan aturan resmi. Di CAT kamu bebas lompat soal. Banyak peserta menyelesaikan TKP/TWK lebih dulu agar TIU punya waktu lebih, lalu menandai soal sulit dengan “ragu-ragu” dan kembali ke sana di akhir."
+     }
+    ]
+   },
+   {
+    "h": "Cara belajar di situs ini (berbasis riset)",
+    "blocks": [
+     {
+      "t": "cards",
+      "items": [
+       {
+        "t": "Latihan mengingat (retrieval)",
+        "b": "Setiap pelajaran ditutup kuis. Menguji diri lebih efektif daripada membaca ulang."
+       },
+       {
+        "t": "Pengulangan berjarak",
+        "b": "Soal yang salah dan kartu hafalan dijadwalkan ulang 1, 3, 7, 14, lalu 30 hari kemudian."
+       },
+       {
+        "t": "Latihan campur (interleaving)",
+        "b": "Mode “Latihan Campur” mengacak topik agar kamu terlatih <i>memilih</i> strategi yang tepat."
+       },
+       {
+        "t": "Contoh terurai",
+        "b": "Langkah penyelesaian dibuka satu per satu. Cobalah tebak langkah berikutnya sebelum mengeklik."
+       }
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Rutinitas harian ideal: <b>Ulasan jatuh tempo → 1 pelajaran baru → 10–20 soal campur</b>. Halaman Beranda menyusunkannya untuk kamu."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "meta-skd"
+  ]
+ },
+ {
+  "id": "twk-sejarah",
+  "sub": "TWK",
+  "title": "Sejarah Perumusan Pancasila & Proklamasi",
+  "mins": 10,
+  "goal": "Menguasai garis waktu BPUPKI–PPKI, tokoh, dan rumusan dasar negara.",
+  "sections": [
+   {
+    "h": "Garis waktu kunci 1945",
+    "blocks": [
+     {
+      "t": "timeline",
+      "items": [
+       {
+        "d": "29 Apr 1945",
+        "e": "BPUPKI (Dokuritsu Junbi Cosakai) dibentuk; ketua dr. K.R.T. Radjiman Wedyodiningrat."
+       },
+       {
+        "d": "29 Mei–1 Jun",
+        "e": "Sidang I BPUPKI: membahas <b>dasar negara</b>."
+       },
+       {
+        "d": "1 Jun",
+        "e": "Pidato Soekarno memperkenalkan istilah <b>Pancasila</b>; kini diperingati sebagai Hari Lahir Pancasila."
+       },
+       {
+        "d": "22 Jun",
+        "e": "Panitia Sembilan menghasilkan <b>Piagam Jakarta</b>."
+       },
+       {
+        "d": "10–17 Jul",
+        "e": "Sidang II BPUPKI: membahas <b>rancangan UUD</b>."
+       },
+       {
+        "d": "7 Agu",
+        "e": "PPKI (Dokuritsu Junbi Inkai) dibentuk; ketua Soekarno, wakil Hatta."
+       },
+       {
+        "d": "16 Agu",
+        "e": "Peristiwa Rengasdengklok: golongan muda mendesak proklamasi segera."
+       },
+       {
+        "d": "17 Agu",
+        "e": "Proklamasi di Jl. Pegangsaan Timur 56, Jakarta."
+       },
+       {
+        "d": "18 Agu",
+        "e": "Sidang PPKI: <b>mengesahkan UUD 1945</b>, memilih Presiden Soekarno & Wapres Hatta, membentuk KNIP sementara."
+       }
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "BPUPKI <b>tidak</b> mengesahkan UUD. Yang mengesahkan adalah <b>PPKI pada 18 Agustus 1945</b>. Hari Lahir Pancasila (1 Juni) berbeda dengan pengesahan Pancasila sebagai dasar negara (18 Agustus, dalam Pembukaan UUD)."
+     }
+    ]
+   },
+   {
+    "h": "Tiga usulan dasar negara",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Tokoh (tanggal)",
+       "Usulan (ringkas)"
+      ],
+      "rows": [
+       [
+        "Muh. Yamin (29 Mei)",
+        "Peri Kebangsaan, Peri Kemanusiaan, Peri Ketuhanan, Peri Kerakyatan, Kesejahteraan Rakyat"
+       ],
+       [
+        "Soepomo (31 Mei)",
+        "Persatuan, Kekeluargaan, Keseimbangan lahir-batin, Musyawarah, Keadilan rakyat"
+       ],
+       [
+        "Soekarno (1 Juni)",
+        "Kebangsaan Indonesia; Internasionalisme/Perikemanusiaan; Mufakat/Demokrasi; Kesejahteraan Sosial; Ketuhanan yang berkebudayaan"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Soekarno juga menawarkan perasan menjadi <b>Trisila</b> (sosio-nasionalisme, sosio-demokrasi, ketuhanan) dan <b>Ekasila</b> (gotong royong)."
+     },
+     {
+      "t": "recall",
+      "q": "Tanpa melihat tabel: siapa yang pertama kali memakai istilah “Pancasila”, dan pada tanggal berapa?",
+      "a": "Soekarno, pada 1 Juni 1945 dalam sidang I BPUPKI."
+     }
+    ]
+   },
+   {
+    "h": "Panitia Sembilan & Piagam Jakarta",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Panitia Sembilan: <b>Soekarno (ketua), Moh. Hatta, A.A. Maramis, Abikoesno Tjokrosoejoso, Abdul Kahar Muzakir, H. Agus Salim, Achmad Soebardjo, K.H. Wahid Hasjim, Muh. Yamin</b>."
+     },
+     {
+      "t": "p",
+      "html": "Piagam Jakarta (22 Juni 1945) memuat rumusan sila pertama: “Ketuhanan, dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya”. Pada <b>18 Agustus 1945</b>, rumusan ini diubah menjadi <b>“Ketuhanan Yang Maha Esa”</b> demi persatuan seluruh komponen bangsa."
+     },
+     {
+      "t": "key",
+      "html": "Nilai yang paling sering ditanyakan dari peristiwa ini: <b>mendahulukan persatuan dan kepentingan bangsa di atas kepentingan golongan</b>."
+     }
+    ]
+   },
+   {
+    "h": "Seputar Proklamasi",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Golongan muda (antara lain Sukarni, Wikana, Chaerul Saleh) membawa Soekarno–Hatta ke <b>Rengasdengklok</b> (16 Agustus).",
+       "Naskah proklamasi dirumuskan di rumah Laksamana Maeda, ditulis tangan oleh Soekarno, lalu <b>diketik Sayuti Melik</b>.",
+       "Proklamasi dibacakan pada 17 Agustus 1945 di <b>Jl. Pegangsaan Timur 56</b>."
+      ]
+     },
+     {
+      "t": "tip",
+      "html": "Soal TWK sering menanyakan <b>makna</b> peristiwa (misalnya keberanian golongan muda dan musyawarah antargolongan), bukan hanya tanggalnya. Pahami nilainya, lalu hafalkan tanggal kuncinya."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "twk-sejarah"
+  ]
+ },
+ {
+  "id": "twk-pancasila",
+  "sub": "TWK",
+  "title": "Pancasila: Kedudukan, Lambang & Pengamalan",
+  "mins": 9,
+  "goal": "Menentukan sila yang paling relevan dari sebuah kasus dan memahami kedudukan Pancasila.",
+  "sections": [
+   {
+    "h": "Kedudukan Pancasila",
+    "blocks": [
+     {
+      "t": "cards",
+      "items": [
+       {
+        "t": "Dasar negara",
+        "b": "Tercantum dalam Pembukaan UUD 1945 alinea IV."
+       },
+       {
+        "t": "Sumber segala sumber hukum",
+        "b": "Pasal 2 UU 12/2011. Pancasila <i>bukan</i> jenjang dalam hierarki peraturan."
+       },
+       {
+        "t": "Ideologi terbuka",
+        "b": "Nilai dasarnya tetap; nilai instrumental dan praksisnya dapat berkembang mengikuti zaman."
+       },
+       {
+        "t": "Pandangan hidup bangsa",
+        "b": "Pedoman sikap dan perilaku sehari-hari."
+       }
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "Jika ada opsi “Pancasila – UUD – Tap MPR – …” sebagai hierarki peraturan, opsi itu <b>salah</b>. Hierarki dimulai dari UUD NRI 1945."
+     }
+    ]
+   },
+   {
+    "h": "Sila & lambang",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Sila",
+       "Lambang",
+       "Kata kunci kasus"
+      ],
+      "rows": [
+       [
+        "1. Ketuhanan Yang Maha Esa",
+        "Bintang",
+        "Ibadah, toleransi antarumat beragama, kebebasan beragama"
+       ],
+       [
+        "2. Kemanusiaan yang adil dan beradab",
+        "Rantai",
+        "Martabat manusia, HAM, tidak diskriminatif, tenggang rasa"
+       ],
+       [
+        "3. Persatuan Indonesia",
+        "Pohon beringin",
+        "Cinta tanah air, kepentingan bangsa di atas golongan, bela negara"
+       ],
+       [
+        "4. Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+        "Kepala banteng",
+        "Musyawarah, keputusan bersama, tidak memaksakan kehendak"
+       ],
+       [
+        "5. Keadilan sosial bagi seluruh rakyat Indonesia",
+        "Padi dan kapas",
+        "Pemerataan, subsidi silang, gotong royong ekonomi, hak milik berfungsi sosial"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Membedakan sila yang mirip",
+    "blocks": [
+     {
+      "t": "trap",
+      "html": "<b>Sila 2 vs 5</b>: sila 2 menyangkut perlakuan manusiawi terhadap individu; sila 5 menyangkut <b>distribusi kesejahteraan</b>. Jika ada redistribusi (pajak → subsidi), jawabannya sila 5."
+     },
+     {
+      "t": "trap",
+      "html": "<b>Sila 3 vs 4</b>: sila 3 menekankan <i>persatuan/kepentingan bersama</i>; sila 4 menekankan <i>cara</i> mengambil keputusan (musyawarah)."
+     },
+     {
+      "t": "ex",
+      "title": "Contoh terurai",
+      "problem": "Warga desa berbeda pendapat soal lokasi balai desa, lalu memutuskannya lewat rapat dan semua menerima hasilnya meski tidak sesuai usulan pribadi. Sila yang paling tepat?",
+      "steps": [
+       "Identifikasi inti kasus: ada <b>perbedaan pendapat</b> yang diselesaikan dengan <b>rapat/musyawarah</b>.",
+       "“Menerima hasil meski berbeda” juga terkait persatuan, tetapi itu akibat, bukan inti peristiwanya.",
+       "Ciri paling spesifik adalah proses pengambilan keputusan bersama, yang merupakan inti sila 4."
+      ],
+      "answer": "<b>Sila ke-4</b>."
+     }
+    ]
+   },
+   {
+    "h": "Pancasila sebagai sistem",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Sila-sila Pancasila bersifat <b>hierarkis-piramidal</b>: sila pertama menjiwai sila berikutnya, dan setiap sila dijiwai oleh sila sebelumnya. Kelimanya merupakan satu kesatuan yang tidak dapat dipisahkan."
+     },
+     {
+      "t": "recall",
+      "q": "Sebuah kebijakan menyediakan fasilitas ibadah bagi semua agama di bandara. Sila mana, dan mengapa bukan sila 3?",
+      "a": "Sila 1. Fokusnya kebebasan dan fasilitas beribadah; persatuan hanyalah dampak tidak langsung."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "twk-pancasila"
+  ]
+ },
+ {
+  "id": "twk-uud",
+  "sub": "TWK",
+  "title": "UUD NRI 1945: Pembukaan, Amandemen & Pasal Kunci",
+  "mins": 12,
+  "goal": "Mengenali isi Pembukaan, hasil amandemen, dan pasal-pasal yang paling sering diuji.",
+  "sections": [
+   {
+    "h": "Pembukaan UUD 1945",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Alinea",
+       "Isi pokok"
+      ],
+      "rows": [
+       [
+        "I",
+        "Kemerdekaan hak segala bangsa; penjajahan harus dihapuskan."
+       ],
+       [
+        "II",
+        "Perjuangan pergerakan kemerdekaan telah sampai ke depan pintu gerbang."
+       ],
+       [
+        "III",
+        "Pernyataan kemerdekaan: “Atas berkat rahmat Allah Yang Maha Kuasa…”"
+       ],
+       [
+        "IV",
+        "Tujuan negara, bentuk negara, dan dasar negara (Pancasila)."
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Empat <b>tujuan negara</b> (alinea IV): melindungi segenap bangsa dan seluruh tumpah darah Indonesia; memajukan kesejahteraan umum; mencerdaskan kehidupan bangsa; ikut melaksanakan ketertiban dunia."
+     },
+     {
+      "t": "key",
+      "html": "Pembukaan tidak diubah dalam amandemen. Mengubahnya berarti mengubah dasar berdirinya negara."
+     }
+    ]
+   },
+   {
+    "h": "Amandemen 1999–2002",
+    "blocks": [
+     {
+      "t": "timeline",
+      "items": [
+       {
+        "d": "1999",
+        "e": "Perubahan I"
+       },
+       {
+        "d": "2000",
+        "e": "Perubahan II"
+       },
+       {
+        "d": "2001",
+        "e": "Perubahan III"
+       },
+       {
+        "d": "2002",
+        "e": "Perubahan IV"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "html": "<b>Kesepakatan dasar MPR</b>: (1) tidak mengubah Pembukaan; (2) tetap mempertahankan NKRI; (3) mempertegas sistem presidensial; (4) Penjelasan ditiadakan dan hal normatifnya dimasukkan ke pasal; (5) perubahan dilakukan dengan cara <i>adendum</i>."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Sebelum",
+       "Sesudah"
+      ],
+      "rows": [
+       [
+        "MPR lembaga tertinggi; kedaulatan “dilakukan sepenuhnya oleh MPR”",
+        "Kedaulatan di tangan rakyat dan dilaksanakan <b>menurut UUD</b> (Pasal 1 ayat 2)"
+       ],
+       [
+        "Presiden dipilih MPR",
+        "Presiden dipilih langsung oleh rakyat (Pasal 6A)"
+       ],
+       [
+        "Masa jabatan presiden tanpa batas tegas",
+        "5 tahun, dapat dipilih kembali dalam jabatan yang sama untuk <b>satu kali</b> masa jabatan (Pasal 7)"
+       ],
+       [
+        "-",
+        "Lahir lembaga baru: MK, KY, DPD"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Pasal kunci (bagian 1)",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Pasal",
+       "Isi"
+      ],
+      "rows": [
+       [
+        "1 (1)",
+        "Negara Indonesia ialah Negara Kesatuan yang berbentuk Republik."
+       ],
+       [
+        "1 (3)",
+        "Negara Indonesia adalah negara hukum."
+       ],
+       [
+        "18 / 18B",
+        "Pemerintahan daerah; pengakuan daerah khusus/istimewa dan masyarakat hukum adat."
+       ],
+       [
+        "22",
+        "Perppu dalam hal ihwal kegentingan yang memaksa; harus mendapat persetujuan DPR pada persidangan berikutnya."
+       ],
+       [
+        "22E",
+        "Pemilu langsung, umum, bebas, rahasia, jujur, dan adil setiap 5 tahun."
+       ],
+       [
+        "25A",
+        "Negara kepulauan berciri Nusantara."
+       ],
+       [
+        "27 (1)",
+        "Kesamaan kedudukan di dalam hukum dan pemerintahan."
+       ],
+       [
+        "27 (3)",
+        "Hak dan kewajiban ikut serta dalam upaya pembelaan negara."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Pasal kunci (bagian 2)",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Pasal",
+       "Isi"
+      ],
+      "rows": [
+       [
+        "28A–28J",
+        "Hak asasi manusia. 28I (1): hak yang <b>tidak dapat dikurangi</b> dalam keadaan apa pun, seperti hak hidup, tidak disiksa, kebebasan pikiran dan hati nurani, beragama, tidak diperbudak, diakui sebagai pribadi di depan hukum, dan tidak dituntut atas dasar hukum yang berlaku surut."
+       ],
+       [
+        "28J (2)",
+        "Pembatasan HAM hanya dengan <b>undang-undang</b>, demi hak orang lain, moral, nilai agama, keamanan, dan ketertiban umum."
+       ],
+       [
+        "29",
+        "Negara berdasar atas Ketuhanan Yang Maha Esa; jaminan kemerdekaan beragama."
+       ],
+       [
+        "30",
+        "Pertahanan dan keamanan; Sishankamrata."
+       ],
+       [
+        "31 (4)",
+        "Anggaran pendidikan sekurang-kurangnya <b>20%</b> dari APBN dan APBD."
+       ],
+       [
+        "33 (3)",
+        "Bumi, air, dan kekayaan alam dikuasai negara untuk sebesar-besar kemakmuran rakyat."
+       ],
+       [
+        "34 (1)",
+        "Fakir miskin dan anak terlantar dipelihara oleh negara."
+       ],
+       [
+        "35 / 36 / 36A / 36B",
+        "Bendera Sang Merah Putih / bahasa Indonesia / lambang Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika / lagu Indonesia Raya."
+       ],
+       [
+        "37",
+        "Perubahan UUD: usul ≥ 1/3 anggota MPR; sidang dihadiri ≥ 2/3; putusan disetujui ≥ 50% + 1 seluruh anggota. <b>Ayat (5): bentuk NKRI tidak dapat diubah.</b>"
+       ]
+      ]
+     },
+     {
+      "t": "widget",
+      "name": "match",
+      "cfg": {
+       "deck": "pasal",
+       "n": 6
+      }
+     },
+     {
+      "t": "tip",
+      "html": "Gunakan Kartu Hafalan dek “Pasal UUD” setiap hari 5 menit. Pasal paling efektif dihafal lewat pengulangan berjarak."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "twk-uud"
+  ]
+ },
+ {
+  "id": "twk-lembaga",
+  "sub": "TWK",
+  "title": "Lembaga Negara & Hierarki Peraturan",
+  "mins": 10,
+  "goal": "Memetakan kewenangan lembaga negara dan urutan peraturan perundang-undangan.",
+  "sections": [
+   {
+    "h": "Peta lembaga negara",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Lembaga",
+       "Kewenangan inti"
+      ],
+      "rows": [
+       [
+        "MPR (anggota DPR + DPD)",
+        "Mengubah dan menetapkan UUD; melantik Presiden/Wapres; memberhentikan Presiden/Wapres sesuai UUD."
+       ],
+       [
+        "DPR",
+        "Membentuk UU bersama Presiden; fungsi legislasi, anggaran, pengawasan; hak interpelasi, angket, menyatakan pendapat."
+       ],
+       [
+        "DPD",
+        "Mengajukan dan ikut membahas RUU terkait otonomi daerah, hubungan pusat–daerah, dan sumber daya alam."
+       ],
+       [
+        "Presiden",
+        "Kepala negara sekaligus kepala pemerintahan (sistem presidensial)."
+       ],
+       [
+        "MA",
+        "Mengadili tingkat kasasi; <b>menguji peraturan di bawah UU terhadap UU</b>."
+       ],
+       [
+        "MK",
+        "Menguji UU terhadap UUD; sengketa kewenangan lembaga negara; pembubaran parpol; perselisihan hasil pemilu; <b>wajib</b> memutus pendapat DPR atas dugaan pelanggaran Presiden/Wapres."
+       ],
+       [
+        "KY",
+        "Mengusulkan pengangkatan hakim agung; menjaga kehormatan dan perilaku hakim."
+       ],
+       [
+        "BPK",
+        "Memeriksa pengelolaan dan tanggung jawab keuangan negara."
+       ]
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "MK ↔ MA paling sering tertukar. <b>UU vs UUD → MK.</b> <b>Perda/PP/Perpres vs UU → MA.</b>"
+     }
+    ]
+   },
+   {
+    "h": "Alur pemberhentian Presiden",
+    "blocks": [
+     {
+      "t": "ex",
+      "title": "Urutan resmi",
+      "problem": "Bagaimana Presiden dapat diberhentikan dalam masa jabatannya?",
+      "steps": [
+       "DPR mengajukan pendapat bahwa Presiden diduga melanggar hukum/tidak memenuhi syarat.",
+       "<b>MK</b> memeriksa, mengadili, dan memutus pendapat DPR tersebut.",
+       "Jika MK membenarkan, DPR meneruskan usul ke <b>MPR</b>.",
+       "MPR bersidang dan memutuskan."
+      ],
+      "answer": "DPR → MK → MPR. MK memutus aspek <i>hukum</i>, MPR mengambil keputusan <i>politik</i>."
+     }
+    ]
+   },
+   {
+    "h": "Hierarki peraturan (UU 12/2011 Pasal 7)",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Urutan dari yang tertinggi:"
+     },
+     {
+      "t": "list",
+      "items": [
+       "UUD NRI 1945",
+       "Ketetapan MPR",
+       "UU / Perppu",
+       "Peraturan Pemerintah (PP)",
+       "Peraturan Presiden (Perpres)",
+       "Perda Provinsi",
+       "Perda Kabupaten/Kota"
+      ]
+     },
+     {
+      "t": "widget",
+      "name": "order",
+      "cfg": {
+       "set": "hierarki"
+      }
+     },
+     {
+      "t": "trap",
+      "html": "Dua jebakan klasik: <b>PP berada di atas Perpres</b>, dan Peraturan Menteri <b>tidak</b> tercantum dalam daftar hierarki Pasal 7 ayat (1)."
+     }
+    ]
+   },
+   {
+    "h": "Perppu",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Presiden menetapkan Perppu dalam <b>hal ihwal kegentingan yang memaksa</b> (Pasal 22). Perppu harus mendapat persetujuan DPR pada persidangan berikutnya; jika tidak disetujui, Perppu harus dicabut. Kedudukannya <b>setara UU</b>."
+     },
+     {
+      "t": "recall",
+      "q": "Sebuah Perpres dinilai bertentangan dengan UU. Ke mana warga mengajukan uji materi?",
+      "a": "Mahkamah Agung, karena Perpres berada di bawah UU."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "twk-lembaga"
+  ]
+ },
+ {
+  "id": "twk-nkri",
+  "sub": "TWK",
+  "title": "NKRI, Wawasan Nusantara & Otonomi Daerah",
+  "mins": 9,
+  "goal": "Memahami bentuk negara, konsep negara kepulauan, dan pembagian urusan pemerintahan.",
+  "sections": [
+   {
+    "h": "Bentuk negara",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Pasal 1 ayat (1): Negara Kesatuan berbentuk Republik. Pasal 37 ayat (5) menjadikan bentuk NKRI <b>tidak dapat diubah</b> melalui amandemen."
+     },
+     {
+      "t": "cards",
+      "items": [
+       {
+        "t": "Negara kesatuan",
+        "b": "Kedaulatan tunggal di pusat; daerah menjalankan otonomi yang diberikan pusat."
+       },
+       {
+        "t": "Negara federal",
+        "b": "Negara bagian memiliki kedaulatan/konstitusi sendiri. Bentuk ini <b>tidak</b> dianut Indonesia."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Wawasan Nusantara",
+    "blocks": [
+     {
+      "t": "timeline",
+      "items": [
+       {
+        "d": "Ordonansi 1939",
+        "e": "Ketentuan kolonial: laut teritorial ±3 mil dari tiap pulau, sehingga ada laut bebas di antara pulau."
+       },
+       {
+        "d": "13 Des 1957",
+        "e": "<b>Deklarasi Djuanda</b>: laut di antara pulau adalah bagian wilayah Indonesia (prinsip negara kepulauan)."
+       },
+       {
+        "d": "1982",
+        "e": "UNCLOS mengakui konsep negara kepulauan; Indonesia meratifikasinya dengan UU 17/1985."
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Wawasan Nusantara = cara pandang bangsa tentang diri dan lingkungannya yang mengutamakan persatuan. Perwujudannya: kepulauan Nusantara sebagai satu kesatuan <b>politik, ekonomi, sosial budaya, serta pertahanan dan keamanan</b>."
+     },
+     {
+      "t": "key",
+      "html": "Laut adalah <b>pemersatu</b>, bukan pemisah."
+     }
+    ]
+   },
+   {
+    "h": "Otonomi daerah",
+    "blocks": [
+     {
+      "t": "cards",
+      "items": [
+       {
+        "t": "Desentralisasi",
+        "b": "Penyerahan urusan pemerintahan dari pusat kepada daerah otonom."
+       },
+       {
+        "t": "Dekonsentrasi",
+        "b": "Pelimpahan sebagian urusan pusat kepada gubernur sebagai wakil pemerintah pusat."
+       },
+       {
+        "t": "Tugas pembantuan",
+        "b": "Penugasan dari pusat kepada daerah untuk melaksanakan sebagian urusan pusat."
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Urusan <b>absolut</b> pemerintah pusat (tidak diserahkan ke daerah): <b>politik luar negeri, pertahanan, keamanan, yustisi, moneter dan fiskal nasional, serta agama</b>."
+     },
+     {
+      "t": "widget",
+      "name": "sort2",
+      "cfg": {
+       "set": "urusan"
+      }
+     },
+     {
+      "t": "trap",
+      "html": "Pendidikan dan kesehatan adalah urusan <i>konkuren</i> (dibagi pusat–daerah), bukan urusan absolut."
+     }
+    ]
+   },
+   {
+    "h": "Daerah khusus/istimewa",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Pasal 18B mengakui satuan pemerintahan daerah yang bersifat khusus atau istimewa, misalnya Aceh, Papua (otonomi khusus), dan DI Yogyakarta (keistimewaan). Pasal ini juga mengakui kesatuan masyarakat hukum adat beserta hak tradisionalnya."
+     },
+     {
+      "t": "recall",
+      "q": "Mengapa pengakuan otonomi khusus tidak bertentangan dengan negara kesatuan?",
+      "a": "Kekhususan itu diberikan oleh negara melalui UU dan tetap dalam bingkai NKRI; daerah tidak memiliki kedaulatan sendiri."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "twk-nkri"
+  ]
+ },
+ {
+  "id": "twk-bhinneka",
+  "sub": "TWK",
+  "title": "Bhinneka Tunggal Ika & Keberagaman",
+  "mins": 8,
+  "goal": "Menganalisis sikap yang tepat dalam masyarakat majemuk dan mengenali penyimpangannya.",
+  "sections": [
+   {
+    "h": "Asal & makna",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Semboyan dari <b>Kakawin Sutasoma</b> karya <b>Mpu Tantular</b> (masa Majapahit): “Bhinneka tunggal ika tan hana dharma mangrwa”, yang berarti berbeda-beda tetapi tetap satu, tidak ada kebenaran yang mendua. Semboyan ini tercantum pada lambang negara (Pasal 36A)."
+     },
+     {
+      "t": "key",
+      "html": "Bhinneka Tunggal Ika <b>bukan</b> penyeragaman. Perbedaan diakui, lalu disatukan oleh tujuan bersama."
+     }
+    ]
+   },
+   {
+    "h": "Penyimpangan yang sering diuji",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Istilah",
+       "Arti",
+       "Contoh kasus"
+      ],
+      "rows": [
+       [
+        "Etnosentrisme",
+        "Menilai budaya lain dengan ukuran budaya sendiri; menganggap budaya sendiri paling baik",
+        "Menolak hadir di upacara adat karena “aneh”"
+       ],
+       [
+        "Primordialisme",
+        "Keterikatan berlebihan pada ikatan asal (suku, daerah, agama)",
+        "Hanya mau bekerja sama dengan sesama suku"
+       ],
+       [
+        "Chauvinisme",
+        "Cinta bangsa berlebihan sambil merendahkan bangsa lain",
+        "“Semua produk asing pasti buruk”"
+       ],
+       [
+        "Xenosentrisme",
+        "Mengagungkan budaya asing, merendahkan budaya sendiri",
+        "“Produk lokal pasti jelek”"
+       ],
+       [
+        "Provinsialisme / sukuisme",
+        "Mengutamakan daerah atau sukunya di atas kepentingan nasional",
+        "Menolak investasi dari provinsi lain"
+       ],
+       [
+        "Separatisme",
+        "Upaya memisahkan diri dari negara",
+        "Gerakan mendirikan negara sendiri"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Sikap terbaik di soal kasus",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Hadir, menghormati, dan beradaptasi selama tidak bertentangan dengan hukum dan keyakinan pribadi.",
+       "Menegur intoleransi dengan santun, lalu memakai jalur resmi bila berlanjut.",
+       "Mengutamakan dialog/musyawarah bersama tokoh masyarakat."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Contoh terurai",
+      "problem": "Di grup kantor ada lelucon yang merendahkan suku tertentu. Respons terbaik?",
+      "steps": [
+       "Coret opsi yang diam/ikut tertawa, karena itu membiarkan diskriminasi.",
+       "Coret opsi yang konfrontatif atau mempermalukan pelaku.",
+       "Pilih opsi yang <b>menegur dengan santun</b> dan menjaga hubungan, misalnya mengingatkan di grup lalu berbicara pribadi."
+      ],
+      "answer": "Teguran santun + pendekatan personal."
+     }
+    ]
+   },
+   {
+    "h": "Kuatkan ingatan",
+    "blocks": [
+     {
+      "t": "recall",
+      "q": "Bedakan chauvinisme dengan nasionalisme Pancasila dalam satu kalimat.",
+      "a": "Nasionalisme Pancasila mencintai bangsa sendiri sambil tetap menghormati bangsa lain; chauvinisme merendahkan bangsa lain."
+     },
+     {
+      "t": "widget",
+      "name": "sort2",
+      "cfg": {
+       "set": "sikap"
+      }
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "twk-bhinneka"
+  ]
+ },
+ {
+  "id": "twk-nasionalisme",
+  "sub": "TWK",
+  "title": "Nasionalisme, Pergerakan Nasional & Simbol Negara",
+  "mins": 10,
+  "goal": "Mengenal tonggak pergerakan nasional dan menerapkan nasionalisme dalam kasus modern.",
+  "sections": [
+   {
+    "h": "Tonggak pergerakan",
+    "blocks": [
+     {
+      "t": "timeline",
+      "items": [
+       {
+        "d": "20 Mei 1908",
+        "e": "<b>Budi Utomo</b> berdiri (dr. Soetomo dan mahasiswa STOVIA); diperingati sebagai Hari Kebangkitan Nasional."
+       },
+       {
+        "d": "1912",
+        "e": "<b>Indische Partij</b> (Tiga Serangkai: Douwes Dekker, Tjipto Mangoenkoesoemo, Ki Hajar Dewantara); <b>Muhammadiyah</b> (K.H. Ahmad Dahlan)."
+       },
+       {
+        "d": "1922",
+        "e": "<b>Taman Siswa</b> (Ki Hajar Dewantara)."
+       },
+       {
+        "d": "1925",
+        "e": "Perhimpunan Indonesia (organisasi pelajar di Belanda) memakai nama tersebut dan menegaskan cita-cita Indonesia merdeka."
+       },
+       {
+        "d": "1926",
+        "e": "<b>Nahdlatul Ulama</b> (K.H. Hasyim Asy'ari); Kongres Pemuda I."
+       },
+       {
+        "d": "1927",
+        "e": "<b>PNI</b> didirikan Soekarno."
+       },
+       {
+        "d": "28 Okt 1928",
+        "e": "<b>Kongres Pemuda II → Sumpah Pemuda</b>; lagu Indonesia Raya (W.R. Supratman) pertama kali diperdengarkan."
+       }
+      ]
+     },
+     {
+      "t": "widget",
+      "name": "order",
+      "cfg": {
+       "set": "pergerakan"
+      }
+     }
+    ]
+   },
+   {
+    "h": "Sumpah Pemuda vs bahasa negara",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Isi Sumpah Pemuda: bertumpah darah yang satu, tanah Indonesia; berbangsa yang satu, bangsa Indonesia; menjunjung bahasa persatuan, bahasa Indonesia."
+     },
+     {
+      "t": "trap",
+      "html": "Sumpah Pemuda menetapkan bahasa Indonesia sebagai <b>bahasa persatuan</b>. Status <b>bahasa negara</b> baru ditetapkan dalam <b>Pasal 36 UUD 1945</b>."
+     }
+    ]
+   },
+   {
+    "h": "Nasionalisme & simbol negara",
+    "blocks": [
+     {
+      "t": "cards",
+      "items": [
+       {
+        "t": "Nasionalisme Pancasila",
+        "b": "Cinta tanah air yang tetap menghargai bangsa lain; persatuan di atas golongan."
+       },
+       {
+        "t": "Simbol negara (UU 24/2009)",
+        "b": "Bendera Sang Merah Putih, bahasa Indonesia, lambang Garuda Pancasila, dan lagu Indonesia Raya, beserta tata cara penghormatannya."
+       },
+       {
+        "t": "Nasionalisme digital",
+        "b": "Tidak ikut menyebarkan konten yang melecehkan simbol negara atau memecah belah; gunakan kanal pengaduan resmi."
+       }
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "Opsi “membagikan ulang sambil mengecam” sering terlihat nasionalis, tetapi justru memperluas penyebaran konten. Memutus penyebaran dan memakai jalur resmi biasanya lebih tepat."
+     }
+    ]
+   },
+   {
+    "h": "Kuatkan ingatan",
+    "blocks": [
+     {
+      "t": "recall",
+      "q": "Organisasi apa yang tanggal berdirinya dijadikan Hari Kebangkitan Nasional?",
+      "a": "Budi Utomo, 20 Mei 1908."
+     },
+     {
+      "t": "recall",
+      "q": "Siapa saja Tiga Serangkai pendiri Indische Partij?",
+      "a": "Douwes Dekker (Danudirja Setiabudi), Tjipto Mangoenkoesoemo, Ki Hajar Dewantara (Soewardi Soerjaningrat)."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "twk-nasionalisme"
+  ]
+ },
+ {
+  "id": "twk-integritas",
+  "sub": "TWK",
+  "title": "Integritas, Antikorupsi & Nilai ASN",
+  "mins": 12,
+  "goal": "Menguasai konsep gratifikasi, konflik kepentingan, nilai antikorupsi, dan BerAKHLAK.",
+  "sections": [
+   {
+    "h": "Integritas & 9 nilai antikorupsi (KPK)",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Integritas = keselarasan nilai, ucapan, dan tindakan, <b>termasuk saat tidak diawasi</b>."
+     },
+     {
+      "t": "p",
+      "html": "Sembilan nilai antikorupsi KPK; jembatan keledai: <b>“Jumat Bersepeda KK”</b>."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Nilai",
+       "Inti"
+      ],
+      "rows": [
+       [
+        "Jujur",
+        "Lurus hati, tidak berbohong, tidak curang"
+       ],
+       [
+        "Mandiri",
+        "Tidak bergantung pada orang lain"
+       ],
+       [
+        "Tanggung jawab",
+        "Siap menanggung akibat perbuatan"
+       ],
+       [
+        "Berani",
+        "Teguh menghadapi tekanan untuk berbuat salah"
+       ],
+       [
+        "Sederhana",
+        "Bersahaja, tidak berlebihan"
+       ],
+       [
+        "Peduli",
+        "Memperhatikan orang lain dan lingkungan"
+       ],
+       [
+        "Disiplin",
+        "Taat aturan tertulis dan tidak tertulis"
+       ],
+       [
+        "Adil",
+        "Berlaku sepatutnya, tidak sewenang-wenang"
+       ],
+       [
+        "Kerja keras",
+        "Gigih dan fokus, tidak asal-asalan"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Tujuh kelompok tindak pidana korupsi",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Kerugian keuangan negara",
+       "Suap-menyuap",
+       "Penggelapan dalam jabatan",
+       "Pemerasan",
+       "Perbuatan curang",
+       "Benturan kepentingan dalam pengadaan",
+       "Gratifikasi"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Dasar hukum: UU 31/1999 jo. UU 20/2001 tentang Pemberantasan Tindak Pidana Korupsi."
+     }
+    ]
+   },
+   {
+    "h": "Gratifikasi",
+    "blocks": [
+     {
+      "t": "key",
+      "html": "Gratifikasi kepada pegawai negeri <b>yang berhubungan dengan jabatan</b> dianggap suap, <b>kecuali</b> dilaporkan ke KPK paling lambat <b>30 hari kerja</b> sejak diterima (Pasal 12B–12C UU 20/2001)."
+     },
+     {
+      "t": "ex",
+      "title": "Contoh terurai",
+      "problem": "Rekanan proyek mengirim parsel ke rumah ASN setelah proyek selesai. Apa yang harus dilakukan?",
+      "steps": [
+       "Uji: penerima pegawai negeri? Ya. Pemberi punya kepentingan dengan jabatannya? Ya, ia rekanan proyek.",
+       "“Setelah proyek selesai” <b>tidak</b> menghapus hubungan dengan jabatan.",
+       "Tolak bila memungkinkan; jika telanjur diterima, jangan dipakai dan laporkan ke KPK/UPG instansi ≤ 30 hari kerja."
+      ],
+      "answer": "Laporkan sebagai gratifikasi."
+     },
+     {
+      "t": "trap",
+      "html": "“Dikembalikan diam-diam tanpa jejak” terdengar baik, tetapi tidak memberi perlindungan hukum. Pelaporan resmi tetap yang terbaik."
+     }
+    ]
+   },
+   {
+    "h": "Konflik kepentingan & pelaporan",
+    "blocks": [
+     {
+      "t": "cards",
+      "items": [
+       {
+        "t": "Konflik kepentingan",
+        "b": "Ungkapkan secara tertulis (disclosure), lalu tarik diri dari keputusan (recusal)."
+       },
+       {
+        "t": "Whistleblowing",
+        "b": "Laporkan pelanggaran melalui WBS/APIP/Inspektorat dengan bukti. Bukan lewat media sosial."
+       },
+       {
+        "t": "Fraud triangle",
+        "b": "Tekanan (pressure), kesempatan (opportunity), dan rasionalisasi. Pencegahan paling efektif adalah menutup <i>kesempatan</i>."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Nilai dasar ASN: BerAKHLAK",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "UU 20/2023 tentang ASN (Pasal 3 ayat 2) menetapkan tujuh nilai dasar:"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Nilai",
+       "Perilaku inti"
+      ],
+      "rows": [
+       [
+        "Berorientasi Pelayanan",
+        "Pelayanan prima demi kepuasan masyarakat"
+       ],
+       [
+        "Akuntabel",
+        "Bertanggung jawab atas kepercayaan yang diberikan; jujur, cermat, tidak menyalahgunakan wewenang"
+       ],
+       [
+        "Kompeten",
+        "Terus belajar dan mengembangkan kapabilitas"
+       ],
+       [
+        "Harmonis",
+        "Saling peduli dan menghargai perbedaan"
+       ],
+       [
+        "Loyal",
+        "Setia kepada Pancasila, UUD 1945, NKRI, dan pemerintahan yang sah; menjaga rahasia jabatan"
+       ],
+       [
+        "Adaptif",
+        "Terus berinovasi dan antusias menghadapi perubahan"
+       ],
+       [
+        "Kolaboratif",
+        "Membangun kerja sama yang sinergis"
+       ]
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "<b>Loyal ≠ menuruti atasan dalam pelanggaran.</b> Loyalitas ASN adalah kepada negara dan hukum."
+     },
+     {
+      "t": "widget",
+      "name": "sort2",
+      "cfg": {
+       "set": "berakhlak"
+      }
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "twk-integritas"
+  ]
+ },
+ {
+  "id": "twk-belanegara",
+  "sub": "TWK",
+  "title": "Bela Negara & Sistem Pertahanan",
+  "mins": 9,
+  "goal": "Memahami dasar hukum, nilai dasar, wujud, dan ancaman dalam bela negara.",
+  "sections": [
+   {
+    "h": "Dasar hukum",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Ketentuan",
+       "Isi"
+      ],
+      "rows": [
+       [
+        "Pasal 27 (3) UUD",
+        "Setiap warga negara <b>berhak dan wajib</b> ikut serta dalam upaya pembelaan negara."
+       ],
+       [
+        "Pasal 30 (1) UUD",
+        "Tiap warga negara berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara."
+       ],
+       [
+        "Pasal 30 (2) UUD",
+        "Sishankamrata: TNI dan Polri sebagai <b>kekuatan utama</b>, rakyat sebagai <b>kekuatan pendukung</b>."
+       ],
+       [
+        "UU 23/2019",
+        "Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara: nilai dasar bela negara, Komponen Cadangan, dan Komponen Pendukung."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Lima nilai dasar bela negara (UU 23/2019 Pasal 7 ayat 3)",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Cinta tanah air",
+       "Sadar berbangsa dan bernegara",
+       "Setia pada Pancasila sebagai ideologi negara",
+       "Rela berkorban untuk bangsa dan negara",
+       "Kemampuan awal bela negara"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Pembinaan kesadaran bela negara diselenggarakan di lingkup <b>pendidikan, masyarakat, dan pekerjaan</b>."
+     },
+     {
+      "t": "tip",
+      "html": "Untuk soal “nilai paling dominan”, pilih nilai yang paling <b>spesifik</b> pada tindakan, misalnya mengorbankan waktu/harta → rela berkorban."
+     }
+    ]
+   },
+   {
+    "h": "Wujud keikutsertaan & komponen pertahanan",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Pendidikan kewarganegaraan",
+       "Pelatihan dasar kemiliteran",
+       "Pengabdian sebagai prajurit TNI",
+       "Pengabdian sesuai profesi"
+      ]
+     },
+     {
+      "t": "cards",
+      "items": [
+       {
+        "t": "Komponen Utama",
+        "b": "TNI."
+       },
+       {
+        "t": "Komponen Cadangan",
+        "b": "Warga negara/sumber daya yang disiapkan untuk memperbesar dan memperkuat komponen utama. Keikutsertaannya <b>sukarela</b> melalui pendaftaran, seleksi, pelatihan dasar kemiliteran, dan penetapan."
+       },
+       {
+        "t": "Komponen Pendukung",
+        "b": "Sumber daya nasional yang dapat mendukung komponen utama dan cadangan."
+       }
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "Komponen Cadangan <b>bukan wajib militer</b>."
+     }
+    ]
+   },
+   {
+    "h": "Jenis ancaman",
+    "blocks": [
+     {
+      "t": "cards",
+      "items": [
+       {
+        "t": "Militer",
+        "b": "Agresi, pelanggaran wilayah, pemberontakan bersenjata, sabotase, terorisme bersenjata."
+       },
+       {
+        "t": "Nonmiliter",
+        "b": "Siber, disinformasi/hoaks, narkoba, krisis ekonomi, ideologi radikal, bencana."
+       },
+       {
+        "t": "Hibrida",
+        "b": "Gabungan ancaman militer dan nonmiliter."
+       }
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Contoh terurai",
+      "problem": "ASN pranata komputer menemukan celah keamanan pada sistem data penduduk. Wujud bela negara terbaik?",
+      "steps": [
+       "Kenali jenis ancamannya: siber (nonmiliter).",
+       "Lindungi data warga: laporkan melalui prosedur internal agar celah segera ditambal.",
+       "Jangan umumkan sebelum diperbaiki dan jangan mengunduh data sebagai bukti."
+      ],
+      "answer": "Pengungkapan bertanggung jawab melalui jalur internal."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "twk-belanegara"
+  ]
+ },
+ {
+  "id": "twk-bahasa",
+  "sub": "TWK",
+  "title": "Bahasa Negara: Kaidah EYD & Kalimat Efektif",
+  "mins": 12,
+  "goal": "Menerapkan kaidah EYD V, kata baku, kalimat efektif, dan penalaran teks.",
+  "sections": [
+   {
+    "h": "Dasar hukum bahasa negara",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Ketentuan",
+       "Isi"
+      ],
+      "rows": [
+       [
+        "Pasal 36 UUD",
+        "Bahasa negara ialah bahasa Indonesia."
+       ],
+       [
+        "UU 24/2009",
+        "Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan. Bahasa Indonesia wajib dalam pelayanan administrasi publik dan untuk nama bangunan/gedung, jalan, permukiman, perkantoran, kompleks perdagangan, dll. Bahasa daerah/asing boleh bila bernilai <b>sejarah, budaya, adat istiadat, dan/atau keagamaan</b> (Pasal 36 ayat 3–4)."
+       ],
+       [
+        "EYD Edisi V",
+        "Ditetapkan Badan Bahasa pada 16 Agustus 2022 (Kep. No. 0424/I/BS.00.01/2022), menggantikan PUEBI."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Kata baku",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Baku",
+       "Tidak baku"
+      ],
+      "rows": [
+       [
+        "analisis",
+        "analisa"
+       ],
+       [
+        "praktik",
+        "praktek"
+       ],
+       [
+        "risiko",
+        "resiko"
+       ],
+       [
+        "apotek",
+        "apotik"
+       ],
+       [
+        "jadwal",
+        "jadual"
+       ],
+       [
+        "izin",
+        "ijin"
+       ],
+       [
+        "sistem",
+        "sistim"
+       ],
+       [
+        "kuitansi",
+        "kwitansi"
+       ],
+       [
+        "nasihat",
+        "nasehat"
+       ],
+       [
+        "efektivitas",
+        "efektifitas"
+       ],
+       [
+        "aktivitas",
+        "aktifitas"
+       ],
+       [
+        "mengubah",
+        "merubah"
+       ],
+       [
+        "silakan",
+        "silahkan"
+       ],
+       [
+        "kualitas",
+        "kwalitas"
+       ],
+       [
+        "teknik",
+        "tehnik"
+       ]
+      ]
+     },
+     {
+      "t": "widget",
+      "name": "baku",
+      "cfg": {
+       "n": 10
+      }
+     }
+    ]
+   },
+   {
+    "h": "Kalimat efektif",
+    "blocks": [
+     {
+      "t": "cards",
+      "items": [
+       {
+        "t": "Kesepadanan",
+        "b": "Subjek dan predikat jelas. Hindari kata depan di awal kalimat yang “memakan” subjek (bagi, dalam, di, untuk)."
+       },
+       {
+        "t": "Kehematan",
+        "b": "Tanpa pleonasme: <i>para hadirin</i>, <i>naik ke atas</i>, <i>sangat … sekali</i>, <i>para peserta-peserta</i>."
+       },
+       {
+        "t": "Keparalelan",
+        "b": "Bentuk kata yang sejajar: <i>pengumpulan, pengolahan, dan penyajian</i> (bukan campur kata kerja dan kata benda)."
+       },
+       {
+        "t": "Kecermatan & kelogisan",
+        "b": "Tidak ambigu dan masuk akal: <i>“Waktu dan tempat dipersilakan”</i> tidak logis."
+       }
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Contoh terurai",
+      "problem": "Perbaiki: “Bagi pegawai yang terlambat akan dikenakan sanksi.”",
+      "steps": [
+       "Kalimat tidak bersubjek karena “bagi pegawai…” adalah keterangan.",
+       "Hapus “bagi” agar “pegawai yang terlambat” menjadi subjek.",
+       "Untuk orang, gunakan “dikenai” (dikenakan kepada)."
+      ],
+      "answer": "“Pegawai yang terlambat akan <b>dikenai</b> sanksi.”"
+     }
+    ]
+   },
+   {
+    "h": "Ejaan yang paling sering diuji",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Kaidah",
+       "Benar",
+       "Salah"
+      ],
+      "rows": [
+       [
+        "di- awalan (kata kerja) serangkai",
+        "dikirim, ditulis",
+        "di kirim"
+       ],
+       [
+        "di/ke kata depan (tempat/arah) dipisah",
+        "di kantor, ke sana, di sebelah",
+        "dikantor, kesana, disebelah"
+       ],
+       [
+        "Jabatan + nama orang/instansi/tempat → kapital",
+        "Bupati Bandung, Menteri Keuangan",
+        "bupati Bandung"
+       ],
+       [
+        "Jabatan generik → huruf kecil",
+        "Ia dilantik menjadi kepala dinas.",
+        "…menjadi Kepala Dinas."
+       ],
+       [
+        "Unsur geografi bagian nama diri → kapital",
+        "Pulau Miangas, Danau Toba",
+        "pulau Miangas"
+       ],
+       [
+        "Nama hari/bulan → kapital",
+        "Kamis, Agustus",
+        "kamis"
+       ],
+       [
+        "Koma sebelum tetapi/melainkan/sedangkan",
+        "Ia rajin, tetapi sering terlambat.",
+        "Ia rajin tetapi sering terlambat."
+       ]
+      ]
+     },
+     {
+      "t": "tip",
+      "html": "Uji cepat <b>di</b>: jika bisa diganti “dari/pada” dan menunjukkan tempat, berarti kata depan, sehingga ditulis terpisah."
+     }
+    ]
+   },
+   {
+    "h": "Membaca teks: simpulan & ide pokok",
+    "blocks": [
+     {
+      "t": "cards",
+      "items": [
+       {
+        "t": "Deduktif",
+        "b": "Ide pokok di awal paragraf."
+       },
+       {
+        "t": "Induktif",
+        "b": "Ide pokok di akhir paragraf."
+       },
+       {
+        "t": "Campuran",
+        "b": "Ide pokok di awal dan ditegaskan di akhir."
+       }
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Simpulan yang benar <b>didukung data teks dan tidak melampauinya</b>. Waspadai opsi yang menggeneralisasi (“semua”, “nasional”, “gagal total”) atau menebak motif (“menolak”)."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "twk-bahasa"
+  ]
+ }
+]

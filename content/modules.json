@@ -1,0 +1,74 @@
+{
+ "modules": [
+  {
+   "id": "numerik",
+   "title": "Numerik",
+   "desc": "Deret, hitungan, soal cerita, tabel, dan matriks angka"
+  },
+  {
+   "id": "verbal",
+   "title": "Verbal",
+   "desc": "Sinonim, antonim, analogi, kalimat, dan bacaan"
+  },
+  {
+   "id": "logika",
+   "title": "Logika",
+   "desc": "Jika-maka, silogisme, urutan, dan tempat duduk"
+  },
+  {
+   "id": "figural",
+   "title": "Figural",
+   "desc": "Seri gambar, matriks, kubus, dan potongan bentuk"
+  },
+  {
+   "id": "ketelitian",
+   "title": "Ketelitian",
+   "desc": "Sandi simbol, kode identik, dan penjumlahan cepat"
+  },
+  {
+   "id": "memori",
+   "title": "Memori",
+   "desc": "Menghafal data dan daftar, lalu menjawab"
+  },
+  {
+   "id": "situasional",
+   "title": "Situasi kerja",
+   "desc": "Memilih tindakan yang tepat di tempat kerja"
+  },
+  {
+   "id": "kepribadian",
+   "title": "Kepribadian",
+   "desc": "Mengenal bentuk tesnya, tanpa nilai"
+  },
+  {
+   "id": "kebangsaan",
+   "title": "Wawasan kebangsaan",
+   "desc": "Pancasila, UUD 1945, sejarah, dan format SKD"
+  }
+ ],
+ "generators": [
+  "tiu-deret",
+  "tiu-berhitung",
+  "tiu-cerita",
+  "num-tabel",
+  "num-matriks",
+  "log-tdd",
+  "tiu-silogisme",
+  "tiu-analitis",
+  "tiu-figural-serial",
+  "fig-matriks",
+  "tiu-figural-rotasi",
+  "fig-kelompok",
+  "tel-simbol",
+  "tel-kode",
+  "tel-jumlah",
+  "tiu-analogi",
+  "ver-sinonim",
+  "ver-antonim",
+  "ver-beda",
+  "fig-kubus",
+  "fig-potongan",
+  "mem-tabel",
+  "mem-daftar"
+ ]
+}

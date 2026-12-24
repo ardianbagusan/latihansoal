@@ -1,0 +1,83 @@
+[
+ {
+  "id": "swasta",
+  "title": "Perusahaan swasta",
+  "short": "Swasta",
+  "desc": "Psikotes dan tes kemampuan untuk staf, admin, sales, dan lulusan baru.",
+  "modules": [
+   "numerik",
+   "verbal",
+   "logika",
+   "figural",
+   "ketelitian",
+   "memori",
+   "situasional",
+   "kepribadian"
+  ],
+  "sims": [
+   "psikotes-umum",
+   "penalaran-singkat",
+   "penalaran-umum",
+   "kecepatan-ketelitian"
+  ]
+ },
+ {
+  "id": "mt",
+  "title": "Management trainee dan ODP",
+  "short": "MT dan ODP",
+  "desc": "Penalaran tingkat lanjut, situasi kerja, dan tes kepribadian.",
+  "modules": [
+   "numerik",
+   "logika",
+   "verbal",
+   "figural",
+   "situasional",
+   "kepribadian",
+   "ketelitian",
+   "memori"
+  ],
+  "sims": [
+   "management-trainee",
+   "penalaran-umum",
+   "tes-panjang",
+   "kecepatan-ketelitian"
+  ]
+ },
+ {
+  "id": "bumn",
+  "title": "BUMN",
+  "short": "BUMN",
+  "desc": "Tes kemampuan dasar, nilai kerja, dan wawasan kebangsaan. Bahasa Inggris belum tersedia.",
+  "modules": [
+   "numerik",
+   "verbal",
+   "logika",
+   "figural",
+   "situasional",
+   "kepribadian",
+   "kebangsaan"
+  ],
+  "sims": [
+   "penalaran-umum",
+   "management-trainee",
+   "psikotes-umum"
+  ]
+ },
+ {
+  "id": "skd",
+  "title": "CPNS dan Sekolah Kedinasan",
+  "short": "CPNS",
+  "desc": "SKD resmi: TWK, TIU, dan TKP, lengkap dengan tryout.",
+  "modules": [
+   "kebangsaan",
+   "situasional",
+   "numerik",
+   "verbal",
+   "logika",
+   "figural"
+  ],
+  "sims": [
+   "skd-cpns"
+  ]
+ }
+]

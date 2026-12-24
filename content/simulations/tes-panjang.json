@@ -1,0 +1,114 @@
+{
+ "id": "tes-panjang",
+ "kind": "simulasi",
+ "order": 6,
+ "title": "Tes Panjang",
+ "design": "rancangan-sendiri",
+ "desc": "Semua jenis tes dalam satu hari, untuk melatih stamina. Boleh istirahat di antara bagian.",
+ "sections": [
+  {
+   "name": "Verbal",
+   "skill": "verbal",
+   "count": 25,
+   "seconds": 1200,
+   "mix": {
+    "ver-sinonim": 5,
+    "ver-antonim": 5,
+    "tiu-analogi": 5,
+    "ver-beda": 4,
+    "ver-kalimat": 3,
+    "ver-bacaan": 3
+   }
+  },
+  {
+   "name": "Numerik",
+   "skill": "numerik",
+   "count": 25,
+   "seconds": 1800,
+   "mix": {
+    "tiu-deret": 6,
+    "tiu-berhitung": 4,
+    "tiu-cerita": 5,
+    "num-tabel": 6,
+    "num-matriks": 4
+   }
+  },
+  {
+   "name": "Logika",
+   "skill": "logika",
+   "count": 20,
+   "seconds": 1500,
+   "mix": {
+    "log-tdd": 7,
+    "tiu-silogisme": 6,
+    "tiu-analitis": 7
+   }
+  },
+  {
+   "name": "Figural",
+   "skill": "figural",
+   "count": 25,
+   "seconds": 1500,
+   "mix": {
+    "tiu-figural-serial": 6,
+    "fig-matriks": 6,
+    "tiu-figural-rotasi": 4,
+    "fig-kelompok": 3,
+    "fig-kubus": 3,
+    "fig-potongan": 3
+   }
+  },
+  {
+   "name": "Memori",
+   "skill": "memori",
+   "type": "memori",
+   "sets": [
+    "mem-tabel",
+    "mem-daftar"
+   ],
+   "perSet": 5,
+   "study": 120,
+   "seconds": 300
+  },
+  {
+   "name": "Sandi simbol",
+   "skill": "ketelitian",
+   "count": 30,
+   "seconds": 360,
+   "mix": {
+    "tel-simbol": 30
+   }
+  },
+  {
+   "name": "Kode identik",
+   "skill": "ketelitian",
+   "count": 30,
+   "seconds": 480,
+   "mix": {
+    "tel-kode": 30
+   }
+  },
+  {
+   "name": "Penjumlahan kolom",
+   "skill": "ketelitian",
+   "type": "kolom",
+   "columns": 30,
+   "secondsPerColumn": 20
+  },
+  {
+   "name": "Situasi kerja",
+   "skill": "situasional",
+   "count": 15,
+   "seconds": 1200,
+   "mix": {
+    "sit-kerja": 15
+   }
+  },
+  {
+   "name": "Kepribadian",
+   "skill": "kepribadian",
+   "type": "gaya",
+   "seconds": 600
+  }
+ ]
+}

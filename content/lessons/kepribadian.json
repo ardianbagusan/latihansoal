@@ -1,0 +1,70 @@
+[
+ {
+  "id": "kep-gaya",
+  "sub": null,
+  "title": "Mengenal Tes Kepribadian",
+  "mins": 7,
+  "goal": "Memahami bentuk tesnya dan menjawab dengan jujur dan konsisten.",
+  "sections": [
+   {
+    "h": "Tiga bentuk yang umum",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Bentuk",
+       "Yang diminta"
+      ],
+      "rows": [
+       [
+        "Skala setuju",
+        "Menilai seberapa setuju kamu dengan satu pernyataan"
+       ],
+       [
+        "Pilih satu dari dua",
+        "Memilih pernyataan yang lebih menggambarkan dirimu, walaupun keduanya terasa cocok"
+       ],
+       [
+        "Paling dan paling tidak",
+        "Dari beberapa pernyataan, memilih satu yang paling sesuai dan satu yang paling tidak sesuai"
+       ]
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Tidak ada jawaban benar atau salah. Karena itu situs ini tidak memberi nilai maupun “jawaban ideal”."
+     }
+    ]
+   },
+   {
+    "h": "Menjawab dengan baik",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Bayangkan dirimu <b>di tempat kerja, kuliah, atau organisasi</b>, bukan saat liburan.",
+       "Jawab sesuai kebiasaan, bukan harapan.",
+       "Ikuti kesan pertama. Terlalu lama menimbang membuat jawaban tidak konsisten."
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "Pernyataan serupa sering muncul lagi dengan kalimat berbeda. Jawaban yang dibuat-buat mudah saling bertentangan."
+     }
+    ]
+   },
+   {
+    "h": "Coba bentuk tesnya",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "<a href=\"#/latihan/gaya\">Buka latihan bentuk tes kepribadian</a>. Jawabanmu tidak disimpan dan tidak dinilai."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "kep-gaya"
+  ]
+ }
+]

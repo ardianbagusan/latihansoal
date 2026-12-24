@@ -1,0 +1,166 @@
+[
+ {
+  "id": "tel-simbol",
+  "sub": null,
+  "title": "Sandi Simbol",
+  "mins": 6,
+  "goal": "Menerjemahkan simbol ke angka dengan cepat dan tetap teliti.",
+  "sections": [
+   {
+    "h": "Cara kerja yang cepat",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Lihat kunci sandi sekali untuk mengenali simbol yang <b>mirip</b>, misalnya segitiga ke atas dan ke bawah.",
+       "Terjemahkan simbol <b>pertama</b>, lalu coret pilihan yang tidak cocok.",
+       "Lanjut ke simbol berikutnya sampai tersisa satu pilihan. Sering kali kamu tidak perlu menerjemahkan semuanya."
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Mencoret pilihan lebih cepat daripada menyusun seluruh kode lalu mencarinya."
+     },
+     {
+      "t": "trap",
+      "html": "Pilihan yang salah biasanya hanya beda satu angka atau <b>dua angka yang tertukar</b>. Periksa urutannya."
+     }
+    ]
+   },
+   {
+    "h": "Latihan tanpa batas",
+    "blocks": [
+     {
+      "t": "widget",
+      "name": "gen",
+      "cfg": {
+       "kind": "tel-simbol",
+       "n": 5
+      }
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "tel-simbol"
+  ]
+ },
+ {
+  "id": "tel-kode",
+  "sub": null,
+  "title": "Mencari Kode yang Sama",
+  "mins": 6,
+  "goal": "Membandingkan kode panjang tanpa melewatkan perbedaan kecil.",
+  "sections": [
+   {
+    "h": "Bandingkan per potongan",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Bagi kode menjadi potongan <b>tiga atau empat</b> karakter. K7R4 · 92MB lebih mudah dibandingkan daripada K7R492MB.",
+       "Bandingkan potongan demi potongan, dan berhenti begitu menemukan perbedaan.",
+       "Waspadai karakter yang mirip: 8 dan B, 5 dan S, 2 dan Z, M dan N, V dan W."
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Perbedaan paling sering tersembunyi di <b>tengah</b> kode, karena mata cenderung melihat awal dan akhir saja."
+     },
+     {
+      "t": "recall",
+      "q": "Apakah 4TR8-MN25 sama dengan 4TRB-MN25?",
+      "a": "Tidak. Karakter keempat berbeda: 8 dan B."
+     }
+    ]
+   },
+   {
+    "h": "Latihan tanpa batas",
+    "blocks": [
+     {
+      "t": "widget",
+      "name": "gen",
+      "cfg": {
+       "kind": "tel-kode",
+       "n": 5
+      }
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "tel-kode"
+  ]
+ },
+ {
+  "id": "tel-jumlah",
+  "sub": null,
+  "title": "Penjumlahan Kolom Cepat",
+  "mins": 7,
+  "goal": "Menjumlahkan angka bersebelahan dengan ritme yang stabil.",
+  "sections": [
+   {
+    "h": "Aturan mainnya",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Kamu mendapat kolom angka. Jumlahkan dua angka yang bersebelahan, lalu tulis <b>angka terakhir</b> dari hasilnya. Setiap beberapa detik, kolom berganti otomatis."
+     },
+     {
+      "t": "ex",
+      "title": "Satu kolom pendek",
+      "problem": "Kolom: 7, 8, 5, 6. Tulis angka terakhir dari setiap jumlah.",
+      "steps": [
+       "7 + 8 = 15, tulis 5.",
+       "8 + 5 = 13, tulis 3.",
+       "5 + 6 = 11, tulis 1."
+      ],
+      "answer": "<b>5, 3, 1</b>."
+     },
+     {
+      "t": "trap",
+      "html": "Jumlahkan dengan <b>angka di kolom</b>, bukan dengan jawaban yang baru kamu tulis."
+     }
+    ]
+   },
+   {
+    "h": "Supaya cepat dan stabil",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Hafalkan pasangan yang berjumlah 10: 1 dan 9, 2 dan 8, 3 dan 7, 4 dan 6. Angka terakhirnya 0.",
+       "Untuk menambah 9, kurangi 1 dari angka lainnya: 9 + 6 berakhir 5.",
+       "Langsung pikirkan angka terakhirnya: “7, 8 → 5”, tanpa mengucapkan “lima belas”.",
+       "Jaga <b>ritme</b>. Lebih baik stabil dari awal sampai akhir daripada cepat di awal lalu menurun."
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Kecepatan datang dari hafalan jumlah satu angka. Latihan pendek setiap hari lebih berguna daripada satu sesi panjang."
+     }
+    ]
+   },
+   {
+    "h": "Latihan",
+    "blocks": [
+     {
+      "t": "widget",
+      "name": "gen",
+      "cfg": {
+       "kind": "tel-jumlah",
+       "n": 3
+      }
+     },
+     {
+      "t": "p",
+      "html": "Sudah terbiasa? Coba <a href=\"#/latihan/kolom\">latihan kolom dengan waktu</a>."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "tel-jumlah"
+  ]
+ }
+]

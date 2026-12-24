@@ -1,0 +1,437 @@
+[
+ {
+  "id": "tiu-figural-serial",
+  "sub": "TIU",
+  "title": "Seri Gambar dan Gambar yang Berbeda",
+  "mins": 9,
+  "goal": "Mendeteksi beberapa aturan yang berjalan bersamaan dalam serial gambar.",
+  "sections": [
+   {
+    "h": "Daftar periksa aturan",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Aspek",
+       "Pertanyaan"
+      ],
+      "rows": [
+       [
+        "Posisi",
+        "Elemen berpindah searah/berlawanan jarum jam? Berapa langkah?"
+       ],
+       [
+        "Jumlah",
+        "Bertambah/berkurang tetap? Berselang?"
+       ],
+       [
+        "Bentuk",
+        "Jumlah sisi bertambah?"
+       ],
+       [
+        "Warna/arsir",
+        "Berselang hitam–putih?"
+       ],
+       [
+        "Ukuran/rotasi",
+        "Membesar? Berputar tiap langkah?"
+       ]
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Serial yang sulit hampir selalu memakai <b>dua aturan independen</b>. Temukan keduanya sebelum memilih."
+     }
+    ]
+   },
+   {
+    "h": "Ketidaksamaan",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Empat gambar mengikuti satu aturan, satu tidak. Aturan yang sering dipakai: bayangan cermin di antara rotasi, total sisi + titik konstan, jumlah elemen ganjil/genap, atau garis simetri."
+     },
+     {
+      "t": "ex",
+      "title": "Contoh terurai",
+      "problem": "Segitiga + 5 titik, persegi + 4 titik, segi-5 + 3 titik, segi-6 + 2 titik, segi-7 + 2 titik. Mana yang berbeda?",
+      "steps": [
+       "Coba aturan “jumlah sisi + titik”: 8, 8, 8, 8, 9."
+      ],
+      "answer": "<b>Segi-7 + 2 titik</b>."
+     },
+     {
+      "t": "widget",
+      "name": "gen",
+      "cfg": {
+       "kind": "tiu-figural-rotasi",
+       "n": 2
+      }
+     }
+    ]
+   },
+   {
+    "h": "Latihan seri gambar",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Cari semua hal yang berubah, satu per satu, lalu coret pilihan yang salah."
+     },
+     {
+      "t": "widget",
+      "name": "gen",
+      "cfg": {
+       "kind": "tiu-figural-serial",
+       "n": 3
+      }
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "tiu-figural-serial"
+  ]
+ },
+ {
+  "id": "fig-matriks",
+  "sub": null,
+  "title": "Matriks Gambar 3×3",
+  "mins": 10,
+  "goal": "Memisahkan setiap ciri gambar dan menemukan aturan masing-masing.",
+  "sections": [
+   {
+    "h": "Lihat satu ciri dalam satu waktu",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Jangan melihat kotaknya sebagai satu gambar utuh. Pisahkan cirinya, lalu periksa satu per satu:"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<b>Bentuk</b>: lingkaran, persegi, segitiga …",
+       "<b>Jumlah</b>: satu, dua, tiga …",
+       "<b>Warna</b>: putih, abu-abu, hitam",
+       "<b>Ukuran</b>: kecil, sedang, besar"
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Setiap ciri punya aturannya sendiri, dan aturan-aturan itu <b>tidak saling memengaruhi</b>."
+     }
+    ]
+   },
+   {
+    "h": "Tiga aturan yang paling umum",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Aturan",
+       "Yang terlihat"
+      ],
+      "rows": [
+       [
+        "Sama dalam satu baris",
+        "Baris 1 semuanya lingkaran, baris 2 semuanya persegi, dan seterusnya."
+       ],
+       [
+        "Berubah per kolom",
+        "Kolom 1 satu benda, kolom 2 dua benda, kolom 3 tiga benda."
+       ],
+       [
+        "Masing-masing sekali",
+        "Setiap baris berisi putih, abu-abu, dan hitam, dengan urutan berbeda."
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "html": "Pada soal sulit ada jenis lain: gambar ketiga adalah hasil <b>penggabungan</b> dua gambar sebelumnya. Garis yang sama bisa tetap ada, atau justru hilang."
+     },
+     {
+      "t": "tip",
+      "html": "Setelah menemukan satu aturan, langsung <b>coret pilihan</b> yang melanggarnya. Sering kali dua aturan sudah menyisakan satu jawaban."
+     }
+    ]
+   },
+   {
+    "h": "Contoh terurai",
+    "blocks": [
+     {
+      "t": "ex",
+      "title": "Dua ciri sekaligus",
+      "problem": "Baris 1: satu lingkaran, dua lingkaran, tiga lingkaran. Baris 2: satu persegi, dua persegi, tiga persegi. Baris 3: satu segitiga, dua segitiga, …?",
+      "steps": [
+       "Bentuk: sama dalam satu baris. Baris 3 adalah segitiga.",
+       "Jumlah: berubah per kolom. Kolom 3 berisi tiga benda."
+      ],
+      "answer": "<b>Tiga segitiga</b>."
+     }
+    ]
+   },
+   {
+    "h": "Latihan tanpa batas",
+    "blocks": [
+     {
+      "t": "widget",
+      "name": "gen",
+      "cfg": {
+       "kind": "fig-matriks",
+       "n": 3
+      }
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "fig-matriks"
+  ]
+ },
+ {
+  "id": "tiu-figural-rotasi",
+  "sub": "TIU",
+  "title": "Rotasi, Cermin, dan Analogi Gambar",
+  "mins": 10,
+  "goal": "Membedakan rotasi dari pencerminan dan menerapkan transformasi berlapis.",
+  "sections": [
+   {
+    "h": "Transformasi dasar",
+    "blocks": [
+     {
+      "t": "cards",
+      "items": [
+       {
+        "t": "Rotasi 90° searah jarum jam",
+        "b": "Atas → kanan → bawah → kiri."
+       },
+       {
+        "t": "Rotasi 180°",
+        "b": "Atas ↔ bawah dan kiri ↔ kanan sekaligus."
+       },
+       {
+        "t": "Cermin kiri–kanan",
+        "b": "Kiri ↔ kanan; atas tetap atas."
+       },
+       {
+        "t": "Inversi warna",
+        "b": "Hitam ↔ putih, termasuk elemen kecil."
+       }
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Rotasi <b>tidak pernah</b> mengubah “kiralitas”. Jika sebuah bentuk hanya bisa didapat dengan dicerminkan, ia bentuk yang berbeda."
+     }
+    ]
+   },
+   {
+    "h": "Gunakan elemen penanda",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Pilih satu detail kecil (titik, notch, ujung panah) sebagai penanda. Lacak posisinya relatif terhadap bagian utama bentuk."
+     },
+     {
+      "t": "widget",
+      "name": "gen",
+      "cfg": {
+       "kind": "figural",
+       "n": 3
+      }
+     }
+    ]
+   },
+   {
+    "h": "Analogi gambar berlapis",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Soal sulit biasanya memakai <b>2 aturan sekaligus</b>: rotasi + inversi warna, atau cermin + jumlah elemen.",
+       "Tulis aturan 1 → 2 secara eksplisit sebelum melihat opsi.",
+       "Coret opsi yang hanya memenuhi satu aturan."
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "Opsi “rotasi benar, warna tidak dibalik” dan “cermin, bukan rotasi” hampir selalu ada sebagai pengecoh."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "tiu-figural-rotasi"
+  ]
+ },
+ {
+  "id": "fig-kelompok",
+  "sub": null,
+  "title": "Mengelompokkan dengan Aturan Tersembunyi",
+  "mins": 9,
+  "goal": "Menemukan ciri yang membedakan dua kelompok gambar.",
+  "sections": [
+   {
+    "h": "Langkah kerja",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Hitung ciri sederhana di setiap gambar <b>Kelompok A</b>: jumlah benda, jumlah yang hitam, jumlah lingkaran.",
+       "Cari ciri yang nilainya <b>sama di semua</b> gambar Kelompok A.",
+       "Pastikan ciri itu juga sama di semua gambar Kelompok B, tetapi dengan <b>nilai yang berbeda</b>.",
+       "Baru periksa gambar yang ditanyakan."
+      ]
+     },
+     {
+      "t": "key",
+      "html": "“Tidak keduanya” adalah jawaban yang sah. Kalau nilainya tidak cocok dengan A maupun B, pilih itu."
+     }
+    ]
+   },
+   {
+    "h": "Contoh terurai",
+    "blocks": [
+     {
+      "t": "ex",
+      "title": "Aturan jumlah hitam",
+      "problem": "Setiap gambar Kelompok A punya tepat 2 benda hitam. Setiap gambar Kelompok B punya tepat 3 benda hitam. Gambar uji punya 5 benda, 1 di antaranya hitam.",
+      "steps": [
+       "Jumlah benda berbeda-beda di dalam setiap kelompok, jadi itu bukan aturannya.",
+       "Jumlah hitam selalu 2 di A dan selalu 3 di B. Ini aturannya.",
+       "Gambar uji punya 1 benda hitam."
+      ],
+      "answer": "<b>Tidak keduanya</b>."
+     },
+     {
+      "t": "trap",
+      "html": "Ciri yang cocok di tiga dari empat gambar bukan aturan. Aturan harus cocok di <b>semua</b> gambar."
+     }
+    ]
+   },
+   {
+    "h": "Latihan tanpa batas",
+    "blocks": [
+     {
+      "t": "widget",
+      "name": "gen",
+      "cfg": {
+       "kind": "fig-kelompok",
+       "n": 3
+      }
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "fig-kelompok"
+  ]
+ },
+ {
+  "id": "fig-kubus",
+  "sub": null,
+  "title": "Kubus: Tumpukan dan Jaring-jaring",
+  "mins": 9,
+  "goal": "Membayangkan benda tiga dimensi dari gambar datar.",
+  "sections": [
+   {
+    "h": "Menghitung tumpukan",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Hitung <b>per kolom</b>, bukan per kubus yang terlihat. Lihat setiap puncak dan tanyakan berapa tingginya.",
+       "Jumlahkan tinggi semua kolom.",
+       "Kubus yang tertutup tetap dihitung, karena kolom di atasnya harus ditopang."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Tiga kolom",
+      "problem": "Kolom belakang setinggi 3, dua kolom di depannya setinggi 2 dan 1. Berapa kubusnya?",
+      "steps": [
+       "Tinggi kolom: 3, 2, dan 1.",
+       "3 + 2 + 1."
+      ],
+      "answer": "<b>6 kubus</b>."
+     }
+    ]
+   },
+   {
+    "h": "Jaring-jaring kubus",
+    "blocks": [
+     {
+      "t": "key",
+      "html": "Dalam satu garis lurus, dua sisi yang <b>dipisahkan tepat satu sisi</b> akan saling berhadapan setelah dilipat."
+     },
+     {
+      "t": "list",
+      "items": [
+       "Cari baris atau kolom yang berisi tiga sisi atau lebih, lalu pasangkan sisi pertama dan ketiga.",
+       "Dua sisi yang bersentuhan tidak mungkin berhadapan.",
+       "Pasangan terakhir biasanya didapat dari yang tersisa."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Latihan",
+    "blocks": [
+     {
+      "t": "widget",
+      "name": "gen",
+      "cfg": {
+       "kind": "fig-kubus",
+       "n": 3
+      }
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "fig-kubus"
+  ]
+ },
+ {
+  "id": "fig-potongan",
+  "sub": null,
+  "title": "Menyusun Potongan Bentuk",
+  "mins": 8,
+  "goal": "Menemukan bentuk yang bisa dibuat dari beberapa potongan.",
+  "sections": [
+   {
+    "h": "Cara mengerjakan",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Hitung jumlah kotak semua potongan. Bentuk yang benar punya <b>luas yang sama</b>.",
+       "Cari potongan yang paling aneh bentuknya, lalu cari tempatnya di setiap pilihan. Biasanya hanya muat di sedikit tempat.",
+       "Isi sisanya dengan potongan lain."
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Potongan boleh <b>diputar</b>, tetapi di situs ini tidak boleh dibalik seperti cermin."
+     }
+    ]
+   },
+   {
+    "h": "Latihan",
+    "blocks": [
+     {
+      "t": "widget",
+      "name": "gen",
+      "cfg": {
+       "kind": "fig-potongan",
+       "n": 3
+      }
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "fig-potongan"
+  ]
+ }
+]

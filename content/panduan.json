@@ -1,0 +1,89 @@
+[
+ {
+  "h": "Sebelum hari tes",
+  "blocks": [
+   {
+    "t": "list",
+    "items": [
+     "Baca ulang undangan. Catat <b>jenis tes, jam, zona waktu, durasi</b>, dan tautan atau alamatnya.",
+     "Cocokkan kata di undangan dengan halaman <a href=\"#/tes-apa\">Tes apa yang akan saya hadapi?</a>, lalu latih keterampilannya.",
+     "Kerjakan paling sedikit satu <a href=\"#/simulasi\">simulasi</a> sampai selesai supaya terbiasa dengan batas waktu.",
+     "Siapkan kartu identitas dan dokumen yang diminta. Simpan kontak panitia."
+    ]
+   },
+   {
+    "t": "tip",
+    "html": "Malam sebelum tes, tidur cukup lebih berguna daripada belajar materi baru."
+   }
+  ]
+ },
+ {
+  "h": "Kalau tesnya daring",
+  "blocks": [
+   {
+    "t": "list",
+    "items": [
+     "Pakai perangkat yang diminta. Banyak tes tidak berjalan baik di ponsel.",
+     "Uji internet, kamera, dan mikrofon <b>sehari sebelumnya</b>. Siapkan hotspot cadangan.",
+     "Tutup aplikasi lain dan matikan notifikasi.",
+     "Pilih tempat yang tenang dan terang. Beri tahu orang serumah jam tesmu.",
+     "Baca cara menyimpan jawaban sebelum mulai. Di sebagian sistem, jawaban baru tersimpan setelah menekan tombol tertentu.",
+     "Kalau ada gangguan, ambil tangkapan layar pesan galatnya dan segera hubungi panitia."
+    ]
+   },
+   {
+    "t": "trap",
+    "html": "Pastikan pesan dan tautannya memang dari perekrut. Perekrut yang jujur tidak meminta uang untuk mengikuti tes."
+   }
+  ]
+ },
+ {
+  "h": "Saat mengerjakan",
+  "blocks": [
+   {
+    "t": "list",
+    "items": [
+     "Baca petunjuk setiap bagian sampai selesai. Perhatikan apakah ada <b>nilai minus</b>.",
+     "Kerjakan yang mudah dulu. Kalau satu soal sudah menghabiskan dua kali waktu rata-rata, tandai lalu lanjut.",
+     "Kalau tidak ada nilai minus, jangan tinggalkan jawaban kosong.",
+     "Satu bagian yang terasa buruk tidak menentukan semuanya. Mulai bagian berikutnya dengan tenang."
+    ]
+   }
+  ]
+ },
+ {
+  "h": "Tes kepribadian dan nilai kerja",
+  "blocks": [
+   {
+    "t": "p",
+    "html": "Tes ini menanyakan kebiasaan dan pilihanmu, misalnya memilih pernyataan yang paling menggambarkan dirimu. Tujuannya melihat kecocokan dengan pekerjaan, bukan menilai kamu baik atau buruk."
+   },
+   {
+    "t": "list",
+    "items": [
+     "Jawab sesuai kebiasaanmu <b>di tempat kerja, kuliah, atau organisasi</b>.",
+     "Jangan menebak jawaban yang “diinginkan”. Pertanyaan serupa sering muncul lagi dengan kata-kata berbeda, jadi jawaban yang dibuat-buat mudah tidak konsisten.",
+     "Jawab dengan tempo yang wajar. Terlalu lama memikirkan satu pernyataan jarang membantu.",
+     "Jujur juga melindungimu. Pekerjaan yang tidak cocok dengan cara kerjamu akan terasa berat."
+    ]
+   },
+   {
+    "t": "key",
+    "html": "Situs ini sengaja tidak menyediakan “kunci jawaban” tes kepribadian, karena memang tidak ada."
+   }
+  ]
+ },
+ {
+  "h": "Setelah tes",
+  "blocks": [
+   {
+    "t": "list",
+    "items": [
+     "Catat jenis soal yang terasa sulit, <b>bukan isi soalnya</b>. Peserta biasanya diminta menjaga kerahasiaan soal.",
+     "Latih keterampilan itu untuk kesempatan berikutnya.",
+     "Tidak lolos satu tes bukan ukuran kemampuanmu secara keseluruhan."
+    ]
+   }
+  ]
+ }
+]

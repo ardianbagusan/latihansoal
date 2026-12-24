@@ -1,0 +1,877 @@
+{
+ "decks": {
+  "pasal": {
+   "title": "Pasal UUD 1945",
+   "cards": [
+    {
+     "id": "pasal-0",
+     "f": "Pasal 1 ayat (1)",
+     "b": "Negara Indonesia ialah Negara Kesatuan yang berbentuk Republik."
+    },
+    {
+     "id": "pasal-1",
+     "f": "Pasal 1 ayat (2)",
+     "b": "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut UUD."
+    },
+    {
+     "id": "pasal-2",
+     "f": "Pasal 1 ayat (3)",
+     "b": "Negara Indonesia adalah negara hukum."
+    },
+    {
+     "id": "pasal-3",
+     "f": "Pasal 6A",
+     "b": "Presiden dan Wapres dipilih dalam satu pasangan secara langsung oleh rakyat."
+    },
+    {
+     "id": "pasal-4",
+     "f": "Pasal 7",
+     "b": "Masa jabatan 5 tahun; dapat dipilih kembali dalam jabatan yang sama hanya untuk satu kali masa jabatan."
+    },
+    {
+     "id": "pasal-5",
+     "f": "Pasal 18B",
+     "b": "Pengakuan daerah khusus/istimewa dan kesatuan masyarakat hukum adat."
+    },
+    {
+     "id": "pasal-6",
+     "f": "Pasal 20 ayat (1)",
+     "b": "DPR memegang kekuasaan membentuk undang-undang."
+    },
+    {
+     "id": "pasal-7",
+     "f": "Pasal 22",
+     "b": "Perppu dalam hal ihwal kegentingan yang memaksa; harus disetujui DPR pada persidangan berikut, jika tidak harus dicabut."
+    },
+    {
+     "id": "pasal-8",
+     "f": "Pasal 22E",
+     "b": "Pemilu luber jurdil setiap 5 tahun."
+    },
+    {
+     "id": "pasal-9",
+     "f": "Pasal 24A",
+     "b": "MA: kasasi; menguji peraturan di bawah UU terhadap UU. Calon hakim agung diusulkan KY ke DPR."
+    },
+    {
+     "id": "pasal-10",
+     "f": "Pasal 24C",
+     "b": "MK: uji UU terhadap UUD, sengketa kewenangan lembaga negara, pembubaran parpol, perselisihan hasil pemilu; wajib memutus pendapat DPR soal Presiden/Wapres."
+    },
+    {
+     "id": "pasal-11",
+     "f": "Pasal 25A",
+     "b": "NKRI adalah negara kepulauan berciri Nusantara."
+    },
+    {
+     "id": "pasal-12",
+     "f": "Pasal 27 ayat (1)",
+     "b": "Segala warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan."
+    },
+    {
+     "id": "pasal-13",
+     "f": "Pasal 27 ayat (3)",
+     "b": "Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara."
+    },
+    {
+     "id": "pasal-14",
+     "f": "Pasal 28I ayat (1)",
+     "b": "Hak yang tidak dapat dikurangi: hidup, tidak disiksa, kemerdekaan pikiran & hati nurani, beragama, tidak diperbudak, diakui sebagai pribadi di depan hukum, tidak dituntut atas hukum yang berlaku surut."
+    },
+    {
+     "id": "pasal-15",
+     "f": "Pasal 28J ayat (2)",
+     "b": "Pembatasan HAM hanya dengan undang-undang demi hak orang lain, moral, nilai agama, keamanan, ketertiban umum."
+    },
+    {
+     "id": "pasal-16",
+     "f": "Pasal 29",
+     "b": "Negara berdasar atas Ketuhanan Yang Maha Esa; jaminan kemerdekaan beragama."
+    },
+    {
+     "id": "pasal-17",
+     "f": "Pasal 30 ayat (2)",
+     "b": "Sishankamrata: TNI & Polri kekuatan utama, rakyat kekuatan pendukung."
+    },
+    {
+     "id": "pasal-18",
+     "f": "Pasal 31 ayat (4)",
+     "b": "Anggaran pendidikan sekurang-kurangnya 20% dari APBN dan APBD."
+    },
+    {
+     "id": "pasal-19",
+     "f": "Pasal 33 ayat (3)",
+     "b": "Bumi, air, dan kekayaan alam dikuasai negara untuk sebesar-besar kemakmuran rakyat."
+    },
+    {
+     "id": "pasal-20",
+     "f": "Pasal 34 ayat (1)",
+     "b": "Fakir miskin dan anak terlantar dipelihara oleh negara."
+    },
+    {
+     "id": "pasal-21",
+     "f": "Pasal 35",
+     "b": "Bendera negara: Sang Merah Putih."
+    },
+    {
+     "id": "pasal-22",
+     "f": "Pasal 36",
+     "b": "Bahasa negara ialah bahasa Indonesia."
+    },
+    {
+     "id": "pasal-23",
+     "f": "Pasal 36A",
+     "b": "Lambang negara Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika."
+    },
+    {
+     "id": "pasal-24",
+     "f": "Pasal 36B",
+     "b": "Lagu kebangsaan: Indonesia Raya."
+    },
+    {
+     "id": "pasal-25",
+     "f": "Pasal 37 ayat (5)",
+     "b": "Khusus mengenai bentuk NKRI tidak dapat dilakukan perubahan."
+    }
+   ]
+  },
+  "sejarah": {
+   "title": "Sejarah & Tokoh",
+   "cards": [
+    {
+     "id": "sejarah-0",
+     "f": "BPUPKI dibentuk",
+     "b": "29 April 1945; ketua dr. K.R.T. Radjiman Wedyodiningrat."
+    },
+    {
+     "id": "sejarah-1",
+     "f": "Sidang I BPUPKI",
+     "b": "29 Mei – 1 Juni 1945: membahas dasar negara."
+    },
+    {
+     "id": "sejarah-2",
+     "f": "Sidang II BPUPKI",
+     "b": "10–17 Juli 1945: membahas rancangan UUD."
+    },
+    {
+     "id": "sejarah-3",
+     "f": "Usulan Muh. Yamin (29 Mei)",
+     "b": "Peri Kebangsaan, Peri Kemanusiaan, Peri Ketuhanan, Peri Kerakyatan, Kesejahteraan Rakyat."
+    },
+    {
+     "id": "sejarah-4",
+     "f": "Usulan Soepomo (31 Mei)",
+     "b": "Persatuan, Kekeluargaan, Keseimbangan lahir-batin, Musyawarah, Keadilan rakyat."
+    },
+    {
+     "id": "sejarah-5",
+     "f": "Usulan Soekarno (1 Juni)",
+     "b": "Kebangsaan; Internasionalisme/Perikemanusiaan; Mufakat/Demokrasi; Kesejahteraan Sosial; Ketuhanan yang berkebudayaan. Istilah “Pancasila”."
+    },
+    {
+     "id": "sejarah-6",
+     "f": "Piagam Jakarta",
+     "b": "22 Juni 1945, hasil Panitia Sembilan."
+    },
+    {
+     "id": "sejarah-7",
+     "f": "Ketua Panitia Sembilan",
+     "b": "Soekarno."
+    },
+    {
+     "id": "sejarah-8",
+     "f": "PPKI dibentuk",
+     "b": "7 Agustus 1945; ketua Soekarno, wakil Hatta."
+    },
+    {
+     "id": "sejarah-9",
+     "f": "Peristiwa Rengasdengklok",
+     "b": "16 Agustus 1945: golongan muda mendesak proklamasi segera."
+    },
+    {
+     "id": "sejarah-10",
+     "f": "Pengetik naskah proklamasi",
+     "b": "Sayuti Melik."
+    },
+    {
+     "id": "sejarah-11",
+     "f": "Tempat pembacaan proklamasi",
+     "b": "Jl. Pegangsaan Timur 56, Jakarta."
+    },
+    {
+     "id": "sejarah-12",
+     "f": "Sidang PPKI 18 Agustus 1945",
+     "b": "Mengesahkan UUD 1945, memilih Presiden & Wapres, membentuk KNIP sementara."
+    },
+    {
+     "id": "sejarah-13",
+     "f": "Budi Utomo",
+     "b": "20 Mei 1908 (Hari Kebangkitan Nasional); dr. Soetomo & mahasiswa STOVIA."
+    },
+    {
+     "id": "sejarah-14",
+     "f": "Indische Partij",
+     "b": "1912; Tiga Serangkai: Douwes Dekker, Tjipto Mangoenkoesoemo, Ki Hajar Dewantara."
+    },
+    {
+     "id": "sejarah-15",
+     "f": "Muhammadiyah",
+     "b": "1912; K.H. Ahmad Dahlan."
+    },
+    {
+     "id": "sejarah-16",
+     "f": "Taman Siswa",
+     "b": "1922; Ki Hajar Dewantara."
+    },
+    {
+     "id": "sejarah-17",
+     "f": "Nahdlatul Ulama",
+     "b": "1926; K.H. Hasyim Asy'ari."
+    },
+    {
+     "id": "sejarah-18",
+     "f": "PNI",
+     "b": "1927; Soekarno."
+    },
+    {
+     "id": "sejarah-19",
+     "f": "Sumpah Pemuda",
+     "b": "28 Oktober 1928, Kongres Pemuda II; Indonesia Raya (W.R. Supratman) pertama diperdengarkan."
+    },
+    {
+     "id": "sejarah-20",
+     "f": "Deklarasi Djuanda",
+     "b": "13 Desember 1957: prinsip negara kepulauan."
+    },
+    {
+     "id": "sejarah-21",
+     "f": "UNCLOS",
+     "b": "1982; diratifikasi Indonesia dengan UU 17/1985."
+    },
+    {
+     "id": "sejarah-22",
+     "f": "Bhinneka Tunggal Ika",
+     "b": "Kakawin Sutasoma karya Mpu Tantular (Majapahit)."
+    },
+    {
+     "id": "sejarah-23",
+     "f": "Amandemen UUD",
+     "b": "I: 1999 · II: 2000 · III: 2001 · IV: 2002."
+    },
+    {
+     "id": "sejarah-24",
+     "f": "EYD Edisi V",
+     "b": "Ditetapkan 16 Agustus 2022, menggantikan PUEBI."
+    }
+   ]
+  },
+  "lembaga": {
+   "title": "Lembaga & Hukum",
+   "cards": [
+    {
+     "id": "lembaga-0",
+     "f": "Hierarki peraturan (UU 12/2011 Psl 7)",
+     "b": "UUD → Tap MPR → UU/Perppu → PP → Perpres → Perda Prov → Perda Kab/Kota."
+    },
+    {
+     "id": "lembaga-1",
+     "f": "Pancasila dalam sistem hukum",
+     "b": "Sumber segala sumber hukum negara (Pasal 2 UU 12/2011), bukan jenjang hierarki."
+    },
+    {
+     "id": "lembaga-2",
+     "f": "Uji UU terhadap UUD",
+     "b": "Mahkamah Konstitusi."
+    },
+    {
+     "id": "lembaga-3",
+     "f": "Uji Perda/PP/Perpres terhadap UU",
+     "b": "Mahkamah Agung."
+    },
+    {
+     "id": "lembaga-4",
+     "f": "Alur pemberhentian Presiden",
+     "b": "DPR → MK → MPR."
+    },
+    {
+     "id": "lembaga-5",
+     "f": "Fungsi DPR",
+     "b": "Legislasi, anggaran, pengawasan."
+    },
+    {
+     "id": "lembaga-6",
+     "f": "Hak DPR (lembaga)",
+     "b": "Interpelasi, angket, menyatakan pendapat."
+    },
+    {
+     "id": "lembaga-7",
+     "f": "Komisi Yudisial",
+     "b": "Mengusulkan pengangkatan hakim agung; menjaga kehormatan & perilaku hakim."
+    },
+    {
+     "id": "lembaga-8",
+     "f": "BPK",
+     "b": "Memeriksa pengelolaan dan tanggung jawab keuangan negara."
+    },
+    {
+     "id": "lembaga-9",
+     "f": "Urusan absolut pusat",
+     "b": "Politik luar negeri, pertahanan, keamanan, yustisi, moneter & fiskal nasional, agama."
+    },
+    {
+     "id": "lembaga-10",
+     "f": "Dekonsentrasi",
+     "b": "Pelimpahan urusan pusat kepada gubernur sebagai wakil pemerintah pusat."
+    },
+    {
+     "id": "lembaga-11",
+     "f": "Desentralisasi",
+     "b": "Penyerahan urusan pemerintahan kepada daerah otonom."
+    },
+    {
+     "id": "lembaga-12",
+     "f": "Tugas pembantuan",
+     "b": "Penugasan dari pusat kepada daerah untuk melaksanakan sebagian urusan pusat."
+    },
+    {
+     "id": "lembaga-13",
+     "f": "Gratifikasi wajib lapor",
+     "b": "Ke KPK paling lambat 30 hari kerja sejak diterima (Pasal 12C UU 20/2001)."
+    },
+    {
+     "id": "lembaga-14",
+     "f": "UU ASN terbaru",
+     "b": "UU No. 20 Tahun 2023."
+    },
+    {
+     "id": "lembaga-15",
+     "f": "UU simbol negara",
+     "b": "UU No. 24 Tahun 2009: bendera, bahasa, lambang negara, lagu kebangsaan."
+    },
+    {
+     "id": "lembaga-16",
+     "f": "UU 23/2019",
+     "b": "Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara."
+    }
+   ]
+  },
+  "nilai": {
+   "title": "Nilai & Konsep",
+   "cards": [
+    {
+     "id": "nilai-0",
+     "f": "BerAKHLAK",
+     "b": "Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif (UU 20/2023 Psl 3)."
+    },
+    {
+     "id": "nilai-1",
+     "f": "9 nilai antikorupsi KPK",
+     "b": "Jujur, Mandiri, Tanggung jawab, Berani, Sederhana, Peduli, Disiplin, Adil, Kerja keras (“Jumat Bersepeda KK”)."
+    },
+    {
+     "id": "nilai-2",
+     "f": "5 nilai dasar bela negara",
+     "b": "Cinta tanah air; sadar berbangsa & bernegara; setia pada Pancasila; rela berkorban; kemampuan awal bela negara."
+    },
+    {
+     "id": "nilai-3",
+     "f": "Lingkup pembinaan kesadaran bela negara",
+     "b": "Pendidikan, masyarakat, pekerjaan."
+    },
+    {
+     "id": "nilai-4",
+     "f": "Komponen pertahanan",
+     "b": "Utama (TNI), Cadangan (sukarela), Pendukung."
+    },
+    {
+     "id": "nilai-5",
+     "f": "Tahapan Komponen Cadangan",
+     "b": "Pendaftaran → seleksi → pelatihan dasar kemiliteran → penetapan."
+    },
+    {
+     "id": "nilai-6",
+     "f": "7 kelompok tipikor",
+     "b": "Kerugian keuangan negara, suap, penggelapan dalam jabatan, pemerasan, perbuatan curang, benturan kepentingan dalam pengadaan, gratifikasi."
+    },
+    {
+     "id": "nilai-7",
+     "f": "Fraud triangle",
+     "b": "Tekanan, kesempatan, rasionalisasi."
+    },
+    {
+     "id": "nilai-8",
+     "f": "Lambang sila 1–5",
+     "b": "Bintang · Rantai · Pohon beringin · Kepala banteng · Padi dan kapas."
+    },
+    {
+     "id": "nilai-9",
+     "f": "Ideologi terbuka",
+     "b": "Nilai dasar tetap; nilai instrumental & praksis berkembang."
+    },
+    {
+     "id": "nilai-10",
+     "f": "Tujuan negara (Pembukaan alinea IV)",
+     "b": "Melindungi segenap bangsa; memajukan kesejahteraan umum; mencerdaskan kehidupan bangsa; ikut melaksanakan ketertiban dunia."
+    },
+    {
+     "id": "nilai-11",
+     "f": "Wawasan Nusantara diwujudkan sebagai",
+     "b": "Kesatuan politik, ekonomi, sosial budaya, dan pertahanan keamanan."
+    },
+    {
+     "id": "nilai-12",
+     "f": "Etnosentrisme",
+     "b": "Menilai budaya lain dengan ukuran budaya sendiri."
+    },
+    {
+     "id": "nilai-13",
+     "f": "Primordialisme",
+     "b": "Keterikatan berlebihan pada ikatan asal (suku, daerah, agama)."
+    },
+    {
+     "id": "nilai-14",
+     "f": "Chauvinisme",
+     "b": "Cinta bangsa berlebihan sambil merendahkan bangsa lain."
+    },
+    {
+     "id": "nilai-15",
+     "f": "Xenosentrisme",
+     "b": "Mengagungkan budaya asing, merendahkan budaya sendiri."
+    },
+    {
+     "id": "nilai-16",
+     "f": "Pola skor TKP 5",
+     "b": "Proaktif + solutif + sesuai aturan + memperhatikan orang lain/organisasi."
+    }
+   ]
+  },
+  "rumus": {
+   "title": "Rumus & Trik TIU",
+   "cards": [
+    {
+     "id": "rumus-0",
+     "f": "Ekuivalen p → q",
+     "b": "¬q → ¬p, dan ¬p ∨ q."
+    },
+    {
+     "id": "rumus-1",
+     "f": "Ingkaran p → q",
+     "b": "p ∧ ¬q."
+    },
+    {
+     "id": "rumus-2",
+     "f": "Ingkaran p ∧ q",
+     "b": "¬p ∨ ¬q."
+    },
+    {
+     "id": "rumus-3",
+     "f": "Ingkaran “Semua A adalah B”",
+     "b": "Ada A yang bukan B."
+    },
+    {
+     "id": "rumus-4",
+     "f": "Ingkaran “Ada A yang B”",
+     "b": "Semua A bukan B."
+    },
+    {
+     "id": "rumus-5",
+     "f": "“Hanya A yang B”",
+     "b": "B → A."
+    },
+    {
+     "id": "rumus-6",
+     "f": "Perubahan persen berantai",
+     "b": "Dikalikan: (1 + a)(1 − b)…"
+    },
+    {
+     "id": "rumus-7",
+     "f": "Rata-rata kecepatan pergi-pulang",
+     "b": "2v₁v₂ / (v₁ + v₂)."
+    },
+    {
+     "id": "rumus-8",
+     "f": "Kerja bersama",
+     "b": "1/T = 1/a + 1/b."
+    },
+    {
+     "id": "rumus-9",
+     "f": "Peluang “paling sedikit”",
+     "b": "1 − P(kebalikannya)."
+    },
+    {
+     "id": "rumus-10",
+     "f": "C(n, r)",
+     "b": "n! / (r!(n − r)!)."
+    },
+    {
+     "id": "rumus-11",
+     "f": "Siklus satuan 7ⁿ",
+     "b": "7, 9, 3, 1 (periode 4)."
+    },
+    {
+     "id": "rumus-12",
+     "f": "Siklus satuan 2ⁿ",
+     "b": "2, 4, 8, 6 (periode 4)."
+    },
+    {
+     "id": "rumus-13",
+     "f": "37,5% / 62,5% / 87,5%",
+     "b": "3/8 / 5/8 / 7/8."
+    },
+    {
+     "id": "rumus-14",
+     "f": "1/7",
+     "b": "0,142857…"
+    },
+    {
+     "id": "rumus-15",
+     "f": "a% dari b",
+     "b": "= b% dari a."
+    },
+    {
+     "id": "rumus-16",
+     "f": "Campuran",
+     "b": "Zat terlarut tetap; kadar = zat / total."
+    },
+    {
+     "id": "rumus-17",
+     "f": "Untung/rugi %",
+     "b": "Dihitung dari harga beli."
+    },
+    {
+     "id": "rumus-18",
+     "f": "Huruf jangkar",
+     "b": "E=5, J=10, O=15, T=20, Y=25."
+    },
+    {
+     "id": "rumus-19",
+     "f": "Selisih umur",
+     "b": "Selalu tetap."
+    }
+   ]
+  }
+ },
+ "widgets": {
+  "order": {
+   "hierarki": {
+    "title": "Susun hierarki peraturan dari tertinggi",
+    "items": [
+     "UUD NRI 1945",
+     "Ketetapan MPR",
+     "UU / Perppu",
+     "Peraturan Pemerintah",
+     "Peraturan Presiden",
+     "Perda Provinsi",
+     "Perda Kabupaten/Kota"
+    ]
+   },
+   "pergerakan": {
+    "title": "Susun kronologi pergerakan nasional",
+    "items": [
+     "Budi Utomo (1908)",
+     "Indische Partij (1912)",
+     "Taman Siswa (1922)",
+     "Nahdlatul Ulama (1926)",
+     "PNI (1927)",
+     "Sumpah Pemuda (1928)"
+    ]
+   },
+   "proklamasi": {
+    "title": "Susun kronologi 1945",
+    "items": [
+     "Sidang I BPUPKI",
+     "Piagam Jakarta",
+     "Sidang II BPUPKI",
+     "PPKI dibentuk",
+     "Rengasdengklok",
+     "Proklamasi",
+     "UUD disahkan PPKI"
+    ]
+   }
+  },
+  "sort2": {
+   "urusan": {
+    "title": "Kelompokkan urusan pemerintahan",
+    "buckets": [
+     "Absolut (pusat)",
+     "Konkuren"
+    ],
+    "items": [
+     [
+      "Politik luar negeri",
+      0
+     ],
+     [
+      "Pertahanan",
+      0
+     ],
+     [
+      "Yustisi",
+      0
+     ],
+     [
+      "Moneter & fiskal nasional",
+      0
+     ],
+     [
+      "Agama",
+      0
+     ],
+     [
+      "Keamanan",
+      0
+     ],
+     [
+      "Pendidikan",
+      1
+     ],
+     [
+      "Kesehatan",
+      1
+     ],
+     [
+      "Pekerjaan umum",
+      1
+     ],
+     [
+      "Lingkungan hidup",
+      1
+     ],
+     [
+      "Perhubungan",
+      1
+     ]
+    ]
+   },
+   "sikap": {
+    "title": "Kelompokkan sikap",
+    "buckets": [
+     "Sesuai semangat kebangsaan",
+     "Penyimpangan"
+    ],
+    "items": [
+     [
+      "Bangga memakai produk dalam negeri tanpa merendahkan produk asing",
+      0
+     ],
+     [
+      "Menghormati upacara adat daerah lain",
+      0
+     ],
+     [
+      "Menegur santun lelucon SARA",
+      0
+     ],
+     [
+      "Hanya mau satu tim dengan sesama suku",
+      1
+     ],
+     [
+      "Menganggap semua budaya asing lebih baik",
+      1
+     ],
+     [
+      "Menganggap bangsa lain lebih rendah",
+      1
+     ],
+     [
+      "Menolak investasi dari provinsi lain",
+      1
+     ]
+    ]
+   },
+   "berakhlak": {
+    "title": "Cocokkan perilaku dengan nilai BerAKHLAK",
+    "buckets": [
+     "Berorientasi Pelayanan",
+     "Akuntabel",
+     "Kompeten",
+     "Harmonis",
+     "Loyal",
+     "Adaptif",
+     "Kolaboratif"
+    ],
+    "items": [
+     [
+      "Menjawab keluhan warga dengan solusi",
+      0
+     ],
+     [
+      "Menggunakan anggaran sesuai peruntukan dan melaporkannya",
+      1
+     ],
+     [
+      "Mengikuti pelatihan untuk meningkatkan keahlian",
+      2
+     ],
+     [
+      "Menghargai rekan yang berbeda latar belakang",
+      3
+     ],
+     [
+      "Menjaga rahasia jabatan",
+      4
+     ],
+     [
+      "Mengusulkan inovasi layanan daring",
+      5
+     ],
+     [
+      "Berbagi data dengan unit lain untuk program bersama",
+      6
+     ]
+    ]
+   }
+  },
+  "baku": [
+   [
+    "analisis",
+    "analisa"
+   ],
+   [
+    "praktik",
+    "praktek"
+   ],
+   [
+    "risiko",
+    "resiko"
+   ],
+   [
+    "apotek",
+    "apotik"
+   ],
+   [
+    "jadwal",
+    "jadual"
+   ],
+   [
+    "izin",
+    "ijin"
+   ],
+   [
+    "sistem",
+    "sistim"
+   ],
+   [
+    "kuitansi",
+    "kwitansi"
+   ],
+   [
+    "nasihat",
+    "nasehat"
+   ],
+   [
+    "efektivitas",
+    "efektifitas"
+   ],
+   [
+    "aktivitas",
+    "aktifitas"
+   ],
+   [
+    "mengubah",
+    "merubah"
+   ],
+   [
+    "silakan",
+    "silahkan"
+   ],
+   [
+    "kualitas",
+    "kwalitas"
+   ],
+   [
+    "teknik",
+    "tehnik"
+   ],
+   [
+    "hakikat",
+    "hakekat"
+   ],
+   [
+    "jenazah",
+    "jenasah"
+   ],
+   [
+    "zaman",
+    "jaman"
+   ],
+   [
+    "ekstrem",
+    "ekstrim"
+   ],
+   [
+    "kategori",
+    "katagori"
+   ],
+   [
+    "objek",
+    "obyek"
+   ],
+   [
+    "subjek",
+    "subyek"
+   ],
+   [
+    "hierarki",
+    "hirarki"
+   ],
+   [
+    "frekuensi",
+    "frekwensi"
+   ],
+   [
+    "karier",
+    "karir"
+   ],
+   [
+    "sekadar",
+    "sekedar"
+   ],
+   [
+    "imbau",
+    "himbau"
+   ],
+   [
+    "napas",
+    "nafas"
+   ],
+   [
+    "ijazah",
+    "ijasah"
+   ],
+   [
+    "kreativitas",
+    "kreatifitas"
+   ],
+   [
+    "standardisasi",
+    "standarisasi"
+   ],
+   [
+    "andal",
+    "handal"
+   ],
+   [
+    "Februari",
+    "Pebruari"
+   ],
+   [
+    "memengaruhi",
+    "mempengaruhi"
+   ],
+   [
+    "memedulikan",
+    "mempedulikan"
+   ],
+   [
+    "mengonsumsi",
+    "mengkonsumsi"
+   ],
+   [
+    "memproduksi",
+    "memroduksi"
+   ]
+  ]
+ }
+}

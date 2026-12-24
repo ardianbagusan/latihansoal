@@ -1,0 +1,35 @@
+{
+ "id": "kecepatan-ketelitian",
+ "kind": "simulasi",
+ "order": 5,
+ "title": "Kecepatan dan Ketelitian",
+ "design": "rancangan-sendiri",
+ "desc": "Soalnya mudah, tetapi waktunya sempit. Melatih kecepatan tanpa kehilangan ketelitian.",
+ "sections": [
+  {
+   "name": "Sandi simbol",
+   "skill": "ketelitian",
+   "count": 30,
+   "seconds": 360,
+   "mix": {
+    "tel-simbol": 30
+   }
+  },
+  {
+   "name": "Kode identik",
+   "skill": "ketelitian",
+   "count": 30,
+   "seconds": 480,
+   "mix": {
+    "tel-kode": 30
+   }
+  },
+  {
+   "name": "Penjumlahan kolom",
+   "skill": "ketelitian",
+   "type": "kolom",
+   "columns": 30,
+   "secondsPerColumn": 20
+  }
+ ]
+}

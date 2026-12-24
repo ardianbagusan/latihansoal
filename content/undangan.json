@@ -1,0 +1,392 @@
+[
+ {
+  "id": "psikotes",
+  "title": "Psikotes atau tes kemampuan umum",
+  "words": [
+   "psikotes",
+   "psikotest",
+   "psikologi",
+   "tes potensi",
+   "potensi akademik",
+   "tpa",
+   "kemampuan dasar",
+   "aptitude",
+   "kognitif",
+   "cognitive",
+   "iq",
+   "gma",
+   "online test",
+   "tes online"
+  ],
+  "what": "Istilah umum untuk gabungan beberapa tes. Biasanya berisi kata, angka, dan gambar, sering kali ditambah tes ketelitian dan kepribadian.",
+  "topics": [
+   "ver-sinonim",
+   "tiu-deret",
+   "fig-matriks",
+   "log-tdd"
+  ],
+  "sims": [
+   "psikotes-umum",
+   "diagnostik"
+  ],
+  "mods": [
+   "verbal",
+   "numerik",
+   "figural",
+   "ketelitian"
+  ]
+ },
+ {
+  "id": "mt",
+  "title": "Seleksi management trainee atau ODP",
+  "words": [
+   "management trainee",
+   "mt",
+   "odp",
+   "mdp",
+   "graduate trainee",
+   "graduate program",
+   "officer development",
+   "trainee"
+  ],
+  "what": "Program untuk calon pemimpin. Biasanya menggabungkan penalaran numerik, verbal, dan logika dengan situasi kerja, lalu wawancara atau diskusi kelompok.",
+  "topics": [
+   "num-tabel",
+   "log-tdd",
+   "fig-matriks",
+   "sit-kerja"
+  ],
+  "sims": [
+   "management-trainee"
+  ],
+  "mods": [
+   "numerik",
+   "verbal",
+   "logika",
+   "figural",
+   "situasional"
+  ]
+ },
+ {
+  "id": "bumn",
+  "title": "Seleksi BUMN",
+  "words": [
+   "bumn",
+   "rbb",
+   "rekrutmen bersama",
+   "tkd",
+   "akhlak"
+  ],
+  "what": "Biasanya berisi tes kemampuan dasar, nilai kerja, wawasan kebangsaan, dan bahasa Inggris. Periksa pengumuman resmi karena susunannya bisa berubah.",
+  "topics": [
+   "tiu-deret",
+   "log-tdd",
+   "sit-kerja",
+   "twk-pancasila"
+  ],
+  "sims": [
+   "penalaran-umum"
+  ],
+  "mods": [
+   "numerik",
+   "verbal",
+   "logika",
+   "situasional"
+  ],
+  "note": "Bahasa Inggris belum tersedia di situs ini."
+ },
+ {
+  "id": "skd",
+  "title": "SKD CPNS atau Sekolah Kedinasan",
+  "words": [
+   "skd",
+   "cpns",
+   "asn",
+   "pns",
+   "kedinasan",
+   "twk",
+   "tiu",
+   "tkp",
+   "cat",
+   "bkn",
+   "wawasan kebangsaan"
+  ],
+  "what": "Seleksi Kompetensi Dasar pemerintah: Tes Wawasan Kebangsaan, Tes Intelegensia Umum, dan Tes Karakteristik Pribadi.",
+  "topics": [
+   "meta-skd",
+   "twk-pancasila",
+   "tiu-silogisme",
+   "tkp-strategi"
+  ],
+  "sims": [
+   "skd-cpns"
+  ],
+  "mods": []
+ },
+ {
+  "id": "numerik",
+  "title": "Tes numerik",
+  "words": [
+   "numerik",
+   "numerikal",
+   "numerical",
+   "angka",
+   "hitung",
+   "berhitung",
+   "matematika",
+   "aritmetika",
+   "kuantitatif",
+   "deret",
+   "tabel",
+   "data"
+  ],
+  "what": "Hitungan, deret angka, soal cerita, serta membaca tabel dan diagram.",
+  "topics": [
+   "tiu-deret",
+   "tiu-berhitung",
+   "tiu-cerita",
+   "num-tabel",
+   "num-matriks"
+  ],
+  "sims": [
+   "penalaran-umum"
+  ],
+  "mods": [
+   "numerik"
+  ]
+ },
+ {
+  "id": "verbal",
+  "title": "Tes verbal",
+  "words": [
+   "verbal",
+   "bahasa",
+   "kata",
+   "sinonim",
+   "antonim",
+   "analogi",
+   "bacaan",
+   "reading",
+   "wacana"
+  ],
+  "what": "Persamaan dan lawan kata, hubungan antarkata, melengkapi kalimat, dan memahami bacaan.",
+  "topics": [
+   "ver-sinonim",
+   "ver-antonim",
+   "tiu-analogi",
+   "ver-beda",
+   "ver-kalimat",
+   "ver-bacaan"
+  ],
+  "sims": [
+   "psikotes-umum"
+  ],
+  "mods": [
+   "verbal"
+  ]
+ },
+ {
+  "id": "logika",
+  "title": "Tes logika atau deduktif",
+  "words": [
+   "logika",
+   "logis",
+   "logical",
+   "deduktif",
+   "deductive",
+   "silogisme",
+   "analitis",
+   "analitik",
+   "penalaran",
+   "reasoning",
+   "critical",
+   "true false",
+   "benar salah"
+  ],
+  "what": "Menarik kesimpulan dari beberapa pernyataan, menyusun urutan, atau menilai pernyataan sebagai benar, salah, atau tidak dapat ditentukan.",
+  "topics": [
+   "log-tdd",
+   "tiu-silogisme",
+   "tiu-analitis"
+  ],
+  "sims": [
+   "penalaran-umum"
+  ],
+  "mods": [
+   "logika"
+  ]
+ },
+ {
+  "id": "gambar",
+  "title": "Tes gambar, figural, atau induktif",
+  "words": [
+   "gambar",
+   "figural",
+   "induktif",
+   "inductive",
+   "abstrak",
+   "abstract",
+   "diagram",
+   "diagrammatic",
+   "pola",
+   "matriks",
+   "spasial",
+   "visual"
+  ],
+  "what": "Mencari pola dalam rangkaian gambar, kotak 3×3, atau kelompok gambar.",
+  "topics": [
+   "tiu-figural-serial",
+   "fig-matriks",
+   "tiu-figural-rotasi",
+   "fig-kelompok",
+   "fig-kubus",
+   "fig-potongan"
+  ],
+  "sims": [
+   "penalaran-umum"
+  ],
+  "mods": [
+   "figural"
+  ]
+ },
+ {
+  "id": "ketelitian",
+  "title": "Tes ketelitian, kecepatan, atau tes koran",
+  "words": [
+   "ketelitian",
+   "teliti",
+   "kecepatan",
+   "speed",
+   "perceptual",
+   "accuracy",
+   "akurasi",
+   "koran",
+   "kraepelin",
+   "pauli",
+   "kolom",
+   "simbol",
+   "digit",
+   "checking",
+   "klerikal"
+  ],
+  "what": "Soal mudah dengan waktu sangat sempit: menjumlahkan kolom angka, mencocokkan kode, atau menerjemahkan simbol.",
+  "topics": [
+   "tel-simbol",
+   "tel-kode",
+   "tel-jumlah"
+  ],
+  "sims": [
+   "kecepatan-ketelitian"
+  ],
+  "mods": [
+   "ketelitian",
+   "kolom"
+  ]
+ },
+ {
+  "id": "memori",
+  "title": "Tes memori atau daya ingat",
+  "words": [
+   "memori",
+   "memory",
+   "ingatan",
+   "daya ingat",
+   "menghafal"
+  ],
+  "what": "Kamu diberi waktu untuk mengingat daftar kata atau gambar, lalu menjawab pertanyaan tanpa melihatnya lagi.",
+  "topics": [
+   "mem-tabel",
+   "mem-daftar"
+  ],
+  "sims": [
+   "psikotes-umum"
+  ],
+  "mods": [
+   "memori"
+  ]
+ },
+ {
+  "id": "situasional",
+  "title": "Tes situasional",
+  "words": [
+   "situasional",
+   "situational",
+   "sjt",
+   "judgement",
+   "judgment",
+   "situasi kerja",
+   "studi kasus"
+  ],
+  "what": "Kamu diberi situasi kerja dan memilih tindakan yang paling tepat.",
+  "topics": [
+   "sit-kerja"
+  ],
+  "sims": [
+   "management-trainee"
+  ],
+  "mods": [
+   "situasional"
+  ]
+ },
+ {
+  "id": "kepribadian",
+  "title": "Tes kepribadian atau nilai kerja",
+  "words": [
+   "kepribadian",
+   "personality",
+   "karakter",
+   "nilai",
+   "budaya",
+   "culture",
+   "work value",
+   "minat",
+   "gaya kerja"
+  ],
+  "what": "Pertanyaan tentang kebiasaan dan pilihanmu. Tidak ada jawaban benar atau salah, jadi tidak perlu dihafalkan.",
+  "topics": [
+   "kep-gaya"
+  ],
+  "sims": [],
+  "note": "Ada juga latihan mengenal bentuk tesnya, tanpa nilai.",
+  "link": "#/latihan/gaya",
+  "mods": [
+   "kepribadian"
+  ]
+ },
+ {
+  "id": "inggris",
+  "title": "Tes bahasa Inggris",
+  "words": [
+   "bahasa inggris",
+   "english",
+   "toefl",
+   "toeic",
+   "ielts",
+   "grammar"
+  ],
+  "what": "Tata bahasa, kosakata, dan memahami bacaan dalam bahasa Inggris.",
+  "topics": [],
+  "sims": [],
+  "mods": [],
+  "note": "Belum tersedia di situs ini."
+ },
+ {
+  "id": "wawancara",
+  "title": "Wawancara atau diskusi kelompok",
+  "words": [
+   "wawancara",
+   "interview",
+   "hr",
+   "user",
+   "lgd",
+   "fgd",
+   "diskusi",
+   "presentasi"
+  ],
+  "what": "Bukan tes tertulis. Pewawancara ingin tahu pengalaman, cara berpikir, dan caramu bekerja dengan orang lain.",
+  "topics": [],
+  "sims": [],
+  "note": "Panduan wawancara belum tersedia di situs ini.",
+  "mods": []
+ }
+]

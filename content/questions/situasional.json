@@ -1,0 +1,2793 @@
+[
+ {
+  "id": "sit-001",
+  "skill": "sit-kerja",
+  "sub": null,
+  "difficulty": 2,
+  "cat": "Situasi Kerja",
+  "q": "Dua jam sebelum presentasi ke klien, kamu menemukan satu angka di laporan ternyata salah. Rekan yang membuatnya sedang tidak bisa dihubungi. Apa yang kamu lakukan?",
+  "opts": [
+   {
+    "t": "Membiarkannya, karena klien mungkin tidak memperhatikan.",
+    "s": 1,
+    "n": "Menyampaikan data yang kamu tahu salah."
+   },
+   {
+    "t": "Menghapus halaman yang memuat angka itu.",
+    "s": 3,
+    "n": "Mencegah salah informasi, tetapi klien bisa kehilangan data penting."
+   },
+   {
+    "t": "Mencocokkan angka itu dengan data sumber, memperbaikinya, lalu memberi tahu atasan dan rekan tentang perubahannya.",
+    "s": 5,
+    "n": "Masalah selesai, faktanya diperiksa, dan orang terkait tahu."
+   },
+   {
+    "t": "Terus menghubungi rekan itu sampai ia menjawab.",
+    "s": 2,
+    "n": "Waktu habis tanpa jalan lain."
+   },
+   {
+    "t": "Memberi tahu atasan bahwa ada angka yang salah dan mengusulkan bagian itu diperbaiki sebelum tampil.",
+    "s": 4,
+    "n": "Terbuka dan membawa usulan, tetapi belum diperbaiki sendiri."
+   }
+  ],
+  "exp": "Cek ke sumbernya, perbaiki, lalu beri tahu. Data yang salah tidak boleh sampai ke klien, dan perubahan pada pekerjaan orang lain harus diketahui pemiliknya.",
+  "origin": "asli",
+  "author": "latihan-soal"
+ },
+ {
+  "id": "sit-002",
+  "skill": "sit-kerja",
+  "sub": null,
+  "difficulty": 2,
+  "cat": "Situasi Kerja",
+  "q": "Rekan satu tim beberapa kali terlambat menyerahkan bagiannya, dan pekerjaanmu ikut tertunda. Apa langkah pertamamu?",
+  "opts": [
+   {
+    "t": "Menyindirnya di grup percakapan tim.",
+    "s": 1,
+    "n": "Mempermalukan orang dan tidak menyelesaikan apa pun."
+   },
+   {
+    "t": "Mengerjakan bagiannya diam-diam supaya selesai.",
+    "s": 2,
+    "n": "Tertolong sekali, masalahnya berulang."
+   },
+   {
+    "t": "Bicara berdua, menanyakan kendalanya, lalu menyepakati jadwal yang realistis.",
+    "s": 5,
+    "n": "Langsung ke orangnya, mencari sebab, dan ada kesepakatan."
+   },
+   {
+    "t": "Mengusulkan papan jadwal bersama supaya semua orang melihat tenggatnya.",
+    "s": 4,
+    "n": "Membantu mencegah, tetapi sebabnya belum ditanyakan."
+   },
+   {
+    "t": "Meminta atasan mengatur ulang pembagian tugas.",
+    "s": 3,
+    "n": "Bisa perlu, tetapi terlalu cepat untuk langkah pertama."
+   }
+  ],
+  "exp": "Untuk masalah antarrekan, mulai dari percakapan langsung. Atasan dilibatkan kalau cara itu tidak berhasil.",
+  "origin": "asli",
+  "author": "latihan-soal"
+ },
+ {
+  "id": "sit-003",
+  "skill": "sit-kerja",
+  "sub": null,
+  "difficulty": 2,
+  "cat": "Situasi Kerja",
+  "q": "Atasan memberimu tugas mendesak, padahal kamu sedang mengejar tenggat lain yang sama pentingnya. Apa yang kamu lakukan?",
+  "opts": [
+   {
+    "t": "Mengerjakan yang baru dulu dan memberi tahu kalau yang lama terlambat.",
+    "s": 3,
+    "n": "Pemberitahuannya terlambat."
+   },
+   {
+    "t": "Menolak karena pekerjaanmu sudah penuh.",
+    "s": 1,
+    "n": "Menutup pembicaraan tanpa jalan keluar."
+   },
+   {
+    "t": "Menjelaskan kedua tenggat, mengusulkan urutan pengerjaan, dan meminta atasan memilih prioritasnya.",
+    "s": 5,
+    "n": "Jelas, cepat, dan membawa usulan."
+   },
+   {
+    "t": "Menerima, lalu meminta bantuan rekan untuk sebagian tugas yang lama.",
+    "s": 4,
+    "n": "Berusaha menyelesaikan, tetapi atasan tidak tahu risikonya."
+   },
+   {
+    "t": "Menerima keduanya dan berharap sempat.",
+    "s": 2,
+    "n": "Risikonya disembunyikan."
+   }
+  ],
+  "exp": "Benturan prioritas sebaiknya dibuka sejak awal, lengkap dengan usulan, supaya keputusannya sadar.",
+  "origin": "asli",
+  "author": "latihan-soal"
+ },
+ {
+  "id": "sit-004",
+  "skill": "sit-kerja",
+  "sub": null,
+  "difficulty": 2,
+  "cat": "Situasi Kerja",
+  "q": "Pelanggan marah karena pesanannya terlambat. Kamu tahu penyebabnya ada di bagian lain. Apa yang kamu katakan?",
+  "opts": [
+   {
+    "t": "Meminta maaf dan mencatat keluhannya untuk diteruskan.",
+    "s": 3,
+    "n": "Sopan, tetapi pelanggan pulang tanpa kepastian."
+   },
+   {
+    "t": "Meminta maaf dan menawarkan pilihan yang kamu punya wewenangnya, misalnya pengiriman ulang.",
+    "s": 4,
+    "n": "Membantu, walaupun statusnya belum diperiksa."
+   },
+   {
+    "t": "Memintanya menghubungi bagian lain sendiri.",
+    "s": 1,
+    "n": "Melempar masalah ke pelanggan."
+   },
+   {
+    "t": "Meminta maaf, mengecek status pesanannya saat itu juga, dan memberi kepastian kapan akan dikabari.",
+    "s": 5,
+    "n": "Bertanggung jawab dan memberi langkah yang pasti."
+   },
+   {
+    "t": "Menjelaskan bahwa keterlambatan itu kesalahan bagian lain.",
+    "s": 2,
+    "n": "Benar, tetapi tidak menolong pelanggan."
+   }
+  ],
+  "exp": "Bagi pelanggan, perusahaan adalah satu. Akui masalahnya, cek faktanya, dan beri kepastian.",
+  "origin": "asli",
+  "author": "latihan-soal"
+ },
+ {
+  "id": "sit-005",
+  "skill": "sit-kerja",
+  "sub": null,
+  "difficulty": 2,
+  "cat": "Situasi Kerja",
+  "q": "Kamu tidak sengaja mengirim dokumen berisi data pelanggan ke alamat surel yang salah. Apa yang kamu lakukan?",
+  "opts": [
+   {
+    "t": "Segera melapor ke atasan dan bagian yang menangani keamanan data, lalu mengikuti prosedurnya.",
+    "s": 5,
+    "n": "Kebocoran data butuh penanganan resmi secepatnya."
+   },
+   {
+    "t": "Tidak memberi tahu siapa pun karena khawatir ditegur.",
+    "s": 1,
+    "n": "Menyembunyikan risiko bagi pelanggan."
+   },
+   {
+    "t": "Mengirim ulang ke alamat yang benar dan mencatat kejadiannya.",
+    "s": 3,
+    "n": "Pekerjaan lanjut, kebocorannya belum ditangani."
+   },
+   {
+    "t": "Menunggu apakah penerima membalas.",
+    "s": 2,
+    "n": "Membuang waktu yang penting."
+   },
+   {
+    "t": "Menghubungi penerima agar menghapusnya, lalu melapor hari itu juga.",
+    "s": 4,
+    "n": "Baik, tetapi laporannya sebaiknya lebih dulu."
+   }
+  ],
+  "exp": "Untuk data pribadi, waktu sangat menentukan. Lapor dulu, lalu ikuti prosedur.",
+  "origin": "asli",
+  "author": "latihan-soal"
+ },
+ {
+  "id": "sit-006",
+  "skill": "sit-kerja",
+  "sub": null,
+  "difficulty": 2,
+  "cat": "Situasi Kerja",
+  "q": "Dalam rapat, idemu dikritik cukup keras oleh rekan senior. Apa reaksimu?",
+  "opts": [
+   {
+    "t": "Menerima semua kritik dan langsung menarik idemu.",
+    "s": 3,
+    "n": "Sopan, tetapi ide yang mungkin baik hilang."
+   },
+   {
+    "t": "Diam sampai rapat selesai.",
+    "s": 2,
+    "n": "Tidak ada yang diperbaiki."
+   },
+   {
+    "t": "Membalas dengan menunjukkan kesalahannya di proyek lain.",
+    "s": 1,
+    "n": "Berubah menjadi urusan pribadi."
+   },
+   {
+    "t": "Mencatat kritiknya dan mengusulkan membahasnya lebih rinci setelah rapat.",
+    "s": 4,
+    "n": "Tenang, tetapi tanggapannya tertunda."
+   },
+   {
+    "t": "Mendengarkan sampai selesai, menanyakan bagian mana yang paling bermasalah, lalu menanggapi dengan data.",
+    "s": 5,
+    "n": "Terbuka dan tetap fokus pada isi."
+   }
+  ],
+  "exp": "Pisahkan kritik dari perasaan. Pertanyaan yang tepat mengubah kritik menjadi perbaikan.",
+  "origin": "asli",
+  "author": "latihan-soal"
+ },
+ {
+  "id": "sit-007",
+  "skill": "sit-kerja",
+  "sub": null,
+  "difficulty": 2,
+  "cat": "Situasi Kerja",
+  "q": "Kamu melihat rekan memasukkan biaya makan pribadi ke dalam laporan penggantian biaya perjalanan dinas. Apa yang kamu lakukan?",
+  "opts": [
+   {
+    "t": "Membiarkannya karena bukan urusanmu.",
+    "s": 2,
+    "n": "Pelanggaran dibiarkan."
+   },
+   {
+    "t": "Menanyakan aturan penggantian biaya di rapat tim tanpa menyebut nama.",
+    "s": 3,
+    "n": "Mengingatkan semua orang, tetapi kasusnya belum selesai."
+   },
+   {
+    "t": "Ikut melakukannya karena ternyata tidak ketahuan.",
+    "s": 1,
+    "n": "Ikut melanggar."
+   },
+   {
+    "t": "Mengingatkannya bahwa biaya itu tidak sesuai aturan dan memintanya memperbaiki; kalau ia menolak, melapor lewat jalur resmi.",
+    "s": 5,
+    "n": "Memberi kesempatan memperbaiki dan tetap menegakkan aturan."
+   },
+   {
+    "t": "Langsung melapor lewat jalur resmi.",
+    "s": 4,
+    "n": "Sesuai aturan, walaupun bisa jadi hanya kekeliruan."
+   }
+  ],
+  "exp": "Integritas berarti tidak diam, tetapi juga adil: pastikan faktanya dan beri kesempatan memperbaiki.",
+  "origin": "asli",
+  "author": "latihan-soal"
+ },
+ {
+  "id": "sit-008",
+  "skill": "sit-kerja",
+  "sub": null,
+  "difficulty": 2,
+  "cat": "Situasi Kerja",
+  "q": "Kantor mengganti aplikasi kerja lama dengan yang baru. Banyak rekan mengeluh, dan kamu sendiri belum lancar. Apa yang kamu lakukan?",
+  "opts": [
+   {
+    "t": "Memakai yang baru untuk tugas wajib dan yang lama untuk sisanya.",
+    "s": 3,
+    "n": "Data bisa terpecah di dua tempat."
+   },
+   {
+    "t": "Menunggu sampai rekan lain lancar, baru bertanya.",
+    "s": 2,
+    "n": "Belajarnya tertunda."
+   },
+   {
+    "t": "Mengikuti pelatihan yang disediakan dan bertanya kalau ada kesulitan.",
+    "s": 4,
+    "n": "Baik, manfaatnya masih untuk diri sendiri."
+   },
+   {
+    "t": "Meminta agar aplikasi lama dipakai lagi.",
+    "s": 1,
+    "n": "Menolak sebelum mencoba."
+   },
+   {
+    "t": "Mempelajarinya, mencatat kendala yang nyata, dan membagikan caranya kepada rekan.",
+    "s": 5,
+    "n": "Belajar sekaligus membantu orang lain."
+   }
+  ],
+  "exp": "Perubahan lebih mudah kalau kendalanya dicatat dan dibagikan, bukan hanya dikeluhkan.",
+  "origin": "asli",
+  "author": "latihan-soal"
+ },
+ {
+  "id": "sit-009",
+  "skill": "sit-kerja",
+  "sub": null,
+  "difficulty": 2,
+  "cat": "Situasi Kerja",
+  "q": "Kamu memimpin tim kecil. Dua anggotanya berselisih soal pembagian tugas sampai pekerjaan terhambat. Apa yang kamu lakukan?",
+  "opts": [
+   {
+    "t": "Mendengarkan keduanya, lalu membahas bersama pembagian tugas yang jelas dan tertulis.",
+    "s": 5,
+    "n": "Adil, dan menyentuh akar masalahnya."
+   },
+   {
+    "t": "Membela anggota yang lebih lama bekerja.",
+    "s": 1,
+    "n": "Tidak adil."
+   },
+   {
+    "t": "Memisahkan mereka ke tugas yang berbeda.",
+    "s": 3,
+    "n": "Meredakan, tetapi sebabnya tetap ada."
+   },
+   {
+    "t": "Meminta mereka menyelesaikannya sendiri.",
+    "s": 2,
+    "n": "Pekerjaan sudah terhambat, jadi pemimpin perlu turun tangan."
+   },
+   {
+    "t": "Menetapkan sendiri pembagian tugas yang baru dan menjelaskannya kepada keduanya.",
+    "s": 4,
+    "n": "Cepat, tetapi pendapat mereka belum didengar."
+   }
+  ],
+  "exp": "Dengarkan kedua pihak, lalu perbaiki sumber perselisihannya: pembagian tugas yang tidak jelas.",
+  "origin": "asli",
+  "author": "latihan-soal"
+ },
+ {
+  "id": "sit-010",
+  "skill": "sit-kerja",
+  "sub": null,
+  "difficulty": 2,
+  "cat": "Situasi Kerja",
+  "q": "Kamu diminta mengerjakan sesuatu yang belum pernah kamu lakukan, dan hasilnya ditunggu minggu depan. Apa yang kamu lakukan?",
+  "opts": [
+   {
+    "t": "Menunggu sampai ditanya, lalu mengatakan belum bisa.",
+    "s": 1,
+    "n": "Waktu terbuang dan orang lain dirugikan."
+   },
+   {
+    "t": "Meminta tugas itu diberikan kepada orang yang lebih berpengalaman.",
+    "s": 2,
+    "n": "Melewatkan kesempatan belajar."
+   },
+   {
+    "t": "Mencari rekan yang pernah mengerjakannya dan belajar darinya.",
+    "s": 4,
+    "n": "Baik, tetapi harapan pemberi tugas belum dipastikan."
+   },
+   {
+    "t": "Menanyakan hasil yang diharapkan, mempelajari contoh, lalu menunjukkan rancangan awal untuk diberi masukan.",
+    "s": 5,
+    "n": "Belajar sambil memastikan arahnya benar."
+   },
+   {
+    "t": "Mengerjakannya sebisamu dan menyerahkannya tepat waktu.",
+    "s": 3,
+    "n": "Tepat waktu, tetapi bisa salah arah."
+   }
+  ],
+  "exp": "Untuk tugas baru, pastikan dulu hasil yang diharapkan dan minta masukan sejak awal.",
+  "origin": "asli",
+  "author": "latihan-soal"
+ },
+ {
+  "id": "sit-011",
+  "skill": "sit-kerja",
+  "sub": null,
+  "difficulty": 2,
+  "cat": "Situasi Kerja",
+  "q": "Pemasok menawarimu tiket konser setelah kamu membantu memproses kontraknya. Apa yang kamu lakukan?",
+  "opts": [
+   {
+    "t": "Menolak dengan sopan dan memberi tahu atasan sesuai aturan perusahaan.",
+    "s": 5,
+    "n": "Menjaga kepercayaan dan terbuka."
+   },
+   {
+    "t": "Menerimanya karena kontraknya sudah selesai.",
+    "s": 1,
+    "n": "Menimbulkan konflik kepentingan."
+   },
+   {
+    "t": "Menerima, lalu memberikannya kepada rekan.",
+    "s": 2,
+    "n": "Hadiahnya tetap diterima."
+   },
+   {
+    "t": "Menolak dengan sopan.",
+    "s": 4,
+    "n": "Tepat, tetapi tawarannya sebaiknya juga dilaporkan."
+   },
+   {
+    "t": "Mengatakan akan menanyakan aturannya dulu.",
+    "s": 3,
+    "n": "Hati-hati, tetapi belum bersikap."
+   }
+  ],
+  "exp": "Hadiah dari pihak yang kamu urus bisa memengaruhi keputusan, atau terlihat begitu. Tolak dan laporkan.",
+  "origin": "asli",
+  "author": "latihan-soal"
+ },
+ {
+  "id": "sit-012",
+  "skill": "sit-kerja",
+  "sub": null,
+  "difficulty": 2,
+  "cat": "Situasi Kerja",
+  "q": "Lima menit sebelum jam pulang, rekan di bagian lain meminta bantuan untuk pekerjaan yang harus selesai malam ini. Kamu punya janji keluarga. Apa yang kamu lakukan?",
+  "opts": [
+   {
+    "t": "Membatalkan janji dan membantu sampai selesai.",
+    "s": 3,
+    "n": "Menolong, tetapi belum tentu perlu."
+   },
+   {
+    "t": "Menanyakan bagian yang paling genting, membantu sebentar atau mencarikan orang lain, lalu berpamitan dengan jelas.",
+    "s": 5,
+    "n": "Membantu tanpa mengabaikan batas sendiri."
+   },
+   {
+    "t": "Berpura-pura tidak membaca pesannya.",
+    "s": 1,
+    "n": "Menghindar."
+   },
+   {
+    "t": "Mengatakan akan membantu besok pagi.",
+    "s": 2,
+    "n": "Tidak cocok dengan kebutuhannya."
+   },
+   {
+    "t": "Menjelaskan bahwa kamu tidak bisa, sambil menunjukkan dokumen atau orang yang bisa membantu.",
+    "s": 4,
+    "n": "Jujur dan tetap menolong."
+   }
+  ],
+  "exp": "Membantu tidak harus berarti mengambil alih semuanya. Yang penting jelas dan memberi jalan keluar.",
+  "origin": "asli",
+  "author": "latihan-soal"
+ },
+ {
+  "id": "sit-013",
+  "skill": "sit-kerja",
+  "sub": null,
+  "difficulty": 2,
+  "cat": "Situasi Kerja",
+  "q": "Kamu menemukan cara kerja yang bisa memangkas waktu laporan bulanan dari dua hari menjadi setengah hari. Apa yang kamu lakukan?",
+  "opts": [
+   {
+    "t": "Tidak melakukannya karena cara lama sudah biasa.",
+    "s": 1,
+    "n": "Melewatkan perbaikan."
+   },
+   {
+    "t": "Mencobanya pada satu laporan, membandingkan hasilnya, lalu mengusulkannya kepada tim.",
+    "s": 5,
+    "n": "Ada bukti sebelum diusulkan."
+   },
+   {
+    "t": "Menunggu ada rapat evaluasi tahunan.",
+    "s": 2,
+    "n": "Terlalu lama."
+   },
+   {
+    "t": "Langsung menjelaskan idenya kepada atasan.",
+    "s": 4,
+    "n": "Inisiatif baik, tetapi belum diuji."
+   },
+   {
+    "t": "Memakainya untuk pekerjaanmu sendiri.",
+    "s": 3,
+    "n": "Bermanfaat, tetapi hanya untukmu."
+   }
+  ],
+  "exp": "Ide perbaikan paling meyakinkan kalau sudah dicoba dalam skala kecil.",
+  "origin": "asli",
+  "author": "latihan-soal"
+ },
+ {
+  "id": "sit-014",
+  "skill": "sit-kerja",
+  "sub": null,
+  "difficulty": 2,
+  "cat": "Situasi Kerja",
+  "q": "Target penjualan tim bulan ini hampir pasti tidak tercapai. Atasan bertanya bagaimana perkembangannya. Apa jawabanmu?",
+  "opts": [
+   {
+    "t": "Menyampaikan bahwa target sulit tercapai dan meminta arahannya.",
+    "s": 4,
+    "n": "Jujur, tetapi tanpa usulan."
+   },
+   {
+    "t": "Menyampaikan angkanya apa adanya, penyebab utamanya, dan dua langkah yang bisa dicoba.",
+    "s": 5,
+    "n": "Jujur, jelas, dan mengarah ke solusi."
+   },
+   {
+    "t": "Menjelaskan bahwa pasar memang sedang sepi.",
+    "s": 2,
+    "n": "Hanya mencari alasan."
+   },
+   {
+    "t": "Mengatakan semuanya berjalan sesuai rencana.",
+    "s": 1,
+    "n": "Tidak jujur."
+   },
+   {
+    "t": "Mengatakan masih diusahakan.",
+    "s": 3,
+    "n": "Tidak salah, tetapi menutupi risikonya."
+   }
+  ],
+  "exp": "Kabar buruk yang disampaikan lebih awal masih bisa ditangani.",
+  "origin": "asli",
+  "author": "latihan-soal"
+ },
+ {
+  "id": "sit-015",
+  "skill": "sit-kerja",
+  "sub": null,
+  "difficulty": 2,
+  "cat": "Situasi Kerja",
+  "q": "Rekan baru di timmu tampak kesulitan, tetapi tidak pernah bertanya. Apa yang kamu lakukan?",
+  "opts": [
+   {
+    "t": "Mengirimkan catatan dan panduan yang kamu punya.",
+    "s": 4,
+    "n": "Membantu, tetapi belum tahu kesulitannya."
+   },
+   {
+    "t": "Membiarkannya belajar dari kesalahan.",
+    "s": 1,
+    "n": "Merugikan dia dan tim."
+   },
+   {
+    "t": "Mengatakan bahwa ia boleh bertanya kapan saja.",
+    "s": 3,
+    "n": "Ramah, tetapi menunggu ia bergerak lebih dulu."
+   },
+   {
+    "t": "Mengajaknya mengobrol, menanyakan bagian yang membingungkan, dan menawarkan mengerjakan satu contoh bersama.",
+    "s": 5,
+    "n": "Mendekati dengan sopan dan memberi bantuan nyata."
+   },
+   {
+    "t": "Memberi tahu atasan bahwa ia lambat.",
+    "s": 2,
+    "n": "Terburu-buru menilai."
+   }
+  ],
+  "exp": "Orang baru sering malu bertanya. Bantuan yang spesifik lebih mudah diterima.",
+  "origin": "asli",
+  "author": "latihan-soal"
+ },
+ {
+  "id": "sit-016",
+  "skill": "sit-kerja",
+  "sub": null,
+  "difficulty": 2,
+  "cat": "Situasi Kerja",
+  "q": "Kamu diminta mengikuti cara kerja yang menurutmu kurang efisien, tetapi tidak melanggar aturan. Apa yang kamu lakukan?",
+  "opts": [
+   {
+    "t": "Menyampaikan pendapatmu dulu, lalu mengikuti keputusan akhirnya.",
+    "s": 4,
+    "n": "Terbuka dan bisa bekerja sama."
+   },
+   {
+    "t": "Mengikutinya sambil mengeluh kepada rekan.",
+    "s": 2,
+    "n": "Merusak suasana tanpa perbaikan."
+   },
+   {
+    "t": "Mengikutinya sambil mengumpulkan data, lalu mengusulkan perbaikan pada waktu yang tepat.",
+    "s": 5,
+    "n": "Menghormati proses dan tetap mendorong perbaikan."
+   },
+   {
+    "t": "Memakai caramu sendiri tanpa memberi tahu.",
+    "s": 1,
+    "n": "Hasil tim menjadi tidak seragam."
+   },
+   {
+    "t": "Mengikutinya tanpa berkomentar.",
+    "s": 3,
+    "n": "Tertib, tetapi masukannya hilang."
+   }
+  ],
+  "exp": "Perbedaan pendapat disampaikan dengan data dan pada orang yang bisa memutuskan.",
+  "origin": "asli",
+  "author": "latihan-soal"
+ },
+ {
+  "id": "tkp-001",
+  "skill": "tkp-pelayanan",
+  "sub": "TKP",
+  "cat": "Pelayanan Publik",
+  "q": "Seorang warga lansia datang ke loket Anda 10 menit sebelum jam layanan tutup dengan berkas yang belum lengkap. Antrean di belakangnya masih ada tiga orang. Sikap Anda …",
+  "opts": [
+   {
+    "t": "Meminta satpam mengarahkan warga tersebut ke bagian informasi.",
+    "s": 2,
+    "n": "Melempar tanggung jawab."
+   },
+   {
+    "t": "Mengatakan bahwa layanan hampir tutup dan berkas tidak lengkap tidak dapat diproses.",
+    "s": 1,
+    "n": "Kaku dan tidak membantu."
+   },
+   {
+    "t": "Menjelaskan kekurangan berkas secara lisan dan memintanya kembali besok.",
+    "s": 4,
+    "n": "Benar, tetapi kurang memastikan warga paham dan kurang solutif."
+   },
+   {
+    "t": "Mendahulukan lansia tersebut karena prioritas, lalu melayani yang lain jika masih sempat.",
+    "s": 3,
+    "n": "Empati baik, tetapi berkasnya tidak bisa diproses dan antrean lain dirugikan."
+   },
+   {
+    "t": "Memeriksa berkasnya, menjelaskan kekurangan secara rinci dan tertulis, menawarkan opsi layanan daring/janji temu, lalu tetap melayani antrean sesuai urutan.",
+    "s": 5,
+    "n": "Solutif, jelas, adil terhadap antrean lain."
+   }
+  ],
+  "exp": "Skor tertinggi diberikan pada respons yang <b>informatif, solutif, dan adil</b>. Prioritas lansia tidak berarti memproses berkas yang tidak lengkap.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-002",
+  "skill": "tkp-pelayanan",
+  "sub": "TKP",
+  "cat": "Pelayanan Publik",
+  "q": "Seorang pemohon marah-marah di ruang layanan karena izinnya terlambat terbit, padahal keterlambatan disebabkan dokumen dari instansi lain. Respons Anda …",
+  "opts": [
+   {
+    "t": "Menjelaskan bahwa keterlambatan bukan kesalahan unit Anda dan menyarankan ia menghubungi instansi lain.",
+    "s": 3,
+    "n": "Faktual, tetapi melempar beban kepada pemohon."
+   },
+   {
+    "t": "Meminta petugas keamanan menenangkannya.",
+    "s": 1,
+    "n": "Eskalasi yang tidak perlu."
+   },
+   {
+    "t": "Meminta maaf dan berjanji izin terbit besok agar ia tenang.",
+    "s": 2,
+    "n": "Janji tanpa dasar dapat memperburuk kepercayaan."
+   },
+   {
+    "t": "Mengajaknya ke ruang terpisah agar tidak mengganggu pemohon lain, lalu menjelaskan kronologinya.",
+    "s": 4,
+    "n": "Baik untuk ketertiban, tetapi belum ada tindak lanjut ke instansi terkait."
+   },
+   {
+    "t": "Mendengarkan dengan tenang, mengakui ketidaknyamanannya, menjelaskan posisi berkas, lalu menghubungi instansi terkait dan memberi perkiraan waktu.",
+    "s": 5,
+    "n": "Empati + transparansi + tindak lanjut nyata."
+   }
+  ],
+  "exp": "Kunci pelayanan saat menghadapi keluhan: <b>dengar → akui → jelaskan → tindak lanjuti</b>. Janji palsu dan pengalihan tanggung jawab mendapat skor rendah.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-003",
+  "skill": "tkp-pelayanan",
+  "sub": "TKP",
+  "cat": "Pelayanan Publik",
+  "q": "Anda menemukan bahwa SOP layanan di unit Anda mewajibkan fotokopi KTP, padahal data tersebut sudah dapat diakses melalui sistem terintegrasi. Tindakan Anda …",
+  "opts": [
+   {
+    "t": "Menyusun usulan perbaikan SOP berbasis data (waktu/biaya yang dihemat) kepada atasan, sambil tetap menjalankan SOP yang berlaku sampai ada perubahan.",
+    "s": 5,
+    "n": "Inovatif dan tetap taat prosedur."
+   },
+   {
+    "t": "Tetap menjalankan SOP karena perubahan bukan wewenang Anda.",
+    "s": 3,
+    "n": "Patuh, tetapi pasif."
+   },
+   {
+    "t": "Langsung berhenti meminta fotokopi KTP karena tidak relevan.",
+    "s": 2,
+    "n": "Niat baik, tetapi melanggar SOP yang masih berlaku."
+   },
+   {
+    "t": "Menyampaikan secara lisan kepada atasan saat ada kesempatan.",
+    "s": 4,
+    "n": "Baik, tetapi kurang terdokumentasi dan berbasis data."
+   },
+   {
+    "t": "Membicarakannya dengan rekan kerja tanpa tindak lanjut.",
+    "s": 1,
+    "n": "Tidak ada perubahan."
+   }
+  ],
+  "exp": "TKP menghargai <b>inisiatif perbaikan</b> yang tetap menghormati prosedur. Melanggar SOP demi efisiensi bukan jawaban terbaik.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-004",
+  "skill": "tkp-pelayanan",
+  "sub": "TKP",
+  "cat": "Pelayanan Publik",
+  "q": "Seorang penyandang disabilitas netra datang untuk mengurus layanan, tetapi formulir hanya tersedia dalam bentuk cetak biasa. Tindakan Anda …",
+  "opts": [
+   {
+    "t": "Membantu membacakan dan mengisi formulir sesuai keterangannya dengan menjaga kerahasiaan, lalu mengusulkan penyediaan formulir/layanan aksesibel.",
+    "s": 5,
+    "n": "Melayani saat ini dan memperbaiki sistem."
+   },
+   {
+    "t": "Mengarahkannya ke layanan daring.",
+    "s": 3,
+    "n": "Belum tentu aksesibel dan tidak menyelesaikan kebutuhan saat itu."
+   },
+   {
+    "t": "Meminta pemohon lain di antrean untuk membantunya.",
+    "s": 1,
+    "n": "Melanggar privasi data pemohon."
+   },
+   {
+    "t": "Membantu membacakan dan mengisi formulir sesuai keterangannya.",
+    "s": 4,
+    "n": "Baik, tetapi tidak ada perbaikan sistemik."
+   },
+   {
+    "t": "Memintanya datang kembali dengan pendamping.",
+    "s": 2,
+    "n": "Membebani pemohon."
+   }
+  ],
+  "exp": "Pelayanan inklusif: <b>akomodasi yang layak</b> saat ini dan <b>perbaikan sistem</b> untuk ke depan, sambil menjaga kerahasiaan data.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-005",
+  "skill": "tkp-pelayanan",
+  "sub": "TKP",
+  "cat": "Pelayanan Publik",
+  "q": "Hasil survei kepuasan masyarakat menunjukkan unit Anda mendapat nilai rendah pada aspek “kejelasan informasi”. Sebagai anggota tim, Anda …",
+  "opts": [
+   {
+    "t": "Memperbaiki cara Anda sendiri dalam menjelaskan layanan kepada pemohon.",
+    "s": 3,
+    "n": "Baik, tetapi dampaknya terbatas."
+   },
+   {
+    "t": "Menunggu arahan pimpinan tentang langkah perbaikan.",
+    "s": 2,
+    "n": "Pasif."
+   },
+   {
+    "t": "Mengusulkan agar survei diulang karena responden mungkin tidak objektif.",
+    "s": 1,
+    "n": "Defensif, menyangkal masalah."
+   },
+   {
+    "t": "Menganalisis komentar survei, mengusulkan perbaikan konkret (alur layanan visual, FAQ, papan informasi), dan menawarkan diri ikut menyusunnya.",
+    "s": 5,
+    "n": "Berbasis data, konkret, dan proaktif."
+   },
+   {
+    "t": "Mengusulkan rapat evaluasi untuk membahas hasil survei.",
+    "s": 4,
+    "n": "Langkah baik, tetapi belum ada usulan konkret."
+   }
+  ],
+  "exp": "Umpan balik masyarakat adalah <b>data perbaikan</b>, bukan ancaman. Skor tertinggi: analisis + solusi konkret + kesediaan terlibat.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-006",
+  "skill": "tkp-pelayanan",
+  "sub": "TKP",
+  "cat": "Pelayanan Publik",
+  "q": "Seorang kenalan dekat meminta Anda “mendahulukan” berkasnya agar cepat selesai tanpa antre. Respons Anda …",
+  "opts": [
+   {
+    "t": "Menolak dengan tegas dan menegurnya.",
+    "s": 3,
+    "n": "Prinsip benar, tetapi kurang santun."
+   },
+   {
+    "t": "Memprosesnya lebih dulu karena hanya sekali.",
+    "s": 1,
+    "n": "Diskriminatif."
+   },
+   {
+    "t": "Mengarahkannya ke rekan lain agar Anda tidak sungkan.",
+    "s": 2,
+    "n": "Menghindar."
+   },
+   {
+    "t": "Menerima berkasnya dan memprosesnya sesuai urutan tanpa memberi tahu.",
+    "s": 4,
+    "n": "Adil, tetapi komunikasi kurang transparan."
+   },
+   {
+    "t": "Menolak dengan santun, menjelaskan bahwa semua berkas diproses sesuai urutan, dan memberi informasi estimasi waktu serta cara memantaunya.",
+    "s": 5,
+    "n": "Adil, santun, dan informatif."
+   }
+  ],
+  "exp": "Asas pelayanan publik: <b>persamaan perlakuan/tidak diskriminatif</b>. Skor tertinggi diberikan pada penolakan yang santun dan tetap membantu.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-007",
+  "skill": "tkp-pelayanan",
+  "sub": "TKP",
+  "cat": "Pelayanan Publik",
+  "q": "Sistem antrean daring tiba-tiba mati pada jam sibuk dan warga mulai menumpuk. Anda …",
+  "opts": [
+   {
+    "t": "Melapor ke tim TI dan menunggu sistem pulih.",
+    "s": 2,
+    "n": "Layanan berhenti."
+   },
+   {
+    "t": "Mengumumkan gangguan dan meminta warga bersabar.",
+    "s": 4,
+    "n": "Komunikatif, tetapi belum ada solusi."
+   },
+   {
+    "t": "Menerapkan antrean manual tanpa menjelaskan apa yang terjadi.",
+    "s": 3,
+    "n": "Layanan jalan, tetapi tanpa komunikasi."
+   },
+   {
+    "t": "Segera menerapkan antrean manual bernomor sesuai rencana kontinjensi, menginformasikan situasi kepada warga, dan melaporkan gangguan ke tim TI.",
+    "s": 5,
+    "n": "Cepat, terkoordinasi, komunikatif."
+   },
+   {
+    "t": "Melayani warga yang paling dekat dengan loket terlebih dahulu.",
+    "s": 1,
+    "n": "Tidak adil dan memicu kericuhan."
+   }
+  ],
+  "exp": "Pelayanan prima membutuhkan <b>kesiapan kontinjensi</b> dan <b>komunikasi</b>. Diam menunggu sistem pulih berarti layanan terhenti.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-008",
+  "skill": "tkp-pelayanan",
+  "sub": "TKP",
+  "cat": "Pelayanan Publik",
+  "q": "Anda bertugas di layanan pengaduan. Sebuah aduan masuk dengan bahasa kasar, tetapi isinya menunjukkan masalah nyata pada layanan unit Anda. Anda …",
+  "opts": [
+   {
+    "t": "Meneruskan aduan ke atasan tanpa catatan.",
+    "s": 2,
+    "n": "Pasif."
+   },
+   {
+    "t": "Menolak memproses aduan karena tidak sopan.",
+    "s": 1,
+    "n": "Mengabaikan masalah nyata."
+   },
+   {
+    "t": "Membalas dengan penjelasan panjang bahwa unit Anda sudah bekerja keras.",
+    "s": 3,
+    "n": "Defensif, meski merespons."
+   },
+   {
+    "t": "Menindaklanjuti substansi aduan sesuai prosedur, merespons dengan bahasa santun, dan mencatat masalahnya untuk perbaikan.",
+    "s": 5,
+    "n": "Memisahkan nada dari substansi."
+   },
+   {
+    "t": "Memproses aduan sambil mengingatkan pengadu agar menjaga bahasa.",
+    "s": 4,
+    "n": "Baik, tetapi teguran bisa terkesan defensif."
+   }
+  ],
+  "exp": "Pelayan publik yang profesional <b>fokus pada substansi masalah</b>, tidak terpancing nada penyampaian.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-009",
+  "skill": "tkp-jejaring",
+  "sub": "TKP",
+  "cat": "Jejaring Kerja",
+  "q": "Program yang Anda tangani membutuhkan data dari instansi lain, tetapi permintaan resmi Anda belum dibalas selama dua minggu. Anda …",
+  "opts": [
+   {
+    "t": "Meminta atasan Anda menghubungi pimpinan instansi tersebut.",
+    "s": 2,
+    "n": "Langsung eskalasi."
+   },
+   {
+    "t": "Mencari data serupa dari sumber terbuka sebagai alternatif sementara, sambil tetap menunggu balasan.",
+    "s": 4,
+    "n": "Adaptif, tetapi belum membangun komunikasi."
+   },
+   {
+    "t": "Mengirim surat resmi kedua dengan tembusan ke pimpinan instansi tersebut.",
+    "s": 3,
+    "n": "Prosedural, tetapi berisiko merusak relasi."
+   },
+   {
+    "t": "Menunggu karena surat resmi sudah dikirim.",
+    "s": 1,
+    "n": "Pasif."
+   },
+   {
+    "t": "Menghubungi PIC di instansi tersebut untuk memahami kendalanya, menawarkan format data yang memudahkan, dan menindaklanjuti dengan surat resmi bila perlu.",
+    "s": 5,
+    "n": "Membangun komunikasi dan solusi bersama."
+   }
+  ],
+  "exp": "Jejaring kerja yang efektif = <b>komunikasi personal + solusi bersama</b>, lalu eskalasi formal bila diperlukan.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-010",
+  "skill": "tkp-jejaring",
+  "sub": "TKP",
+  "cat": "Jejaring Kerja",
+  "q": "Dalam rapat lintas unit, ide Anda ditolak oleh peserta dari unit lain dengan alasan yang menurut Anda kurang tepat. Anda …",
+  "opts": [
+   {
+    "t": "Menjelaskan ulang ide Anda dengan contoh yang lebih konkret.",
+    "s": 4,
+    "n": "Baik, tetapi kurang mendengarkan pihak lain."
+   },
+   {
+    "t": "Menerima keputusan rapat tanpa berkomentar.",
+    "s": 2,
+    "n": "Pasif; ide yang mungkin berguna hilang."
+   },
+   {
+    "t": "Menanyakan alasan mereka lebih jauh, lalu menyampaikan data pendukung dan membuka kemungkinan menggabungkan ide kedua pihak.",
+    "s": 5,
+    "n": "Kolaboratif dan berbasis data."
+   },
+   {
+    "t": "Bersikeras mempertahankan ide karena yakin paling tepat.",
+    "s": 1,
+    "n": "Tidak kolaboratif."
+   },
+   {
+    "t": "Menyampaikan keberatan secara tertulis setelah rapat kepada pimpinan.",
+    "s": 3,
+    "n": "Saluran sah, tetapi tidak membangun dialog."
+   }
+  ],
+  "exp": "Nilai <b>Kolaboratif</b>: dengar dulu, lalu cari titik temu berbasis data.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-011",
+  "skill": "tkp-jejaring",
+  "sub": "TKP",
+  "cat": "Jejaring Kerja",
+  "q": "Anda diminta memimpin tim gabungan dari tiga instansi yang memiliki budaya kerja berbeda. Langkah pertama Anda …",
+  "opts": [
+   {
+    "t": "Membuat grup komunikasi daring dan langsung membagikan tugas.",
+    "s": 4,
+    "n": "Cepat, tetapi belum ada kesepakatan bersama."
+   },
+   {
+    "t": "Menerapkan cara kerja instansi Anda karena Anda pemimpinnya.",
+    "s": 1,
+    "n": "Tidak menghargai keragaman."
+   },
+   {
+    "t": "Membagi tugas berdasarkan instansi asal agar tidak terjadi gesekan.",
+    "s": 3,
+    "n": "Praktis, tetapi menciptakan sekat."
+   },
+   {
+    "t": "Meminta tiap instansi menunjuk koordinator dan menunggu usulan mereka.",
+    "s": 2,
+    "n": "Pasif."
+   },
+   {
+    "t": "Mengadakan pertemuan awal untuk menyepakati tujuan, peran, mekanisme komunikasi, dan jadwal bersama.",
+    "s": 5,
+    "n": "Fondasi kerja sama yang jelas."
+   }
+  ],
+  "exp": "Tim lintas instansi membutuhkan <b>kesepakatan bersama</b> sejak awal.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-012",
+  "skill": "tkp-jejaring",
+  "sub": "TKP",
+  "cat": "Jejaring Kerja",
+  "q": "Rekan dari unit lain meminta bantuan Anda menyelesaikan tugasnya yang mendesak, sementara pekerjaan Anda juga cukup banyak. Anda …",
+  "opts": [
+   {
+    "t": "Menyarankan ia meminta bantuan rekan lain yang lebih senggang.",
+    "s": 4,
+    "n": "Solutif, tetapi tidak terlibat langsung."
+   },
+   {
+    "t": "Menolak karena pekerjaan Anda sendiri belum selesai.",
+    "s": 2,
+    "n": "Kurang kolaboratif."
+   },
+   {
+    "t": "Menilai prioritas pekerjaan sendiri, lalu membantu pada bagian yang sesuai kapasitas dan keahlian Anda tanpa mengorbankan tenggat Anda.",
+    "s": 5,
+    "n": "Kolaboratif dan bertanggung jawab."
+   },
+   {
+    "t": "Bersedia membantu jika ia mau membantu pekerjaan Anda.",
+    "s": 1,
+    "n": "Transaksional."
+   },
+   {
+    "t": "Membantu sepenuhnya meski pekerjaan Anda menjadi terlambat.",
+    "s": 3,
+    "n": "Kolaboratif, tetapi tanggung jawab sendiri terabaikan."
+   }
+  ],
+  "exp": "Keseimbangan antara <b>kolaborasi</b> dan <b>akuntabilitas</b> atas tugas sendiri.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-013",
+  "skill": "tkp-jejaring",
+  "sub": "TKP",
+  "cat": "Jejaring Kerja",
+  "q": "Anda mendapat kesempatan mewakili instansi di forum nasional. Setelah forum, Anda …",
+  "opts": [
+   {
+    "t": "Menyusun laporan berisi poin penting dan peluang kerja sama, membagikannya ke unit terkait, dan menindaklanjuti kontak yang relevan.",
+    "s": 5,
+    "n": "Memanfaatkan jejaring untuk organisasi."
+   },
+   {
+    "t": "Membagikan materi forum ke rekan satu unit.",
+    "s": 4,
+    "n": "Berbagi pengetahuan, tetapi peluang jejaring belum ditindaklanjuti."
+   },
+   {
+    "t": "Menyimpan kontak peserta untuk keperluan pribadi.",
+    "s": 1,
+    "n": "Manfaat bagi organisasi minim."
+   },
+   {
+    "t": "Mengunggah dokumentasi kegiatan di media sosial instansi.",
+    "s": 3,
+    "n": "Publikasi tanpa substansi kerja sama."
+   },
+   {
+    "t": "Melaporkan kehadiran kepada atasan.",
+    "s": 2,
+    "n": "Administratif saja."
+   }
+  ],
+  "exp": "Jejaring kerja bernilai jika <b>ditindaklanjuti untuk kepentingan organisasi</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-014",
+  "skill": "tkp-jejaring",
+  "sub": "TKP",
+  "cat": "Jejaring Kerja",
+  "q": "Dua anggota tim Anda berselisih tentang metode kerja sehingga pekerjaan tersendat. Sebagai ketua tim, Anda …",
+  "opts": [
+   {
+    "t": "Memindahkan salah satu anggota ke tugas lain.",
+    "s": 2,
+    "n": "Menghindari konflik."
+   },
+   {
+    "t": "Berbicara dengan masing-masing secara terpisah untuk memahami masalahnya.",
+    "s": 4,
+    "n": "Baik sebagai awal, tetapi belum ada penyelesaian bersama."
+   },
+   {
+    "t": "Memutuskan sendiri metode yang dipakai agar cepat.",
+    "s": 3,
+    "n": "Efisien, tetapi tanpa dialog."
+   },
+   {
+    "t": "Mempertemukan keduanya, meminta masing-masing menjelaskan alasan, lalu memfasilitasi kesepakatan berdasarkan tujuan tim.",
+    "s": 5,
+    "n": "Mediasi yang adil dan berorientasi tujuan."
+   },
+   {
+    "t": "Membiarkan mereka menyelesaikan sendiri.",
+    "s": 1,
+    "n": "Abai."
+   }
+  ],
+  "exp": "Pemimpin tim <b>memfasilitasi</b> penyelesaian konflik secara terbuka dan adil.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-015",
+  "skill": "tkp-jejaring",
+  "sub": "TKP",
+  "cat": "Jejaring Kerja",
+  "q": "Instansi Anda dan sebuah perguruan tinggi berencana bekerja sama dalam riset kebijakan. Hal yang paling penting Anda pastikan sejak awal adalah …",
+  "opts": [
+   {
+    "t": "Nama instansi dicantumkan sebagai pihak utama di semua publikasi.",
+    "s": 2,
+    "n": "Fokus pada citra."
+   },
+   {
+    "t": "Perguruan tinggi menanggung seluruh biaya.",
+    "s": 1,
+    "n": "Tidak setara."
+   },
+   {
+    "t": "Kesepakatan tertulis tentang tujuan, pembagian peran, kepemilikan data/hasil, dan jadwal.",
+    "s": 5,
+    "n": "Dasar kemitraan yang jelas dan akuntabel."
+   },
+   {
+    "t": "Hubungan baik dengan peneliti utama.",
+    "s": 3,
+    "n": "Penting, tetapi belum cukup."
+   },
+   {
+    "t": "Jadwal pertemuan rutin.",
+    "s": 4,
+    "n": "Baik, tetapi belum mencakup aspek pokok kemitraan."
+   }
+  ],
+  "exp": "Kemitraan yang sehat dimulai dari <b>kesepakatan yang jelas dan setara</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-016",
+  "skill": "tkp-jejaring",
+  "sub": "TKP",
+  "cat": "Jejaring Kerja",
+  "q": "Rekan baru di unit Anda terlihat kesulitan memahami sistem kerja dan sungkan bertanya. Anda …",
+  "opts": [
+   {
+    "t": "Memberinya dokumen SOP untuk dipelajari sendiri.",
+    "s": 3,
+    "n": "Membantu, tetapi minim interaksi."
+   },
+   {
+    "t": "Menunggu ia bertanya.",
+    "s": 2,
+    "n": "Pasif."
+   },
+   {
+    "t": "Menyapanya, menawarkan bantuan, menjelaskan alur kerja utama, dan memperkenalkannya kepada rekan-rekan terkait.",
+    "s": 5,
+    "n": "Membangun relasi dan transfer pengetahuan."
+   },
+   {
+    "t": "Menyampaikan kepada atasan bahwa rekan baru perlu pelatihan.",
+    "s": 4,
+    "n": "Solutif, tetapi tidak terlibat langsung."
+   },
+   {
+    "t": "Membiarkannya karena itu tanggung jawab atasan.",
+    "s": 1,
+    "n": "Abai."
+   }
+  ],
+  "exp": "Jejaring kerja juga berarti <b>membangun relasi internal</b> dan berbagi pengetahuan.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-017",
+  "skill": "tkp-sosbud",
+  "sub": "TKP",
+  "cat": "Sosial Budaya",
+  "q": "Di grup percakapan kantor, seorang rekan mengirim lelucon yang merendahkan suku tertentu. Beberapa rekan menanggapi dengan emoji tertawa. Anda …",
+  "opts": [
+   {
+    "t": "Diam saja agar suasana tidak canggung.",
+    "s": 1,
+    "n": "Membiarkan diskriminasi."
+   },
+   {
+    "t": "Melaporkannya langsung kepada pimpinan.",
+    "s": 3,
+    "n": "Saluran sah, tetapi melompati langkah dialog."
+   },
+   {
+    "t": "Mengirim pesan pribadi kepada pengirim agar tidak mengulanginya.",
+    "s": 4,
+    "n": "Baik, tetapi anggota grup lain tidak mendapat pesan bahwa hal itu tidak pantas."
+   },
+   {
+    "t": "Mengingatkan dengan santun di grup bahwa lelucon seperti itu dapat menyinggung, lalu berbicara langsung dengan pengirim secara pribadi.",
+    "s": 5,
+    "n": "Tegas, santun, dan menjaga hubungan."
+   },
+   {
+    "t": "Keluar dari grup.",
+    "s": 2,
+    "n": "Menghindar."
+   }
+  ],
+  "exp": "Menghargai keberagaman berarti <b>tidak diam</b> terhadap konten diskriminatif, dengan cara yang <b>santun</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-018",
+  "skill": "tkp-sosbud",
+  "sub": "TKP",
+  "cat": "Sosial Budaya",
+  "q": "Anda ditempatkan di daerah yang bahasa daerahnya tidak Anda kuasai, dan sebagian warga lansia tidak lancar berbahasa Indonesia. Anda …",
+  "opts": [
+   {
+    "t": "Tetap berbahasa Indonesia karena itu bahasa resmi pelayanan.",
+    "s": 2,
+    "n": "Benar secara aturan, tetapi pelayanan tidak efektif."
+   },
+   {
+    "t": "Meminta warga membawa anggota keluarga yang bisa berbahasa Indonesia.",
+    "s": 3,
+    "n": "Solusi, tetapi membebani warga."
+   },
+   {
+    "t": "Mempelajari ungkapan dasar bahasa setempat dan, bila perlu, meminta bantuan rekan/tokoh lokal sebagai penerjemah dalam pelayanan.",
+    "s": 5,
+    "n": "Adaptif dan melayani."
+   },
+   {
+    "t": "Mengajukan mutasi ke daerah asal.",
+    "s": 1,
+    "n": "Menghindar."
+   },
+   {
+    "t": "Meminta rekan lokal menangani warga lansia.",
+    "s": 4,
+    "n": "Solutif, tetapi Anda tidak beradaptasi."
+   }
+  ],
+  "exp": "Kemampuan <b>beradaptasi</b> dengan budaya lokal adalah inti dimensi sosial budaya.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-019",
+  "skill": "tkp-sosbud",
+  "sub": "TKP",
+  "cat": "Sosial Budaya",
+  "q": "Rekan Anda dari agama berbeda sedang menjalankan ibadah puasa, sementara tim Anda dijadwalkan makan siang bersama dengan mitra. Anda …",
+  "opts": [
+   {
+    "t": "Mengusulkan agar acara diubah menjadi pertemuan nonmakan atau buka puasa bersama, dengan mengonfirmasi preferensi rekan tersebut.",
+    "s": 5,
+    "n": "Inklusif dan menghormati."
+   },
+   {
+    "t": "Menjalankan rencana dan menyisihkan makanan untuk dibawa pulang rekan tersebut.",
+    "s": 3,
+    "n": "Niat baik, tetapi tetap mengecualikannya dari interaksi."
+   },
+   {
+    "t": "Tetap menjalankan rencana karena sudah dijadwalkan.",
+    "s": 2,
+    "n": "Kurang peka."
+   },
+   {
+    "t": "Meminta rekan tersebut tidak ikut agar tidak canggung.",
+    "s": 1,
+    "n": "Mengucilkan."
+   },
+   {
+    "t": "Bertanya kepada rekan tersebut apakah ia keberatan.",
+    "s": 4,
+    "n": "Menghormati, tetapi belum memberi solusi."
+   }
+  ],
+  "exp": "Toleransi aktif berarti <b>mengakomodasi</b>, bukan sekadar membiarkan.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-020",
+  "skill": "tkp-sosbud",
+  "sub": "TKP",
+  "cat": "Sosial Budaya",
+  "q": "Masyarakat di wilayah kerja Anda menolak program pemerintah karena dianggap bertentangan dengan adat setempat. Anda …",
+  "opts": [
+   {
+    "t": "Meminta aparat keamanan mengawal pelaksanaan program.",
+    "s": 1,
+    "n": "Represif."
+   },
+   {
+    "t": "Berdialog dengan tokoh adat untuk memahami keberatan dan mencari bentuk pelaksanaan yang selaras dengan adat tanpa menyimpang dari tujuan program.",
+    "s": 5,
+    "n": "Partisipatif dan kontekstual."
+   },
+   {
+    "t": "Melaksanakan program sesuai rencana karena merupakan kebijakan pemerintah.",
+    "s": 2,
+    "n": "Mengabaikan konteks sosial."
+   },
+   {
+    "t": "Melaporkan penolakan kepada atasan dan menunggu arahan.",
+    "s": 4,
+    "n": "Prosedural, tetapi kurang inisiatif."
+   },
+   {
+    "t": "Menunda program sampai masyarakat menerima.",
+    "s": 3,
+    "n": "Hati-hati, tetapi tanpa upaya aktif."
+   }
+  ],
+  "exp": "Pendekatan <b>partisipatif dan dialogis</b> mendapat skor tertinggi.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-021",
+  "skill": "tkp-sosbud",
+  "sub": "TKP",
+  "cat": "Sosial Budaya",
+  "q": "Seorang rekan sering diejek karena logat daerahnya yang kental. Anda …",
+  "opts": [
+   {
+    "t": "Menegur pelaku ejekan secara santun dan menunjukkan dukungan kepada rekan tersebut.",
+    "s": 5,
+    "n": "Melindungi dan menegakkan rasa hormat."
+   },
+   {
+    "t": "Ikut tertawa agar tidak dianggap berbeda.",
+    "s": 1,
+    "n": "Ikut merundung."
+   },
+   {
+    "t": "Menyarankan rekan tersebut berlatih mengubah logatnya.",
+    "s": 2,
+    "n": "Menyalahkan korban."
+   },
+   {
+    "t": "Melaporkan kepada atasan agar ditegur.",
+    "s": 4,
+    "n": "Tepat bila berulang, tetapi tidak menunjukkan sikap pribadi."
+   },
+   {
+    "t": "Berbicara dengan rekan tersebut agar tidak memasukkan ke hati.",
+    "s": 3,
+    "n": "Empati, tetapi pelaku dibiarkan."
+   }
+  ],
+  "exp": "Keberagaman logat adalah kekayaan budaya; perundungan harus <b>dihentikan</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-022",
+  "skill": "tkp-sosbud",
+  "sub": "TKP",
+  "cat": "Sosial Budaya",
+  "q": "Dalam rapat, peserta dari kalangan senior cenderung mendominasi, sementara anggota muda dan perempuan jarang berbicara. Sebagai pemimpin rapat, Anda …",
+  "opts": [
+   {
+    "t": "Menyampaikan bahwa semua boleh berbicara di awal rapat.",
+    "s": 2,
+    "n": "Pasif."
+   },
+   {
+    "t": "Membatasi waktu bicara peserta senior.",
+    "s": 3,
+    "n": "Adil, tetapi berisiko menyinggung."
+   },
+   {
+    "t": "Membiarkan rapat berjalan apa adanya karena senior lebih berpengalaman.",
+    "s": 1,
+    "n": "Tidak inklusif."
+   },
+   {
+    "t": "Secara aktif memberi kesempatan bicara kepada semua peserta, misalnya dengan putaran pendapat, tanpa mengurangi rasa hormat kepada yang senior.",
+    "s": 5,
+    "n": "Inklusif dan tetap santun."
+   },
+   {
+    "t": "Meminta masukan tertulis setelah rapat dari peserta yang tidak berbicara.",
+    "s": 4,
+    "n": "Alternatif baik, tetapi tidak mengubah dinamika rapat."
+   }
+  ],
+  "exp": "Inklusivitas membutuhkan <b>fasilitasi aktif</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-023",
+  "skill": "tkp-sosbud",
+  "sub": "TKP",
+  "cat": "Sosial Budaya",
+  "q": "Anda menyadari bahwa materi sosialisasi program yang Anda buat hanya memuat foto dari satu daerah, padahal sasaran program bersifat nasional. Anda …",
+  "opts": [
+   {
+    "t": "Merevisi materi dengan visual yang mewakili keragaman daerah dan kelompok sasaran sebelum disebarkan.",
+    "s": 5,
+    "n": "Representasi yang adil."
+   },
+   {
+    "t": "Menambahkan catatan bahwa program berlaku nasional.",
+    "s": 3,
+    "n": "Perbaikan minim."
+   },
+   {
+    "t": "Meminta pendapat rekan dari berbagai daerah sebelum merevisi.",
+    "s": 4,
+    "n": "Partisipatif, tetapi belum memperbaiki."
+   },
+   {
+    "t": "Tetap menyebarkan karena substansinya sudah benar.",
+    "s": 1,
+    "n": "Mengabaikan representasi."
+   },
+   {
+    "t": "Meminta tim desain membuat versi baru untuk tahun depan.",
+    "s": 2,
+    "n": "Menunda perbaikan."
+   }
+  ],
+  "exp": "Kepekaan terhadap <b>representasi keragaman</b> dalam komunikasi publik.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-024",
+  "skill": "tkp-tik",
+  "sub": "TKP",
+  "cat": "Teknologi Informasi dan Komunikasi",
+  "q": "Anda menerima surel yang tampak berasal dari bagian TI, meminta Anda mengklik tautan untuk “memperbarui kata sandi dalam 1 jam”. Anda …",
+  "opts": [
+   {
+    "t": "Tidak mengklik tautan, memverifikasi ke bagian TI melalui kanal resmi, dan melaporkan surel tersebut sebagai dugaan phishing.",
+    "s": 5,
+    "n": "Waspada dan melindungi organisasi."
+   },
+   {
+    "t": "Mengikuti instruksi karena tenggat waktunya singkat.",
+    "s": 1,
+    "n": "Masuk perangkap rekayasa sosial."
+   },
+   {
+    "t": "Mengklik tautan, tetapi tidak memasukkan kata sandi.",
+    "s": 2,
+    "n": "Mengklik saja sudah berisiko."
+   },
+   {
+    "t": "Mengabaikan surel tersebut.",
+    "s": 3,
+    "n": "Aman bagi diri sendiri, tetapi tidak melapor."
+   },
+   {
+    "t": "Meneruskan surel ke rekan-rekan agar berhati-hati.",
+    "s": 4,
+    "n": "Niat baik, tetapi menyebarkan tautan berbahaya. Lebih baik melapor ke TI."
+   }
+  ],
+  "exp": "Ciri phishing: <b>urgensi palsu</b> dan tautan. Respons terbaik: verifikasi melalui kanal resmi lalu laporkan.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-025",
+  "skill": "tkp-tik",
+  "sub": "TKP",
+  "cat": "Teknologi Informasi dan Komunikasi",
+  "q": "Instansi Anda menerapkan aplikasi tata naskah dinas elektronik baru. Banyak rekan senior kesulitan menggunakannya. Anda …",
+  "opts": [
+   {
+    "t": "Menawarkan pendampingan, membuat panduan singkat langkah demi langkah, dan mengumpulkan kendala untuk disampaikan ke pengembang.",
+    "s": 5,
+    "n": "Adaptif, membantu, dan memberi umpan balik."
+   },
+   {
+    "t": "Mengusulkan agar sistem lama tetap dipakai berdampingan.",
+    "s": 2,
+    "n": "Menghambat transformasi."
+   },
+   {
+    "t": "Mengerjakan tugas-tugas mereka di aplikasi agar cepat.",
+    "s": 1,
+    "n": "Tidak memberdayakan dan berisiko pada akses akun."
+   },
+   {
+    "t": "Membantu rekan yang bertanya saja.",
+    "s": 3,
+    "n": "Reaktif."
+   },
+   {
+    "t": "Mengusulkan pelatihan tambahan kepada bagian SDM.",
+    "s": 4,
+    "n": "Solutif, tetapi tidak langsung membantu."
+   }
+  ],
+  "exp": "Nilai <b>Adaptif</b>: mendukung transformasi digital dengan memberdayakan orang lain.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-026",
+  "skill": "tkp-tik",
+  "sub": "TKP",
+  "cat": "Teknologi Informasi dan Komunikasi",
+  "q": "Atasan meminta Anda mengirim data pribadi seluruh pegawai (NIK, alamat, rekening) melalui grup percakapan instan karena “lebih cepat”. Anda …",
+  "opts": [
+   {
+    "t": "Mengirim melalui pesan pribadi kepada atasan, bukan ke grup.",
+    "s": 3,
+    "n": "Lebih baik, tetapi kanal belum tentu aman."
+   },
+   {
+    "t": "Menyarankan pengiriman melalui kanal resmi yang aman (misalnya surel dinas terenkripsi/sistem internal), lalu segera mengirimkannya melalui kanal tersebut.",
+    "s": 5,
+    "n": "Melindungi data dan tetap memenuhi kebutuhan atasan."
+   },
+   {
+    "t": "Menolak mengirim data tersebut.",
+    "s": 2,
+    "n": "Menolak tanpa solusi."
+   },
+   {
+    "t": "Mengirim melalui grup karena itu perintah atasan.",
+    "s": 1,
+    "n": "Berisiko kebocoran data pribadi."
+   },
+   {
+    "t": "Mengirim berkas yang diberi kata sandi melalui grup.",
+    "s": 4,
+    "n": "Ada perlindungan, tetapi tetap tersebar ke banyak pihak."
+   }
+  ],
+  "exp": "Pelindungan data pribadi: gunakan <b>kanal resmi yang aman</b> dan prinsip <b>akses seperlunya</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-027",
+  "skill": "tkp-tik",
+  "sub": "TKP",
+  "cat": "Teknologi Informasi dan Komunikasi",
+  "q": "Anda melihat informasi tentang kebijakan instansi yang belum diumumkan secara resmi beredar di media sosial dan menimbulkan kegaduhan. Anda …",
+  "opts": [
+   {
+    "t": "Memberi klarifikasi pribadi di kolom komentar.",
+    "s": 2,
+    "n": "Bukan juru bicara resmi."
+   },
+   {
+    "t": "Membagikan unggahan tersebut di grup kantor untuk dibahas.",
+    "s": 1,
+    "n": "Memperluas penyebaran."
+   },
+   {
+    "t": "Mengabaikannya karena bukan tugas Anda.",
+    "s": 3,
+    "n": "Tidak memperburuk, tetapi pasif."
+   },
+   {
+    "t": "Mengonfirmasi kebenarannya kepada atasan.",
+    "s": 4,
+    "n": "Baik, tetapi belum mendorong klarifikasi publik."
+   },
+   {
+    "t": "Tidak menanggapi atau menyebarkannya, lalu melaporkannya kepada humas/pimpinan agar klarifikasi resmi segera disiapkan.",
+    "s": 5,
+    "n": "Menjaga informasi resmi dan mendukung klarifikasi."
+   }
+  ],
+  "exp": "Komunikasi publik instansi melalui <b>kanal resmi</b>; ASN berperan melaporkan, bukan berspekulasi.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-028",
+  "skill": "tkp-tik",
+  "sub": "TKP",
+  "cat": "Teknologi Informasi dan Komunikasi",
+  "q": "Unit Anda masih merekap data layanan secara manual di kertas sehingga laporan bulanan sering terlambat. Anda …",
+  "opts": [
+   {
+    "t": "Mengusulkan digitalisasi dalam rapat unit.",
+    "s": 4,
+    "n": "Baik, tetapi tanpa prototipe."
+   },
+   {
+    "t": "Lembur agar laporan tepat waktu.",
+    "s": 3,
+    "n": "Bertanggung jawab, tetapi tidak menyelesaikan akar masalah."
+   },
+   {
+    "t": "Merancang template digital sederhana (misalnya spreadsheet/formulir daring), mengujinya, lalu mengusulkannya kepada atasan dengan perbandingan waktu kerja.",
+    "s": 5,
+    "n": "Inovatif, teruji, berbasis data."
+   },
+   {
+    "t": "Mengusulkan pembelian aplikasi mahal.",
+    "s": 2,
+    "n": "Solusi belum tentu proporsional."
+   },
+   {
+    "t": "Menunggu sistem dari pusat.",
+    "s": 1,
+    "n": "Pasif."
+   }
+  ],
+  "exp": "Pemanfaatan TIK yang baik: <b>sederhana, teruji, dan terukur dampaknya</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-029",
+  "skill": "tkp-tik",
+  "sub": "TKP",
+  "cat": "Teknologi Informasi dan Komunikasi",
+  "q": "Rekan Anda menggunakan aplikasi kecerdasan buatan publik untuk merangkum dokumen internal yang bersifat terbatas. Anda …",
+  "opts": [
+   {
+    "t": "Menyarankan ia menghapus bagian sensitif sebelum mengunggah.",
+    "s": 4,
+    "n": "Mengurangi risiko, tetapi klasifikasi dokumen tetap terlanggar."
+   },
+   {
+    "t": "Mengingatkannya bahwa dokumen terbatas tidak boleh diunggah ke layanan publik, dan mendorong penggunaan alat yang disetujui instansi.",
+    "s": 5,
+    "n": "Melindungi informasi tanpa menolak teknologi."
+   },
+   {
+    "t": "Melaporkannya kepada atasan tanpa berbicara dengannya.",
+    "s": 3,
+    "n": "Saluran sah, tetapi melompati dialog."
+   },
+   {
+    "t": "Ikut menggunakan karena praktis.",
+    "s": 1,
+    "n": "Risiko kebocoran."
+   },
+   {
+    "t": "Membiarkan karena semua orang melakukannya.",
+    "s": 2,
+    "n": "Konformitas."
+   }
+  ],
+  "exp": "Pemanfaatan AI harus mematuhi <b>klasifikasi informasi dan keamanan data</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-030",
+  "skill": "tkp-tik",
+  "sub": "TKP",
+  "cat": "Teknologi Informasi dan Komunikasi",
+  "q": "Laptop dinas Anda tertinggal di kendaraan umum. Laptop tersebut berisi data kerja. Langkah pertama Anda …",
+  "opts": [
+   {
+    "t": "Segera melaporkan kehilangan ke bagian TI/atasan agar akses akun dan data diamankan (misalnya mengganti kata sandi atau penguncian jarak jauh), lalu berupaya mencarinya.",
+    "s": 5,
+    "n": "Prioritas: amankan data."
+   },
+   {
+    "t": "Menunggu sampai yakin laptop benar-benar hilang.",
+    "s": 1,
+    "n": "Menunda penanganan."
+   },
+   {
+    "t": "Melapor ke operator kendaraan umum.",
+    "s": 4,
+    "n": "Langkah baik, tetapi keamanan data belum ditangani."
+   },
+   {
+    "t": "Mengganti kata sandi akun pribadi saja.",
+    "s": 2,
+    "n": "Belum mencakup sistem dinas."
+   },
+   {
+    "t": "Mencari laptop terlebih dahulu sebelum melapor.",
+    "s": 3,
+    "n": "Risiko data terbuka lebih lama."
+   }
+  ],
+  "exp": "Respons insiden keamanan: <b>laporkan dan amankan akses secepatnya</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-031",
+  "skill": "tkp-profesional",
+  "sub": "TKP",
+  "cat": "Profesionalisme",
+  "q": "Anda ditugaskan pada pekerjaan di luar keahlian Anda dengan tenggat dua minggu. Anda …",
+  "opts": [
+   {
+    "t": "Menerima dan mengerjakan semampunya.",
+    "s": 4,
+    "n": "Bertanggung jawab, tetapi kurang terencana."
+   },
+   {
+    "t": "Mempelajari hal yang diperlukan, berkonsultasi dengan ahli/rekan yang kompeten, dan menyusun rencana kerja agar tenggat terpenuhi.",
+    "s": 5,
+    "n": "Bertanggung jawab dan mau belajar."
+   },
+   {
+    "t": "Menerima, tetapi meminta tenggat diperpanjang.",
+    "s": 3,
+    "n": "Wajar, tetapi belum menunjukkan upaya."
+   },
+   {
+    "t": "Menolak karena bukan bidang Anda.",
+    "s": 1,
+    "n": "Tidak adaptif."
+   },
+   {
+    "t": "Meminta rekan yang ahli mengerjakannya.",
+    "s": 2,
+    "n": "Melempar tugas."
+   }
+  ],
+  "exp": "Profesional = <b>bertanggung jawab, terencana, dan terus belajar</b> (nilai Kompeten).",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-032",
+  "skill": "tkp-profesional",
+  "sub": "TKP",
+  "cat": "Profesionalisme",
+  "q": "Anda menyadari ada kesalahan angka pada laporan yang sudah Anda serahkan dan sedang dipakai atasan untuk rapat sore ini. Anda …",
+  "opts": [
+   {
+    "t": "Mengirim versi perbaikan melalui pesan singkat tanpa penjelasan.",
+    "s": 4,
+    "n": "Cepat, tetapi kurang jelas."
+   },
+   {
+    "t": "Memberi tahu atasan setelah rapat selesai.",
+    "s": 3,
+    "n": "Terlambat."
+   },
+   {
+    "t": "Memperbaiki di dokumen sumber tanpa memberi tahu atasan.",
+    "s": 2,
+    "n": "Atasan tetap memakai data salah."
+   },
+   {
+    "t": "Segera memberi tahu atasan, menyerahkan versi yang sudah dikoreksi, dan menjelaskan dampaknya secara singkat.",
+    "s": 5,
+    "n": "Jujur, cepat, dan bertanggung jawab."
+   },
+   {
+    "t": "Diam karena selisihnya kecil.",
+    "s": 1,
+    "n": "Tidak jujur."
+   }
+  ],
+  "exp": "Akuntabilitas berarti <b>mengakui dan memperbaiki kesalahan secepatnya</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-033",
+  "skill": "tkp-profesional",
+  "sub": "TKP",
+  "cat": "Profesionalisme",
+  "q": "Atasan memberikan instruksi yang menurut Anda kurang efisien, tetapi tidak melanggar aturan. Anda …",
+  "opts": [
+   {
+    "t": "Menjalankan instruksi tanpa komentar.",
+    "s": 3,
+    "n": "Taat, tetapi pasif."
+   },
+   {
+    "t": "Menjalankan cara Anda sendiri karena hasilnya sama.",
+    "s": 1,
+    "n": "Tidak taat."
+   },
+   {
+    "t": "Menunda pekerjaan sampai atasan setuju dengan usulan Anda.",
+    "s": 2,
+    "n": "Menghambat pekerjaan."
+   },
+   {
+    "t": "Menjalankan instruksi sambil menyampaikan usulan alternatif yang lebih efisien secara santun dan berbasis data.",
+    "s": 5,
+    "n": "Taat dan konstruktif."
+   },
+   {
+    "t": "Menyampaikan usulan sebelum mengerjakan dan menunggu jawaban.",
+    "s": 4,
+    "n": "Konstruktif, tetapi bisa menunda."
+   }
+  ],
+  "exp": "Profesionalisme: <b>loyal pada instruksi yang sah</b> dan <b>proaktif memberi masukan</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-034",
+  "skill": "tkp-profesional",
+  "sub": "TKP",
+  "cat": "Profesionalisme",
+  "q": "Rekan kerja meminta Anda menandatangani daftar hadir kegiatan atas namanya karena ia berhalangan. Anda …",
+  "opts": [
+   {
+    "t": "Menandatangani karena hanya formalitas.",
+    "s": 1,
+    "n": "Pemalsuan."
+   },
+   {
+    "t": "Menolak tanpa penjelasan.",
+    "s": 3,
+    "n": "Benar, tetapi kurang santun."
+   },
+   {
+    "t": "Memberi tahu panitia bahwa rekan tersebut berhalangan.",
+    "s": 4,
+    "n": "Jujur, tetapi tanpa komunikasi dengan rekan."
+   },
+   {
+    "t": "Menolak dengan santun dan menyarankannya mengurus izin sesuai prosedur.",
+    "s": 5,
+    "n": "Jujur dan solutif."
+   },
+   {
+    "t": "Menandatangani dengan catatan kecil “diwakilkan”.",
+    "s": 2,
+    "n": "Tetap tidak sah."
+   }
+  ],
+  "exp": "Integritas administrasi: <b>tidak memalsukan dokumen</b> sekecil apa pun.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-035",
+  "skill": "tkp-profesional",
+  "sub": "TKP",
+  "cat": "Profesionalisme",
+  "q": "Anda memiliki tiga tugas dengan tenggat yang sama, dan tidak mungkin menyelesaikan semuanya tepat waktu dengan kualitas baik. Anda …",
+  "opts": [
+   {
+    "t": "Lembur tanpa memberi tahu siapa pun.",
+    "s": 3,
+    "n": "Berusaha, tetapi berisiko tetap gagal."
+   },
+   {
+    "t": "Meminta bantuan rekan untuk salah satu tugas.",
+    "s": 4,
+    "n": "Solutif, tetapi tanpa koordinasi dengan atasan."
+   },
+   {
+    "t": "Mengerjakan yang paling mudah dulu.",
+    "s": 1,
+    "n": "Tidak berbasis prioritas."
+   },
+   {
+    "t": "Memetakan prioritas berdasarkan dampak, lalu berkomunikasi dengan atasan untuk menyepakati urutan atau penyesuaian tenggat.",
+    "s": 5,
+    "n": "Manajemen prioritas yang transparan."
+   },
+   {
+    "t": "Mengerjakan semuanya sekaligus dengan kualitas seadanya.",
+    "s": 2,
+    "n": "Kualitas dikorbankan."
+   }
+  ],
+  "exp": "<b>Komunikasi proaktif</b> soal kapasitas adalah tanda profesionalisme.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-036",
+  "skill": "tkp-profesional",
+  "sub": "TKP",
+  "cat": "Profesionalisme",
+  "q": "Anda tidak terpilih mengikuti pelatihan kepemimpinan yang sangat Anda inginkan, sedangkan rekan yang menurut Anda kurang berprestasi terpilih. Anda …",
+  "opts": [
+   {
+    "t": "Mengeluhkannya kepada rekan kerja.",
+    "s": 2,
+    "n": "Tidak konstruktif."
+   },
+   {
+    "t": "Menerima keputusan dan tetap bekerja seperti biasa.",
+    "s": 4,
+    "n": "Profesional, tetapi tidak ada pembelajaran."
+   },
+   {
+    "t": "Menurunkan kinerja karena merasa tidak dihargai.",
+    "s": 1,
+    "n": "Tidak profesional."
+   },
+   {
+    "t": "Mengajukan keberatan resmi.",
+    "s": 3,
+    "n": "Hak, tetapi belum tentu berdasar."
+   },
+   {
+    "t": "Meminta umpan balik kepada atasan tentang kriteria seleksi dan menyusun rencana pengembangan diri.",
+    "s": 5,
+    "n": "Reflektif dan berorientasi perbaikan."
+   }
+  ],
+  "exp": "Respons profesional terhadap kekecewaan: <b>cari umpan balik dan kembangkan diri</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-037",
+  "skill": "tkp-profesional",
+  "sub": "TKP",
+  "cat": "Profesionalisme",
+  "q": "Menjelang akhir jam kerja, Anda mendapat tugas mendesak yang harus selesai malam itu, padahal Anda sudah memiliki janji keluarga. Anda …",
+  "opts": [
+   {
+    "t": "Mengerjakan sebagian, lalu pulang tanpa memberi kabar.",
+    "s": 1,
+    "n": "Tidak akuntabel."
+   },
+   {
+    "t": "Menolak karena di luar jam kerja.",
+    "s": 2,
+    "n": "Kurang tanggung jawab dalam keadaan mendesak."
+   },
+   {
+    "t": "Menyelesaikan tugas dan meminta izin datang terlambat esok hari.",
+    "s": 4,
+    "n": "Bertanggung jawab, tetapi belum mencari solusi bersama."
+   },
+   {
+    "t": "Menilai apa yang bisa dikerjakan segera, menyelesaikan bagian kritis, lalu berkoordinasi dengan atasan atau rekan untuk sisa pekerjaan bila tidak memungkinkan.",
+    "s": 5,
+    "n": "Tanggung jawab dengan komunikasi."
+   },
+   {
+    "t": "Membatalkan janji keluarga tanpa mempertimbangkan pilihan lain.",
+    "s": 3,
+    "n": "Berkomitmen, tetapi tidak mempertimbangkan alternatif."
+   }
+  ],
+  "exp": "Profesionalisme menyeimbangkan <b>tanggung jawab</b> dan <b>koordinasi</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-038",
+  "skill": "tkp-profesional",
+  "sub": "TKP",
+  "cat": "Profesionalisme",
+  "q": "Anda diminta menilai kinerja bawahan yang juga teman dekat Anda, dan kinerjanya tahun ini di bawah target. Anda …",
+  "opts": [
+   {
+    "t": "Memberi nilai baik demi menjaga pertemanan.",
+    "s": 1,
+    "n": "Tidak objektif."
+   },
+   {
+    "t": "Meminta pejabat lain menilainya.",
+    "s": 2,
+    "n": "Menghindar, kecuali ada aturan konflik kepentingan."
+   },
+   {
+    "t": "Membicarakan kinerjanya terlebih dahulu, lalu memberi nilai sesuai bukti.",
+    "s": 4,
+    "n": "Baik, tetapi tanpa rencana perbaikan."
+   },
+   {
+    "t": "Memberi nilai sesuai bukti tanpa membahasnya.",
+    "s": 3,
+    "n": "Objektif, tetapi tidak membina."
+   },
+   {
+    "t": "Menilai secara objektif berdasarkan bukti, lalu memberi umpan balik dan rencana perbaikan secara empatik.",
+    "s": 5,
+    "n": "Objektif dan suportif."
+   }
+  ],
+  "exp": "Penilaian kinerja harus <b>objektif</b> dan disertai <b>pembinaan</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-039",
+  "skill": "tkp-radikalisme",
+  "sub": "TKP",
+  "cat": "Anti-Radikalisme",
+  "q": "Seorang rekan mulai sering membagikan konten yang menyebut sistem negara “tidak sah” dan mengajak tidak mematuhi hukum. Anda …",
+  "opts": [
+   {
+    "t": "Membantah unggahannya di grup secara terbuka.",
+    "s": 4,
+    "n": "Berani, tetapi berisiko konfrontatif."
+   },
+   {
+    "t": "Langsung melaporkannya ke aparat tanpa berbicara dengannya.",
+    "s": 3,
+    "n": "Tepat jika ada ancaman nyata, tetapi melompati pendekatan persuasif."
+   },
+   {
+    "t": "Mengajaknya berdialog secara pribadi untuk memahami pandangannya, menyampaikan rujukan yang tepat, dan melaporkan ke saluran resmi bila mengarah pada ajakan melanggar hukum.",
+    "s": 5,
+    "n": "Dialog + pencegahan + jalur resmi."
+   },
+   {
+    "t": "Mengabaikannya karena itu hak berpendapat.",
+    "s": 2,
+    "n": "Mengabaikan sinyal bahaya."
+   },
+   {
+    "t": "Menjauhinya dan mengeluarkannya dari grup.",
+    "s": 1,
+    "n": "Pengucilan dapat memperkuat radikalisasi."
+   }
+  ],
+  "exp": "Pencegahan radikalisme: <b>pendekatan dialogis</b> dan <b>penggunaan saluran resmi</b> bila diperlukan. Pengucilan cenderung memperparah.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-040",
+  "skill": "tkp-radikalisme",
+  "sub": "TKP",
+  "cat": "Anti-Radikalisme",
+  "q": "Anda diundang mengikuti kajian di luar kantor. Ternyata materinya mengajarkan bahwa kelompok lain harus dimusuhi. Anda …",
+  "opts": [
+   {
+    "t": "Tetap mengikuti agar tidak dianggap tidak setia kawan.",
+    "s": 1,
+    "n": "Terpapar."
+   },
+   {
+    "t": "Mengajak teman lain untuk ikut menilai.",
+    "s": 2,
+    "n": "Berpotensi menyebarkan paparan."
+   },
+   {
+    "t": "Berhenti hadir tanpa melakukan apa pun.",
+    "s": 4,
+    "n": "Melindungi diri, tetapi tidak ada pencegahan."
+   },
+   {
+    "t": "Tidak mengikuti kajian tersebut lagi, mencari rujukan dari sumber yang kredibel dan moderat, serta melaporkan bila ada ajakan kekerasan.",
+    "s": 5,
+    "n": "Waspada dan bertindak tepat."
+   },
+   {
+    "t": "Tetap hadir untuk membantah materi di forum itu.",
+    "s": 3,
+    "n": "Berani, tetapi berisiko."
+   }
+  ],
+  "exp": "Kenali <b>ciri radikalisme</b>: intoleransi dan permusuhan terhadap kelompok lain.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-041",
+  "skill": "tkp-radikalisme",
+  "sub": "TKP",
+  "cat": "Anti-Radikalisme",
+  "q": "Sebuah akun anonim meminta donasi untuk “perjuangan” dengan narasi kebencian terhadap pemerintah. Teman Anda bertanya apakah sebaiknya ia ikut menyumbang. Anda …",
+  "opts": [
+   {
+    "t": "Menyarankan agar ia tidak menyumbang, menjelaskan risikonya (dana bisa disalahgunakan untuk aktivitas ilegal), dan mengajak melaporkan akun tersebut.",
+    "s": 5,
+    "n": "Edukatif dan preventif."
+   },
+   {
+    "t": "Menyarankan ia mencari tahu lebih lanjut sebelum menyumbang.",
+    "s": 3,
+    "n": "Hati-hati, tetapi tidak tegas."
+   },
+   {
+    "t": "Menyarankan ia menyumbang sedikit saja.",
+    "s": 1,
+    "n": "Mendukung aktivitas berisiko."
+   },
+   {
+    "t": "Menyarankan ia menyumbang ke lembaga resmi saja.",
+    "s": 4,
+    "n": "Benar, tetapi tidak mengedukasi tentang risikonya."
+   },
+   {
+    "t": "Mengatakan itu keputusannya sendiri.",
+    "s": 2,
+    "n": "Lepas tangan."
+   }
+  ],
+  "exp": "Pendanaan adalah salah satu jalur dukungan bagi kelompok radikal. ASN berperan <b>mengedukasi dan melaporkan</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-042",
+  "skill": "tkp-radikalisme",
+  "sub": "TKP",
+  "cat": "Anti-Radikalisme",
+  "q": "Di lingkungan tempat tinggal Anda, ada kelompok yang menolak kegiatan kelompok agama lain secara intimidatif. Sebagai ASN dan warga, Anda …",
+  "opts": [
+   {
+    "t": "Memposting kejadian di media sosial agar viral.",
+    "s": 3,
+    "n": "Berisiko memperkeruh suasana."
+   },
+   {
+    "t": "Melaporkan kepada ketua RT dan menunggu tindak lanjut.",
+    "s": 4,
+    "n": "Tepat, tetapi kurang proaktif."
+   },
+   {
+    "t": "Diam agar tidak terlibat konflik.",
+    "s": 2,
+    "n": "Membiarkan intoleransi."
+   },
+   {
+    "t": "Mendorong penyelesaian melalui musyawarah warga dan tokoh masyarakat, serta melibatkan aparat bila ada ancaman.",
+    "s": 5,
+    "n": "Menjaga kerukunan melalui jalur damai dan hukum."
+   },
+   {
+    "t": "Ikut menolak demi menjaga suasana lingkungan.",
+    "s": 1,
+    "n": "Mendukung intoleransi."
+   }
+  ],
+  "exp": "Moderasi beragama dan kerukunan: <b>dialog, musyawarah, dan penegakan hukum</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-043",
+  "skill": "tkp-radikalisme",
+  "sub": "TKP",
+  "cat": "Anti-Radikalisme",
+  "q": "Anak remaja kerabat Anda mulai menunjukkan sikap menutup diri dan sering mengakses konten yang mengagungkan kekerasan atas nama ideologi. Anda …",
+  "opts": [
+   {
+    "t": "Berbicara dengan orang tuanya, mengajak remaja tersebut berdialog dengan hangat, dan bila perlu melibatkan konselor atau lembaga yang menangani pencegahan radikalisme.",
+    "s": 5,
+    "n": "Peduli dan melibatkan pihak yang tepat."
+   },
+   {
+    "t": "Memblokir akses internetnya.",
+    "s": 3,
+    "n": "Membatasi akses, tetapi tidak menyentuh akar masalah."
+   },
+   {
+    "t": "Memberi tahu orang tuanya.",
+    "s": 4,
+    "n": "Tepat, tetapi tanpa pendekatan langsung."
+   },
+   {
+    "t": "Membiarkannya karena masih remaja.",
+    "s": 1,
+    "n": "Abai."
+   },
+   {
+    "t": "Memarahinya agar berhenti.",
+    "s": 2,
+    "n": "Bisa memperburuk keterasingan."
+   }
+  ],
+  "exp": "Pencegahan dini: <b>pendekatan keluarga yang hangat</b> dan <b>bantuan profesional</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-044",
+  "skill": "tkp-radikalisme",
+  "sub": "TKP",
+  "cat": "Anti-Radikalisme",
+  "q": "Anda menemukan grup daring yang mengatasnamakan instansi Anda menyebarkan narasi anti-Pancasila. Anda …",
+  "opts": [
+   {
+    "t": "Mengabaikannya.",
+    "s": 1,
+    "n": "Abai."
+   },
+   {
+    "t": "Mendokumentasikan bukti dan melaporkannya kepada pimpinan serta melalui kanal pengaduan resmi/platform.",
+    "s": 5,
+    "n": "Tepat dan berbasis bukti."
+   },
+   {
+    "t": "Bergabung untuk memantau lalu membantah dari dalam.",
+    "s": 2,
+    "n": "Berisiko."
+   },
+   {
+    "t": "Membagikan tangkapan layar ke publik untuk mengecam.",
+    "s": 3,
+    "n": "Memperluas penyebaran narasi."
+   },
+   {
+    "t": "Mengklarifikasi di media sosial pribadi bahwa grup itu bukan milik instansi.",
+    "s": 4,
+    "n": "Baik, tetapi bukan peran resmi Anda."
+   }
+  ],
+  "exp": "Gunakan <b>mekanisme resmi</b> dan sertai bukti.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-045",
+  "skill": "tkp-radikalisme",
+  "sub": "TKP",
+  "cat": "Anti-Radikalisme",
+  "q": "Dalam diskusi kantor, seorang rekan berpendapat bahwa keberagaman adalah sumber konflik dan seharusnya hanya satu golongan yang mengatur negara. Anda …",
+  "opts": [
+   {
+    "t": "Melaporkannya ke atasan setelah diskusi.",
+    "s": 4,
+    "n": "Menggunakan saluran resmi, tetapi melewatkan kesempatan dialog langsung."
+   },
+   {
+    "t": "Membantahnya dengan keras.",
+    "s": 3,
+    "n": "Benar secara substansi, tetapi konfrontatif."
+   },
+   {
+    "t": "Diam agar diskusi tidak memanas.",
+    "s": 2,
+    "n": "Membiarkan pandangan intoleran."
+   },
+   {
+    "t": "Menyetujuinya agar suasana tetap baik.",
+    "s": 1,
+    "n": "Mendukung intoleransi."
+   },
+   {
+    "t": "Menanggapi dengan tenang, menyampaikan bahwa keberagaman dijamin konstitusi dan menjadi kekuatan bangsa, lalu mengajaknya berdiskusi lebih lanjut.",
+    "s": 5,
+    "n": "Meluruskan dengan dialog."
+   }
+  ],
+  "exp": "Kontra-narasi yang efektif: <b>tenang, berdasar, dan dialogis</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-046",
+  "skill": "tkp-pelayanan",
+  "sub": "TKP",
+  "cat": "Pelayanan Publik",
+  "q": "Warga mengeluhkan informasi persyaratan di laman instansi berbeda dengan yang disampaikan petugas loket. Anda …",
+  "opts": [
+   {
+    "t": "Meminta warga mengikuti informasi dari petugas loket saja.",
+    "s": 3,
+    "n": "Belum memastikan mana yang benar."
+   },
+   {
+    "t": "Memeriksa ketentuan yang berlaku, menjelaskan persyaratan yang benar kepada warga, lalu melaporkan perbedaan itu agar laman diperbarui.",
+    "s": 5,
+    "n": "Menyelesaikan kasus dan memperbaiki sumber masalah."
+   },
+   {
+    "t": "Menjelaskan persyaratan yang benar kepada warga.",
+    "s": 4,
+    "n": "Benar, tetapi masalah di laman tetap ada."
+   },
+   {
+    "t": "Mengatakan bahwa laman bukan urusan Anda.",
+    "s": 1,
+    "n": "Abai."
+   },
+   {
+    "t": "Menyarankan warga bertanya ke pengelola laman.",
+    "s": 2,
+    "n": "Melempar."
+   }
+  ],
+  "exp": "Skor 5: selesaikan kebutuhan warga <b>dan</b> perbaiki sistem.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-047",
+  "skill": "tkp-pelayanan",
+  "sub": "TKP",
+  "cat": "Pelayanan Publik",
+  "q": "Anda melihat rekan petugas berbicara ketus kepada pemohon yang kebingungan. Anda …",
+  "opts": [
+   {
+    "t": "Menegur rekan di depan pemohon.",
+    "s": 2,
+    "n": "Mempermalukan rekan."
+   },
+   {
+    "t": "Melaporkannya ke atasan tanpa membantu pemohon.",
+    "s": 3,
+    "n": "Saluran sah, tetapi pemohon terabaikan."
+   },
+   {
+    "t": "Mengambil alih dengan sopan untuk membantu pemohon, lalu berbicara empat mata dengan rekan tentang cara melayani.",
+    "s": 5,
+    "n": "Pemohon terlayani, rekan dibina."
+   },
+   {
+    "t": "Membiarkannya.",
+    "s": 1,
+    "n": "Abai."
+   },
+   {
+    "t": "Membantu pemohon tanpa membahasnya dengan rekan.",
+    "s": 4,
+    "n": "Pemohon terbantu, akar masalah tidak tersentuh."
+   }
+  ],
+  "exp": "Prioritas: <b>pemohon terlayani</b> lebih dulu, lalu pembinaan secara personal.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-048",
+  "skill": "tkp-jejaring",
+  "sub": "TKP",
+  "cat": "Jejaring Kerja",
+  "q": "Instansi Anda diminta berbagi data dengan pemerintah daerah lain untuk program bersama, tetapi format data kedua pihak berbeda. Anda …",
+  "opts": [
+   {
+    "t": "Mengusulkan pertemuan teknis untuk menyepakati format data bersama dan menyusun panduan pertukaran data.",
+    "s": 5,
+    "n": "Solusi bersama yang berkelanjutan."
+   },
+   {
+    "t": "Mengubah sendiri data Anda ke format mereka.",
+    "s": 4,
+    "n": "Membantu, tetapi tidak menyelesaikan untuk ke depan."
+   },
+   {
+    "t": "Meminta mereka menyesuaikan format Anda.",
+    "s": 2,
+    "n": "Tidak kolaboratif."
+   },
+   {
+    "t": "Menunda sampai ada arahan pusat.",
+    "s": 1,
+    "n": "Pasif."
+   },
+   {
+    "t": "Mengirim data apa adanya.",
+    "s": 3,
+    "n": "Cepat, tetapi menyulitkan mitra."
+   }
+  ],
+  "exp": "Kolaborasi efektif = <b>kesepakatan standar bersama</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-049",
+  "skill": "tkp-jejaring",
+  "sub": "TKP",
+  "cat": "Jejaring Kerja",
+  "q": "Anda baru dipindahkan ke unit yang anggotanya sudah lama bekerja bersama. Anda …",
+  "opts": [
+   {
+    "t": "Mengikuti arahan atasan saat diperkenalkan, lalu menyesuaikan diri dengan ritme tim.",
+    "s": 4,
+    "n": "Adaptif, tetapi belum proaktif berkontribusi."
+   },
+   {
+    "t": "Mencari rekan dari unit lama untuk diajak bekerja sama.",
+    "s": 1,
+    "n": "Tidak membangun jejaring baru."
+   },
+   {
+    "t": "Memperkenalkan diri, mempelajari cara kerja tim, dan menawarkan bantuan sesuai keahlian Anda.",
+    "s": 5,
+    "n": "Proaktif membangun relasi."
+   },
+   {
+    "t": "Bekerja sendiri sampai tim mengenal Anda.",
+    "s": 2,
+    "n": "Pasif."
+   },
+   {
+    "t": "Langsung mengusulkan perubahan cara kerja tim.",
+    "s": 3,
+    "n": "Inisiatif, tetapi terlalu dini."
+   }
+  ],
+  "exp": "Adaptasi + kontribusi sejak awal.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-050",
+  "skill": "tkp-jejaring",
+  "sub": "TKP",
+  "cat": "Jejaring Kerja",
+  "q": "Sebuah LSM menawarkan kerja sama sosialisasi program pemerintah di desa. Anda …",
+  "opts": [
+   {
+    "t": "Meneruskan tawaran itu kepada atasan.",
+    "s": 4,
+    "n": "Prosedural, tetapi belum disertai analisis."
+   },
+   {
+    "t": "Mempelajari rekam jejak LSM, menyusun kesepakatan tertulis yang jelas sesuai aturan, lalu melaporkannya kepada atasan.",
+    "s": 5,
+    "n": "Terbuka, berhati-hati, dan akuntabel."
+   },
+   {
+    "t": "Langsung menerima karena membantu program.",
+    "s": 2,
+    "n": "Kurang hati-hati."
+   },
+   {
+    "t": "Menyambut baik secara lisan, lalu menunggu tindak lanjut dari LSM.",
+    "s": 3,
+    "n": "Terbuka, tetapi tanpa dasar tertulis dan pasif."
+   },
+   {
+    "t": "Menolak karena LSM bukan instansi pemerintah.",
+    "s": 1,
+    "n": "Menutup peluang kolaborasi."
+   }
+  ],
+  "exp": "Kemitraan dengan nonpemerintah: <b>terbuka tetapi akuntabel</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-051",
+  "skill": "tkp-sosbud",
+  "sub": "TKP",
+  "cat": "Sosial Budaya",
+  "q": "Masyarakat setempat memiliki tradisi gotong royong setiap Jumat pagi, bersamaan dengan jam kerja Anda. Anda …",
+  "opts": [
+   {
+    "t": "Mengikutinya setiap minggu meski layanan tertunda.",
+    "s": 2,
+    "n": "Mengorbankan layanan."
+   },
+   {
+    "t": "Mengusulkan agar kantor ikut serta secara terjadwal tanpa mengganggu layanan, misalnya bergiliran.",
+    "s": 5,
+    "n": "Menghormati budaya lokal dan menjaga layanan."
+   },
+   {
+    "t": "Mengirim sumbangan makanan sebagai pengganti.",
+    "s": 4,
+    "n": "Menghargai, tetapi minim partisipasi."
+   },
+   {
+    "t": "Tidak ikut karena jam kerja.",
+    "s": 3,
+    "n": "Benar secara aturan, tetapi pasif."
+   },
+   {
+    "t": "Menganggapnya tidak relevan.",
+    "s": 1,
+    "n": "Abai."
+   }
+  ],
+  "exp": "Integrasi dengan masyarakat sambil menjaga tugas pokok.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-052",
+  "skill": "tkp-sosbud",
+  "sub": "TKP",
+  "cat": "Sosial Budaya",
+  "q": "Seorang rekan baru dari daerah lain sering menyendiri saat jam istirahat. Anda …",
+  "opts": [
+   {
+    "t": "Membiarkannya karena mungkin ia memang suka menyendiri.",
+    "s": 2,
+    "n": "Pasif."
+   },
+   {
+    "t": "Mengajaknya sesekali.",
+    "s": 4,
+    "n": "Baik, tetapi kurang konsisten."
+   },
+   {
+    "t": "Membicarakan kebiasaannya dengan rekan lain.",
+    "s": 1,
+    "n": "Bergunjing."
+   },
+   {
+    "t": "Mengajaknya bergabung, mengenalkannya kepada rekan lain, dan menanyakan hal-hal yang ia butuhkan untuk beradaptasi.",
+    "s": 5,
+    "n": "Inklusif dan peduli."
+   },
+   {
+    "t": "Meminta atasan memperhatikannya.",
+    "s": 3,
+    "n": "Solutif, tetapi tidak terlibat langsung."
+   }
+  ],
+  "exp": "Inklusi dimulai dari inisiatif pribadi.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-053",
+  "skill": "tkp-tik",
+  "sub": "TKP",
+  "cat": "Teknologi Informasi dan Komunikasi",
+  "q": "Kata sandi akun aplikasi dinas Anda diminta oleh rekan untuk “mengunggah laporan sebentar”. Anda …",
+  "opts": [
+   {
+    "t": "Mengunggahkan laporan untuknya.",
+    "s": 4,
+    "n": "Membantu, tetapi tanpa solusi jangka panjang."
+   },
+   {
+    "t": "Menolak tanpa membantu.",
+    "s": 3,
+    "n": "Aman, tetapi tidak membantu."
+   },
+   {
+    "t": "Memberikan kata sandi lalu menggantinya setelah selesai.",
+    "s": 2,
+    "n": "Tetap melanggar keamanan."
+   },
+   {
+    "t": "Memberikan karena rekan tepercaya.",
+    "s": 1,
+    "n": "Melanggar keamanan."
+   },
+   {
+    "t": "Menolak memberikan kata sandi dan membantu mengunggah sendiri atau mengarahkannya ke prosedur pemberian akses resmi.",
+    "s": 5,
+    "n": "Keamanan akun tetap terjaga, rekan tetap terbantu."
+   }
+  ],
+  "exp": "Kredensial <b>tidak pernah dibagikan</b>; berikan bantuan melalui cara yang aman.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-054",
+  "skill": "tkp-tik",
+  "sub": "TKP",
+  "cat": "Teknologi Informasi dan Komunikasi",
+  "q": "Instansi Anda meluncurkan layanan daring baru, tetapi banyak warga lansia belum bisa menggunakannya. Anda …",
+  "opts": [
+   {
+    "t": "Menyarankan warga meminta bantuan keluarga.",
+    "s": 2,
+    "n": "Membebani warga."
+   },
+   {
+    "t": "Membantu warga lansia yang meminta saja.",
+    "s": 3,
+    "n": "Reaktif."
+   },
+   {
+    "t": "Membuat video tutorial di media sosial.",
+    "s": 4,
+    "n": "Baik, tetapi belum tentu menjangkau lansia."
+   },
+   {
+    "t": "Mewajibkan semua warga memakai layanan daring.",
+    "s": 1,
+    "n": "Tidak inklusif."
+   },
+   {
+    "t": "Mengusulkan pendampingan di loket (petugas pembantu/panduan visual) sambil tetap menyediakan jalur manual.",
+    "s": 5,
+    "n": "Inklusif dan adaptif."
+   }
+  ],
+  "exp": "Transformasi digital harus <b>tidak meninggalkan</b> kelompok rentan.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-055",
+  "skill": "tkp-profesional",
+  "sub": "TKP",
+  "cat": "Profesionalisme",
+  "q": "Anda menerima umpan balik dari atasan bahwa laporan Anda sulit dipahami. Anda …",
+  "opts": [
+   {
+    "t": "Menerima tanpa melakukan perubahan.",
+    "s": 1,
+    "n": "Tidak berkembang."
+   },
+   {
+    "t": "Menjelaskan bahwa laporan sudah sesuai format.",
+    "s": 2,
+    "n": "Defensif."
+   },
+   {
+    "t": "Meminta rekan memeriksa laporan berikutnya.",
+    "s": 3,
+    "n": "Solusi parsial."
+   },
+   {
+    "t": "Memperbaiki laporan sesuai masukan.",
+    "s": 4,
+    "n": "Baik, tetapi tidak mencegah berulang."
+   },
+   {
+    "t": "Meminta contoh spesifik bagian yang sulit, memperbaikinya, dan menyusun templat agar laporan berikutnya lebih jelas.",
+    "s": 5,
+    "n": "Terbuka dan sistematis."
+   }
+  ],
+  "exp": "Kompeten: <b>umpan balik dijadikan perbaikan berkelanjutan</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-056",
+  "skill": "tkp-profesional",
+  "sub": "TKP",
+  "cat": "Profesionalisme",
+  "q": "Anda mengetahui bahwa jawaban yang Anda berikan kepada warga kemarin ternyata keliru. Anda …",
+  "opts": [
+   {
+    "t": "Mengoreksi jika warga datang kembali.",
+    "s": 2,
+    "n": "Menunggu."
+   },
+   {
+    "t": "Memberi tahu rekan agar tidak mengulangi kesalahan yang sama.",
+    "s": 3,
+    "n": "Pencegahan, tetapi warga tetap salah informasi."
+   },
+   {
+    "t": "Segera menghubungi warga tersebut, mengoreksi informasinya, dan meminta maaf atas kekeliruan.",
+    "s": 5,
+    "n": "Akuntabel."
+   },
+   {
+    "t": "Membiarkan karena warga mungkin sudah mengetahuinya.",
+    "s": 1,
+    "n": "Abai."
+   },
+   {
+    "t": "Mengoreksi lewat pengumuman umum tanpa menghubungi warga.",
+    "s": 4,
+    "n": "Baik, tetapi belum tentu sampai ke warga tersebut."
+   }
+  ],
+  "exp": "Akui dan perbaiki kesalahan <b>secara langsung</b>.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-057",
+  "skill": "tkp-radikalisme",
+  "sub": "TKP",
+  "cat": "Anti-Radikalisme",
+  "q": "Seorang pembicara di acara kantor menyisipkan ajakan menolak Pancasila sebagai dasar negara. Sebagai panitia, Anda …",
+  "opts": [
+   {
+    "t": "Menghentikan bagian tersebut dengan santun, meluruskan bahwa Pancasila adalah dasar negara, lalu melaporkannya kepada pimpinan.",
+    "s": 5,
+    "n": "Tegas, santun, dan melalui jalur resmi."
+   },
+   {
+    "t": "Mengunggah video ceramah itu untuk dikecam publik.",
+    "s": 1,
+    "n": "Memperluas penyebaran."
+   },
+   {
+    "t": "Membiarkan sampai acara selesai.",
+    "s": 2,
+    "n": "Membiarkan penyebaran."
+   },
+   {
+    "t": "Melaporkannya setelah acara tanpa intervensi.",
+    "s": 4,
+    "n": "Jalur benar, tetapi terlambat."
+   },
+   {
+    "t": "Membubarkan acara secara mendadak.",
+    "s": 3,
+    "n": "Tegas, tetapi berlebihan."
+   }
+  ],
+  "exp": "Hentikan penyebaran + luruskan + laporkan.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-058",
+  "skill": "tkp-radikalisme",
+  "sub": "TKP",
+  "cat": "Anti-Radikalisme",
+  "q": "Anda mendapati akun media sosial rekan kerja menyukai dan membagikan konten yang mengagungkan aksi teror. Anda …",
+  "opts": [
+   {
+    "t": "Melaporkan ke atasan.",
+    "s": 4,
+    "n": "Saluran sah, tetapi tanpa dialog."
+   },
+   {
+    "t": "Langsung melaporkan ke polisi tanpa klarifikasi.",
+    "s": 3,
+    "n": "Bisa tepat, tetapi melompati dialog."
+   },
+   {
+    "t": "Membuat unggahan sindiran.",
+    "s": 2,
+    "n": "Memperkeruh."
+   },
+   {
+    "t": "Mengajaknya berdiskusi secara pribadi untuk memahami alasannya, mengingatkan bahayanya, dan melapor ke kanal resmi bila berlanjut.",
+    "s": 5,
+    "n": "Dialog + pencegahan + jalur resmi."
+   },
+   {
+    "t": "Mengabaikannya karena itu akun pribadi.",
+    "s": 1,
+    "n": "Abai."
+   }
+  ],
+  "exp": "Pendekatan dialogis lebih dulu, eskalasi resmi bila diperlukan.",
+  "origin": "asli",
+  "author": "skd-lab"
+ },
+ {
+  "id": "tkp-059",
+  "skill": "tkp-radikalisme",
+  "sub": "TKP",
+  "cat": "Anti-Radikalisme",
+  "q": "Di sebuah forum diskusi daring, Anda melihat narasi bahwa kekerasan dibenarkan untuk mengubah sistem negara. Anda …",
+  "opts": [
+   {
+    "t": "Melaporkan konten tanpa menanggapi.",
+    "s": 4,
+    "n": "Tepat, tetapi tanpa kontra-narasi."
+   },
+   {
+    "t": "Membalas dengan hinaan.",
+    "s": 1,
+    "n": "Memperkeruh."
+   },
+   {
+    "t": "Menyimpan tangkapan layar untuk berjaga-jaga.",
+    "s": 3,
+    "n": "Dokumentasi tanpa tindakan."
+   },
+   {
+    "t": "Keluar dari forum.",
+    "s": 2,
+    "n": "Menghindar."
+   },
+   {
+    "t": "Menyampaikan kontra-narasi yang tenang dan berdasar, lalu melaporkan konten ajakan kekerasan ke platform/kanal resmi.",
+    "s": 5,
+    "n": "Meluruskan dan melaporkan."
+   }
+  ],
+  "exp": "Kontra-narasi + pelaporan konten ajakan kekerasan.",
+  "origin": "asli",
+  "author": "skd-lab"
+ }
+]

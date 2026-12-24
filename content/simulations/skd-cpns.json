@@ -1,0 +1,78 @@
+{
+ "id": "skd-cpns",
+ "kind": "skd",
+ "title": "Tryout SKD CPNS",
+ "design": "format-resmi",
+ "full": {
+  "minutes": 100,
+  "quota": {
+   "TWK": {
+    "twk-sejarah": 3,
+    "twk-pancasila": 3,
+    "twk-uud": 3,
+    "twk-lembaga": 3,
+    "twk-nkri": 3,
+    "twk-bhinneka": 3,
+    "twk-nasionalisme": 3,
+    "twk-integritas": 3,
+    "twk-belanegara": 3,
+    "twk-bahasa": 3
+   },
+   "TIU": {
+    "tiu-analogi": 4,
+    "tiu-silogisme": 5,
+    "tiu-analitis": 5,
+    "tiu-berhitung": 4,
+    "tiu-deret": 4,
+    "tiu-pk": 3,
+    "tiu-cerita": 4,
+    "tiu-figural-rotasi": 4,
+    "tiu-figural-serial": 2
+   },
+   "TKP": {
+    "tkp-pelayanan": 8,
+    "tkp-jejaring": 8,
+    "tkp-sosbud": 7,
+    "tkp-tik": 7,
+    "tkp-profesional": 8,
+    "tkp-radikalisme": 7
+   }
+  }
+ },
+ "mini": {
+  "minutes": 35,
+  "quota": {
+   "TWK": {
+    "twk-sejarah": 1,
+    "twk-pancasila": 1,
+    "twk-uud": 1,
+    "twk-lembaga": 1,
+    "twk-nkri": 1,
+    "twk-bhinneka": 1,
+    "twk-nasionalisme": 1,
+    "twk-integritas": 1,
+    "twk-belanegara": 1,
+    "twk-bahasa": 1
+   },
+   "TIU": {
+    "tiu-analogi": 1,
+    "tiu-silogisme": 2,
+    "tiu-analitis": 2,
+    "tiu-berhitung": 1,
+    "tiu-deret": 2,
+    "tiu-pk": 1,
+    "tiu-cerita": 1,
+    "tiu-figural-rotasi": 1,
+    "tiu-figural-serial": 1
+   },
+   "TKP": {
+    "tkp-pelayanan": 3,
+    "tkp-jejaring": 3,
+    "tkp-sosbud": 2,
+    "tkp-tik": 2,
+    "tkp-profesional": 3,
+    "tkp-radikalisme": 2
+   }
+  }
+ }
+}

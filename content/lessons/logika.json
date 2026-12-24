@@ -1,0 +1,463 @@
+[
+ {
+  "id": "log-tdd",
+  "sub": null,
+  "title": "Benar, Salah, atau Tidak Dapat Ditentukan",
+  "mins": 12,
+  "goal": "Menilai pernyataan hanya dari informasi yang diberikan.",
+  "sections": [
+   {
+    "h": "Arti ketiga jawaban",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Jawaban",
+       "Artinya"
+      ],
+      "rows": [
+       [
+        "<b>Benar</b>",
+        "Pernyataan berlaku di <b>semua</b> kemungkinan yang sesuai dengan informasi."
+       ],
+       [
+        "<b>Salah</b>",
+        "Pernyataan <b>tidak berlaku di satu pun</b> kemungkinan."
+       ],
+       [
+        "<b>Tidak dapat ditentukan</b>",
+        "Berlaku di sebagian kemungkinan, dan tidak di kemungkinan lain."
+       ]
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Pakai <b>hanya informasi di soal</b>, bukan pengetahuan umum. Kalau soal mengatakan semua kucing berwarna biru, anggap itu benar."
+     }
+    ]
+   },
+   {
+    "h": "Cara mengujinya",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Cari satu kemungkinan yang membuat pernyataan itu <b>benar</b>.",
+       "Cari satu kemungkinan yang membuatnya <b>salah</b>.",
+       "Kalau keduanya ada: tidak dapat ditentukan. Kalau hanya salah satu: jawabannya Benar atau Salah."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Himpunan",
+      "problem": "Semua anggota klub lari adalah karyawan. Sebagian karyawan suka bersepeda.<br><b>Pernyataan:</b> Sebagian anggota klub lari suka bersepeda.",
+      "steps": [
+       "Bisa benar: karyawan yang suka bersepeda kebetulan anggota klub lari.",
+       "Bisa salah: yang suka bersepeda semuanya karyawan di luar klub lari.",
+       "Dua-duanya sesuai dengan informasi."
+      ],
+      "answer": "<b>Tidak dapat ditentukan</b>."
+     },
+     {
+      "t": "ex",
+      "title": "Urutan",
+      "problem": "Ayu lebih tinggi daripada Bimo. Bimo lebih tinggi daripada Citra.<br><b>Pernyataan:</b> Citra lebih tinggi daripada Ayu.",
+      "steps": [
+       "Urutannya pasti: Ayu, Bimo, Citra.",
+       "Tidak ada kemungkinan lain."
+      ],
+      "answer": "<b>Salah</b>."
+     }
+    ]
+   },
+   {
+    "h": "Kata-kata yang menentukan",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Kata",
+       "Arti dalam soal logika"
+      ],
+      "rows": [
+       [
+        "Sebagian, beberapa, ada",
+        "Paling sedikit satu. Bisa saja semuanya."
+       ],
+       [
+        "Jika P maka Q",
+        "P selalu diikuti Q. Q boleh terjadi tanpa P."
+       ],
+       [
+        "Hanya jika",
+        "“P hanya jika Q” berarti jika P maka Q."
+       ],
+       [
+        "Pasti",
+        "Berlaku di semua kemungkinan."
+       ],
+       [
+        "Mungkin, bisa",
+        "Berlaku di paling sedikit satu kemungkinan."
+       ]
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "“Jika hujan, jalan basah. Jalan basah.” Belum tentu hujan. Pernyataan “hujan turun” <b>tidak dapat ditentukan</b>."
+     }
+    ]
+   },
+   {
+    "h": "Latihan tanpa batas",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Kunci diperiksa dengan mencoba semua kemungkinan."
+     },
+     {
+      "t": "widget",
+      "name": "gen",
+      "cfg": {
+       "kind": "log-tdd",
+       "n": 4
+      }
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "log-tdd"
+  ]
+ },
+ {
+  "id": "tiu-silogisme",
+  "sub": "TIU",
+  "title": "Jika-Maka, Ingkaran, dan Silogisme",
+  "mins": 14,
+  "goal": "Menarik kesimpulan sah, menyusun ingkaran, dan mengenali pernyataan yang ekuivalen.",
+  "sections": [
+   {
+    "h": "Tiga pola penarikan kesimpulan",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Nama",
+       "Pola",
+       "Contoh"
+      ],
+      "rows": [
+       [
+        "Modus ponens",
+        "p → q; p ∴ q",
+        "Jika hujan, jalan basah. Hujan. ∴ Jalan basah."
+       ],
+       [
+        "Modus tollens",
+        "p → q; ¬q ∴ ¬p",
+        "Jika hujan, jalan basah. Jalan tidak basah. ∴ Tidak hujan."
+       ],
+       [
+        "Silogisme",
+        "p → q; q → r ∴ p → r",
+        "BBM naik → ongkos naik → harga naik ∴ BBM naik → harga naik."
+       ]
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "Dua kesimpulan <b>tidak sah</b>: (1) p → q; q ∴ p (<i>affirming the consequent</i>); (2) p → q; ¬p ∴ ¬q (<i>denying the antecedent</i>)."
+     }
+    ]
+   },
+   {
+    "h": "Ekuivalensi implikasi",
+    "blocks": [
+     {
+      "t": "key",
+      "html": "p → q  ≡  ¬q → ¬p (kontraposisi)  ≡  ¬p ∨ q"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Bentuk",
+       "Ekuivalen dengan p → q?"
+      ],
+      "rows": [
+       [
+        "q → p (konvers)",
+        "✗"
+       ],
+       [
+        "¬p → ¬q (invers)",
+        "✗"
+       ],
+       [
+        "¬q → ¬p (kontraposisi)",
+        "✓"
+       ],
+       [
+        "¬p ∨ q",
+        "✓"
+       ],
+       [
+        "p ∧ ¬q",
+        "✗ (ini ingkarannya)"
+       ]
+      ]
+     },
+     {
+      "t": "widget",
+      "name": "truth",
+      "cfg": {
+       "expr": "imp"
+      }
+     }
+    ]
+   },
+   {
+    "h": "Ingkaran (negasi)",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Pernyataan",
+       "Ingkaran"
+      ],
+      "rows": [
+       [
+        "p ∧ q",
+        "¬p ∨ ¬q"
+       ],
+       [
+        "p ∨ q",
+        "¬p ∧ ¬q"
+       ],
+       [
+        "p → q",
+        "p ∧ ¬q"
+       ],
+       [
+        "p ↔ q",
+        "(p ∧ ¬q) ∨ (q ∧ ¬p)"
+       ],
+       [
+        "Semua A adalah B",
+        "Ada/beberapa A yang bukan B"
+       ],
+       [
+        "Ada/beberapa A adalah B",
+        "Semua A bukan B (tidak ada A yang B)"
+       ]
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "Ingkaran “sebagian ASN ikut apel” <b>bukan</b> “sebagian ASN tidak ikut apel”, melainkan “<b>tidak ada</b> ASN yang ikut apel”."
+     }
+    ]
+   },
+   {
+    "h": "Silogisme kategoris (kuantor)",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Premis",
+       "Kesimpulan sah"
+      ],
+      "rows": [
+       [
+        "Semua A adalah B. Semua B adalah C.",
+        "Semua A adalah C."
+       ],
+       [
+        "Semua A adalah B. Sebagian C adalah A.",
+        "Sebagian C adalah B."
+       ],
+       [
+        "Semua A adalah B. Sebagian C bukan B.",
+        "Sebagian C bukan A."
+       ],
+       [
+        "Tidak ada A yang B. Sebagian C adalah B.",
+        "Sebagian C bukan A."
+       ]
+      ]
+     },
+     {
+      "t": "tip",
+      "html": "Gambarkan diagram Venn kecil di kertas buram. Kesimpulan “sebagian” hanya berlaku untuk bagian yang <b>pasti</b> berada di irisan."
+     },
+     {
+      "t": "ex",
+      "title": "Contoh terurai",
+      "problem": "Semua pegawai lulus Latsar memperoleh SK. Sebagian pegawai Dinas X tidak memperoleh SK. Simpulan?",
+      "steps": [
+       "Kontraposisi premis 1: tidak memperoleh SK → tidak lulus Latsar.",
+       "Terapkan pada “sebagian pegawai Dinas X yang tidak memperoleh SK”.",
+       "Jangan menggeneralisasi menjadi “semua” atau “tidak ada”."
+      ],
+      "answer": "Sebagian pegawai Dinas X tidak lulus Latsar."
+     }
+    ]
+   },
+   {
+    "h": "Latihan logika interaktif",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Gunakan Lab Logika untuk latihan tanpa batas: ingkaran, ekuivalensi, dan penarikan kesimpulan dengan pernyataan acak."
+     },
+     {
+      "t": "widget",
+      "name": "gen",
+      "cfg": {
+       "kind": "logic",
+       "n": 3
+      }
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "tiu-silogisme"
+  ]
+ },
+ {
+  "id": "tiu-analitis",
+  "sub": "TIU",
+  "title": "Urutan, Posisi, dan Benar atau Bohong",
+  "mins": 14,
+  "goal": "Menyelesaikan teka-teki aturan dengan tabel dan eliminasi yang sistematis.",
+  "sections": [
+   {
+    "h": "Kerangka kerja",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "<b>Terjemahkan</b> setiap aturan ke simbol: “L tepat setelah K” → L = K + 1; “R hanya jika S” → R → S.",
+       "<b>Cari variabel terkunci</b>: aturan dengan posisi pasti, misalnya “E hari Rabu atau Kamis”.",
+       "<b>Gunakan informasi tambahan di pertanyaan</b> lalu uji cabang-cabang yang tersisa.",
+       "Untuk soal “PASTI benar”, sebuah opsi harus benar di <b>semua</b> susunan sah. Untuk “MUNGKIN benar”, cukup benar di satu susunan."
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "“Hanya jika” membalik arah: “R hanya jika S” = R → S. “S tidak didanai kecuali P tidak didanai” = P → ¬S."
+     }
+    ]
+   },
+   {
+    "h": "Contoh terurai: urutan",
+    "blocks": [
+     {
+      "t": "ex",
+      "title": "Urutan presentasi",
+      "problem": "K, L, M, N, O, P presentasi urutan 1–6. L tepat setelah K; M sebelum N; O bukan pertama/terakhir; P di urutan genap; N dan O tidak berurutan. Jika O ke-2, siapa ke-5?",
+      "steps": [
+       "Urutan 1: tidak mungkin P (harus genap), N (M harus lebih dulu), K (L akan di urutan 2 yang sudah diisi O), atau L. Jadi <b>M = 1</b>.",
+       "K–L bisa di (3,4), (4,5), atau (5,6). Pada (4,5) dan (5,6), N jatuh di urutan 3, bersebelahan dengan O. Gugur.",
+       "Jadi K–L = (3,4). Sisa urutan 5 dan 6 untuk N dan P; P harus genap, sehingga P = 6 dan N = 5."
+      ],
+      "answer": "<b>N</b> (susunan: M, O, K, L, N, P)."
+     },
+     {
+      "t": "widget",
+      "name": "grid",
+      "cfg": {
+       "rows": 6
+      }
+     }
+    ]
+   },
+   {
+    "h": "Contoh terurai: benar–bohong",
+    "blocks": [
+     {
+      "t": "ex",
+      "title": "Siapa pelakunya?",
+      "problem": "Rani: “Sinta pelakunya.” Sinta: “Umar pelakunya.” Tono: “Bukan saya.” Umar: “Sinta berbohong.” Hanya satu orang berbohong.",
+      "steps": [
+       "Cari pasangan yang <b>saling bertentangan</b>: Sinta dan Umar. Tepat satu di antara mereka berbohong.",
+       "Karena total pembohong hanya satu, Rani dan Tono pasti jujur.",
+       "Rani jujur → Sinta pelakunya. Cek: Tono jujur ✓, Sinta bohong ✓, Umar jujur ✓."
+      ],
+      "answer": "<b>Sinta</b>."
+     },
+     {
+      "t": "tip",
+      "html": "Pasangan pernyataan kontradiktif adalah kunci tercepat dalam soal benar–bohong."
+     }
+    ]
+   },
+   {
+    "h": "Contoh terurai: “pasti benar”",
+    "blocks": [
+     {
+      "t": "ex",
+      "title": "Peringkat",
+      "problem": "V, W, X, Y, Z diperingkat 1–5. V lebih baik dari W; Y lebih baik dari X; Z bukan terbaik/terburuk; W–X berurutan; Y bukan terbaik. Mana yang pasti benar?",
+      "steps": [
+       "Siapa yang bisa di posisi 1? Bukan W/X (kalah dari V/Y), bukan Y, bukan Z. Jadi <b>V = 1</b>.",
+       "W–X di 2–3 atau 3–4 memaksa Y = 5, padahal Y harus lebih baik dari X. Gugur.",
+       "Jadi W–X pasti di 4–5; Y dan Z di 2–3 dalam urutan bebas."
+      ],
+      "answer": "“W dan X menempati dua peringkat terbawah.”"
+     }
+    ]
+   },
+   {
+    "h": "Duduk melingkar",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Gambar lingkaran dengan jumlah kursi yang diminta. <b>Letakkan satu orang dulu</b> di kursi mana saja. Pada meja bundar, yang penting hanya posisi relatif.",
+       "Isi orang yang posisinya pasti lebih dulu, misalnya yang saling <b>berhadapan</b>.",
+       "Baru setelah itu coba kemungkinan untuk aturan seperti “bersebelahan”."
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Jika semua orang menghadap ke tengah, kursi berikutnya <b>searah jarum jam</b> berada di sebelah <b>kiri</b> orang itu."
+     },
+     {
+      "t": "ex",
+      "title": "Enam kursi",
+      "problem": "Ayu, Bimo, Citra, Dewa, Elok, dan Fajar duduk mengelilingi meja bundar dan menghadap ke tengah. Bimo berhadapan dengan Ayu. Citra tepat di sebelah kiri Ayu. Dewa berhadapan dengan Citra. Elok bersebelahan dengan Citra. Siapa yang berhadapan dengan Elok?",
+      "steps": [
+       "Beri nomor kursi 1 sampai 6 searah jarum jam. Ayu di kursi 1, jadi Bimo di kursi 4.",
+       "Kiri Ayu adalah kursi 2, jadi Citra di kursi 2 dan Dewa di hadapannya, kursi 5.",
+       "Tetangga Citra adalah kursi 1 dan 3. Kursi 1 sudah diisi Ayu, jadi Elok di kursi 3.",
+       "Kursi yang tersisa hanya kursi 6, tepat di hadapan kursi 3."
+      ],
+      "answer": "<b>Fajar</b>."
+     }
+    ]
+   },
+   {
+    "h": "Latihan tanpa batas",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Kunci setiap soal di bawah diperiksa dengan mencoba semua susunan yang mungkin."
+     },
+     {
+      "t": "widget",
+      "name": "gen",
+      "cfg": {
+       "kind": "tiu-analitis",
+       "n": 3
+      }
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "tiu-analitis"
+  ]
+ }
+]

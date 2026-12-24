@@ -1,0 +1,591 @@
+[
+ {
+  "id": "sit-kerja",
+  "sub": null,
+  "title": "Situasi Kerja",
+  "mins": 9,
+  "goal": "Memilih tindakan yang paling tepat dalam situasi kerja sehari-hari.",
+  "sections": [
+   {
+    "h": "Apa yang dinilai",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Kamu diberi situasi dan beberapa tindakan. Biasanya semua tindakan mungkin dilakukan orang, tetapi tidak sama tepatnya."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Tindakan yang kuat",
+       "Tindakan yang lemah"
+      ],
+      "rows": [
+       [
+        "Mencari fakta dulu",
+        "Langsung menyimpulkan"
+       ],
+       [
+        "Bicara langsung dengan orangnya",
+        "Mengeluh ke orang lain"
+       ],
+       [
+        "Menyelesaikan masalahnya",
+        "Menghindar atau menunggu"
+       ],
+       [
+        "Memberi tahu risiko lebih awal",
+        "Diam sampai terlambat"
+       ]
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Tanyakan tiga hal: apakah masalahnya <b>selesai</b>, apakah orang lain <b>dihormati</b>, dan apakah aturannya <b>dipatuhi</b>?"
+     }
+    ]
+   },
+   {
+    "h": "Urutan yang biasanya masuk akal",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Pahami masalahnya.",
+       "Lakukan yang bisa kamu tangani sendiri.",
+       "Libatkan rekan atau atasan kalau di luar wewenangmu, sambil membawa <b>usulan</b>.",
+       "Pastikan masalahnya benar-benar selesai."
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "Langsung melapor ke atasan untuk hal kecil terlihat patuh, tetapi menunjukkan kurang inisiatif. Sebaliknya, menangani sendiri pelanggaran serius juga keliru."
+     }
+    ]
+   },
+   {
+    "h": "Catatan jujur",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Setiap perusahaan bisa menilai berbeda. Skor di situs ini adalah penilaian penyusun, jadi pakai untuk melatih cara berpikir, bukan untuk dihafalkan."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "sit-kerja"
+  ]
+ },
+ {
+  "id": "tkp-strategi",
+  "sub": "TKP",
+  "title": "Cara Menilai Opsi TKP (Skala 1–5)",
+  "mins": 10,
+  "goal": "Mengurutkan opsi TKP dari terbaik ke terburuk dengan pola yang konsisten.",
+  "sections": [
+   {
+    "h": "Tidak ada jawaban salah, tetapi ada bobot",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Setiap opsi TKP bernilai 1–5. Ambang batas 166 dari 225 berarti rata-rata ≥ 3,7 per soal. Kamu harus <b>sering memilih opsi bernilai 5</b>."
+     },
+     {
+      "t": "key",
+      "html": "BKN tidak mempublikasikan kunci bobot. Pola di bawah disimpulkan dari kisi-kisi resmi dan nilai dasar ASN (BerAKHLAK), sehingga bersifat <b>heuristik</b>, bukan kunci resmi."
+     }
+    ]
+   },
+   {
+    "h": "Pola skor heuristik",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Skor",
+       "Ciri opsi"
+      ],
+      "rows": [
+       [
+        "5",
+        "Proaktif + solutif + sesuai aturan + memperhatikan orang lain/organisasi (menyelesaikan masalah sekarang <i>dan</i> mencegah berulang)."
+       ],
+       [
+        "4",
+        "Benar dan membantu, tetapi kurang lengkap (tanpa tindak lanjut sistemik atau kurang komunikasi)."
+       ],
+       [
+        "3",
+        "Benar secara aturan, tetapi pasif atau terlambat; atau niat baik dengan cara yang kurang tepat."
+       ],
+       [
+        "2",
+        "Menghindar, melempar tanggung jawab, atau menunda."
+       ],
+       [
+        "1",
+        "Melanggar aturan/etika, merugikan orang lain, atau memperparah masalah."
+       ]
+      ]
+     },
+     {
+      "t": "widget",
+      "name": "gen",
+      "cfg": {
+       "kind": "tkprank",
+       "n": 2
+      }
+     }
+    ]
+   },
+   {
+    "h": "Kata kunci yang biasanya bernilai tinggi vs rendah",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Cenderung tinggi",
+       "Cenderung rendah"
+      ],
+      "rows": [
+       [
+        "mengklarifikasi, mendengarkan, berkoordinasi",
+        "membiarkan, menunggu, diam"
+       ],
+       [
+        "mencari solusi sesuai prosedur",
+        "langsung melanggar SOP demi cepat"
+       ],
+       [
+        "melaporkan melalui kanal resmi",
+        "menyebarkan di media sosial"
+       ],
+       [
+        "belajar, meminta umpan balik",
+        "mengeluh, menyalahkan"
+       ],
+       [
+        "menolak dengan santun sambil tetap melayani",
+        "menolak dengan kasar atau menerima"
+       ]
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "Opsi yang <b>benar secara substansi tetapi kasar caranya</b> biasanya mendapat 3, bukan 5. Opsi “berniat baik tetapi melanggar aturan” biasanya mendapat 2."
+     }
+    ]
+   },
+   {
+    "h": "Contoh terurai",
+    "blocks": [
+     {
+      "t": "ex",
+      "title": "Urutkan opsi",
+      "problem": "Lansia datang 10 menit sebelum loket tutup dengan berkas tidak lengkap; antrean masih ada.",
+      "steps": [
+       "5: periksa berkas, jelaskan kekurangan secara tertulis, tawarkan layanan daring/janji temu, tetap layani antrean sesuai urutan.",
+       "4: jelaskan kekurangan secara lisan dan minta kembali besok (benar, kurang solutif).",
+       "3: mendahulukan lansia meski berkas tidak bisa diproses (empati, tetapi merugikan antrean).",
+       "2: mengarahkan ke satpam/bagian lain (melempar).",
+       "1: menolak karena hampir tutup (kaku, tidak membantu)."
+      ],
+      "answer": "Pola: solutif-lengkap → benar-kurang → niat baik-kurang tepat → melempar → menolak."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "tkp-pelayanan",
+   "tkp-jejaring",
+   "tkp-sosbud",
+   "tkp-tik",
+   "tkp-profesional",
+   "tkp-radikalisme"
+  ]
+ },
+ {
+  "id": "tkp-pelayanan",
+  "sub": "TKP",
+  "title": "Pelayanan Publik",
+  "mins": 7,
+  "goal": "Pelayanan prima: informatif, solutif, adil, dan tetap sesuai standar.",
+  "sections": [
+   {
+    "h": "Prinsip kunci",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Asas pelayanan: persamaan perlakuan/tidak diskriminatif, transparan, akuntabel, dan tepat waktu.",
+       "Keluhan → dengar, akui, jelaskan, tindak lanjuti.",
+       "Inovasi boleh, tetapi SOP tetap dijalankan sampai diubah resmi.",
+       "Kelompok rentan (lansia, disabilitas) mendapat akomodasi yang layak tanpa merugikan pemohon lain."
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Pelayanan prima: informatif, solutif, adil, dan tetap sesuai standar."
+     }
+    ]
+   },
+   {
+    "h": "Pola kasus",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Situasi",
+       "Respons bernilai 5"
+      ],
+      "rows": [
+       [
+        "Pemohon marah",
+        "Tenang, empati, jelaskan posisi berkas, hubungi pihak terkait, beri estimasi."
+       ],
+       [
+        "Kenalan minta didahulukan",
+        "Tolak santun, proses sesuai antrean, beri informasi status."
+       ],
+       [
+        "Sistem antrean mati",
+        "Jalankan antrean manual sesuai rencana kontinjensi, umumkan, lapor TI."
+       ],
+       [
+        "SOP tidak efisien",
+        "Usulkan perbaikan berbasis data, tetap patuhi SOP sampai diubah."
+       ]
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "“Langsung tidak menjalankan SOP karena tidak relevan” terdengar inovatif, tetapi mendapat skor rendah."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "tkp-pelayanan"
+  ]
+ },
+ {
+  "id": "tkp-jejaring",
+  "sub": "TKP",
+  "title": "Jejaring Kerja",
+  "mins": 7,
+  "goal": "Membangun kerja sama: komunikasi personal, kesepakatan jelas, dan solusi bersama.",
+  "sections": [
+   {
+    "h": "Prinsip kunci",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Dengar dulu, baru meyakinkan dengan data.",
+       "Kemitraan dimulai dari kesepakatan tujuan, peran, data, dan jadwal.",
+       "Konflik tim difasilitasi secara terbuka dan adil.",
+       "Jejaring bernilai jika ditindaklanjuti untuk organisasi."
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Membangun kerja sama: komunikasi personal, kesepakatan jelas, dan solusi bersama."
+     }
+    ]
+   },
+   {
+    "h": "Pola kasus",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Situasi",
+       "Respons bernilai 5"
+      ],
+      "rows": [
+       [
+        "Instansi lain lambat membalas",
+        "Hubungi PIC, pahami kendala, tawarkan kemudahan, lalu tindak lanjut resmi."
+       ],
+       [
+        "Ide ditolak lintas unit",
+        "Tanya alasan, sajikan data, buka opsi menggabungkan ide."
+       ],
+       [
+        "Memimpin tim lintas instansi",
+        "Rapat awal: tujuan, peran, mekanisme komunikasi, jadwal."
+       ],
+       [
+        "Rekan minta bantuan saat sibuk",
+        "Bantu sesuai kapasitas tanpa mengorbankan tenggat sendiri."
+       ]
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "Eskalasi ke pimpinan sebagai langkah pertama biasanya bernilai 2–3, bukan 5."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "tkp-jejaring"
+  ]
+ },
+ {
+  "id": "tkp-sosbud",
+  "sub": "TKP",
+  "title": "Sosial Budaya",
+  "mins": 7,
+  "goal": "Menghargai keberagaman secara aktif dan beradaptasi dengan budaya lokal.",
+  "sections": [
+   {
+    "h": "Prinsip kunci",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Toleransi aktif: mengakomodasi, tidak sekadar membiarkan.",
+       "Diskriminasi/perundungan ditegur dengan santun.",
+       "Program yang ditolak adat → dialog dengan tokoh adat.",
+       "Fasilitasi partisipasi semua kelompok dalam forum."
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Menghargai keberagaman secara aktif dan beradaptasi dengan budaya lokal."
+     }
+    ]
+   },
+   {
+    "h": "Pola kasus",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Situasi",
+       "Respons bernilai 5"
+      ],
+      "rows": [
+       [
+        "Lelucon SARA di grup",
+        "Ingatkan santun di grup + bicara pribadi dengan pengirim."
+       ],
+       [
+        "Tidak menguasai bahasa daerah",
+        "Belajar ungkapan dasar, minta bantuan tokoh/rekan lokal."
+       ],
+       [
+        "Rekan berpuasa saat jamuan",
+        "Ubah format acara dengan mengonfirmasi preferensinya."
+       ],
+       [
+        "Rapat didominasi senior",
+        "Putaran pendapat agar semua bicara, tetap hormat."
+       ]
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "“Menyarankan korban mengubah logat/kebiasaannya” adalah menyalahkan korban dan bernilai rendah."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "tkp-sosbud"
+  ]
+ },
+ {
+  "id": "tkp-tik",
+  "sub": "TKP",
+  "title": "Teknologi Informasi & Komunikasi",
+  "mins": 7,
+  "goal": "Memanfaatkan TIK secara adaptif sambil menjaga keamanan dan kerahasiaan data.",
+  "sections": [
+   {
+    "h": "Prinsip kunci",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Waspadai phishing: urgensi palsu + tautan → verifikasi ke kanal resmi, lalu laporkan.",
+       "Data pribadi dikirim melalui kanal resmi yang aman dengan prinsip seperlunya.",
+       "Bantu rekan beradaptasi dengan sistem baru (pendampingan + panduan + umpan balik ke pengembang).",
+       "Insiden (laptop hilang) → amankan akses dulu, baru mencari."
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Memanfaatkan TIK secara adaptif sambil menjaga keamanan dan kerahasiaan data."
+     }
+    ]
+   },
+   {
+    "h": "Pola kasus",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Situasi",
+       "Respons bernilai 5"
+      ],
+      "rows": [
+       [
+        "Surel minta ganti kata sandi",
+        "Jangan klik, verifikasi ke TI, laporkan sebagai phishing."
+       ],
+       [
+        "Atasan minta data via grup chat",
+        "Usulkan kanal aman lalu kirim segera lewat kanal tersebut."
+       ],
+       [
+        "Dokumen terbatas ke AI publik",
+        "Ingatkan klasifikasi dokumen, dorong alat yang disetujui instansi."
+       ],
+       [
+        "Rekap manual lambat",
+        "Buat prototipe digital sederhana, uji, usulkan dengan data."
+       ]
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "“Meneruskan surel phishing ke semua rekan agar waspada” justru menyebarkan tautan berbahaya. Laporkan ke TI."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "tkp-tik"
+  ]
+ },
+ {
+  "id": "tkp-profesional",
+  "sub": "TKP",
+  "title": "Profesionalisme",
+  "mins": 7,
+  "goal": "Bertanggung jawab, jujur, terencana, dan terus belajar.",
+  "sections": [
+   {
+    "h": "Prinsip kunci",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Kesalahan sendiri → akui dan perbaiki secepatnya.",
+       "Instruksi sah yang kurang efisien → jalankan sambil memberi usulan.",
+       "Beban berlebih → petakan prioritas, komunikasikan ke atasan.",
+       "Kekecewaan → minta umpan balik dan rencana pengembangan diri."
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Bertanggung jawab, jujur, terencana, dan terus belajar."
+     }
+    ]
+   },
+   {
+    "h": "Pola kasus",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Situasi",
+       "Respons bernilai 5"
+      ],
+      "rows": [
+       [
+        "Tugas di luar keahlian",
+        "Pelajari, konsultasi ke ahli, susun rencana kerja."
+       ],
+       [
+        "Salah angka di laporan",
+        "Segera beri tahu atasan + versi koreksi + dampaknya."
+       ],
+       [
+        "Diminta titip tanda tangan absen",
+        "Tolak santun, sarankan izin resmi."
+       ],
+       [
+        "Menilai teman dekat",
+        "Objektif berbasis bukti + umpan balik empatik + rencana perbaikan."
+       ]
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "“Lembur diam-diam” terlihat berdedikasi, tetapi tanpa komunikasi biasanya hanya bernilai 3."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "tkp-profesional"
+  ]
+ },
+ {
+  "id": "tkp-radikalisme",
+  "sub": "TKP",
+  "title": "Anti-Radikalisme",
+  "mins": 7,
+  "goal": "Mencegah radikalisme dengan dialog, edukasi, dan jalur resmi.",
+  "sections": [
+   {
+    "h": "Prinsip kunci",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       "Kenali ciri: intoleransi, anti-Pancasila/NKRI, permusuhan terhadap kelompok lain, ajakan melanggar hukum.",
+       "Pendekatan pertama: dialog personal yang tenang; pengucilan dapat memperparah.",
+       "Bukti + kanal resmi bila mengarah ke ajakan melanggar hukum atau kekerasan.",
+       "Edukasi bahaya pendanaan dan konten radikal."
+      ]
+     },
+     {
+      "t": "key",
+      "html": "Mencegah radikalisme dengan dialog, edukasi, dan jalur resmi."
+     }
+    ]
+   },
+   {
+    "h": "Pola kasus",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Situasi",
+       "Respons bernilai 5"
+      ],
+      "rows": [
+       [
+        "Rekan menyebar konten anti-negara",
+        "Dialog pribadi + rujukan tepat + lapor bila mengarah ke pelanggaran hukum."
+       ],
+       [
+        "Kajian mengajarkan permusuhan",
+        "Berhenti ikut, cari rujukan moderat, lapor bila ada ajakan kekerasan."
+       ],
+       [
+        "Donasi “perjuangan” anonim",
+        "Sarankan tidak menyumbang, jelaskan risikonya, laporkan akun."
+       ],
+       [
+        "Remaja terpapar konten kekerasan",
+        "Libatkan orang tua, dialog hangat, bantuan profesional bila perlu."
+       ]
+      ]
+     },
+     {
+      "t": "trap",
+      "html": "Menjauhi/mengeluarkan orang dari grup tanpa dialog cenderung bernilai rendah karena pengucilan dapat mempercepat radikalisasi."
+     }
+    ]
+   }
+  ],
+  "topics": [
+   "tkp-radikalisme"
+  ]
+ }
+]

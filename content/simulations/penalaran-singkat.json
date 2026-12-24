@@ -1,0 +1,47 @@
+{
+ "id": "penalaran-singkat",
+ "kind": "simulasi",
+ "order": 1,
+ "title": "Penalaran Singkat",
+ "design": "rancangan-sendiri",
+ "desc": "Versi ringkas untuk latihan harian: angka, logika, dan gambar.",
+ "sections": [
+  {
+   "name": "Numerik",
+   "skill": "numerik",
+   "count": 10,
+   "seconds": 600,
+   "mix": {
+    "tiu-deret": 3,
+    "tiu-berhitung": 1,
+    "tiu-cerita": 2,
+    "num-tabel": 3,
+    "num-matriks": 1
+   }
+  },
+  {
+   "name": "Logika",
+   "skill": "logika",
+   "count": 10,
+   "seconds": 720,
+   "mix": {
+    "log-tdd": 4,
+    "tiu-silogisme": 3,
+    "tiu-analitis": 3
+   }
+  },
+  {
+   "name": "Figural",
+   "skill": "figural",
+   "count": 10,
+   "seconds": 480,
+   "mix": {
+    "tiu-figural-serial": 3,
+    "fig-matriks": 3,
+    "tiu-figural-rotasi": 2,
+    "fig-kelompok": 1,
+    "fig-kubus": 1
+   }
+  }
+ ]
+}

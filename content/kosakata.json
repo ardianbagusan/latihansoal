@@ -1,0 +1,1537 @@
+{
+ "lex": [
+  {
+   "w": "teliti",
+   "s": "cermat",
+   "a": "ceroboh",
+   "m": "penuh perhatian pada hal kecil",
+   "lv": 1,
+   "g": "teliti",
+   "c": "a"
+  },
+  {
+   "w": "gegabah",
+   "s": "sembrono",
+   "a": "hati-hati",
+   "m": "bertindak tanpa berpikir panjang",
+   "lv": 3,
+   "g": "teliti",
+   "c": "a"
+  },
+  {
+   "w": "mahir",
+   "s": "cakap",
+   "a": "",
+   "m": "sangat pandai melakukan sesuatu",
+   "lv": 1,
+   "g": "pandai",
+   "c": "a"
+  },
+  {
+   "w": "pandai",
+   "s": "pintar",
+   "a": "bodoh",
+   "m": "cepat memahami sesuatu",
+   "lv": 1,
+   "g": "pandai",
+   "c": "a"
+  },
+  {
+   "w": "awal",
+   "s": "permulaan",
+   "a": "akhir",
+   "m": "bagian yang pertama",
+   "lv": 1,
+   "g": "awal",
+   "c": "n"
+  },
+  {
+   "w": "prolog",
+   "s": "pembuka",
+   "a": "epilog",
+   "m": "bagian awal sebuah karya",
+   "lv": 3,
+   "g": "awal",
+   "c": "n"
+  },
+  {
+   "w": "luas",
+   "s": "lapang",
+   "a": "sempit",
+   "m": "besar ukurannya",
+   "lv": 1,
+   "g": "luas",
+   "c": "a"
+  },
+  {
+   "w": "hemat",
+   "s": "irit",
+   "a": "boros",
+   "m": "tidak berlebihan memakai sesuatu",
+   "lv": 1,
+   "g": "hemat",
+   "c": "a"
+  },
+  {
+   "w": "rajin",
+   "s": "giat",
+   "a": "malas",
+   "m": "suka bekerja",
+   "lv": 1,
+   "g": "rajin",
+   "c": "a"
+  },
+  {
+   "w": "gigih",
+   "s": "ulet",
+   "a": "",
+   "m": "tidak mudah menyerah",
+   "lv": 2,
+   "g": "rajin",
+   "c": "a"
+  },
+  {
+   "w": "gagal",
+   "s": "kandas",
+   "a": "berhasil",
+   "m": "tidak mencapai tujuan",
+   "lv": 2,
+   "g": "gagal",
+   "c": "a"
+  },
+  {
+   "w": "kuno",
+   "s": "lawas",
+   "a": "modern",
+   "m": "berasal dari masa lampau",
+   "lv": 1,
+   "g": "kuno",
+   "c": "a"
+  },
+  {
+   "w": "mutakhir",
+   "s": "terbaru",
+   "a": "usang",
+   "m": "paling akhir muncul",
+   "lv": 2,
+   "g": "kuno",
+   "c": "a"
+  },
+  {
+   "w": "cepat",
+   "s": "lekas",
+   "a": "lambat",
+   "m": "dalam waktu singkat",
+   "lv": 1,
+   "g": "cepat",
+   "c": "a"
+  },
+  {
+   "w": "akselerasi",
+   "s": "percepatan",
+   "a": "perlambatan",
+   "m": "proses bertambah cepat",
+   "lv": 2,
+   "g": "cepat",
+   "c": "n"
+  },
+  {
+   "w": "ramai",
+   "s": "riuh",
+   "a": "sepi",
+   "m": "penuh suara atau orang",
+   "lv": 1,
+   "g": "ramai",
+   "c": "a"
+  },
+  {
+   "w": "laba",
+   "s": "untung",
+   "a": "rugi",
+   "m": "kelebihan hasil dari modal",
+   "lv": 1,
+   "g": "laba",
+   "c": "n"
+  },
+  {
+   "w": "defisit",
+   "s": "kekurangan",
+   "a": "surplus",
+   "m": "pengeluaran melebihi pemasukan",
+   "lv": 2,
+   "g": "laba",
+   "c": "n"
+  },
+  {
+   "w": "gelap",
+   "s": "kelam",
+   "a": "terang",
+   "m": "tidak ada cahaya",
+   "lv": 1,
+   "g": "gelap",
+   "c": "a"
+  },
+  {
+   "w": "gentar",
+   "s": "takut",
+   "a": "berani",
+   "m": "merasa ngeri menghadapi sesuatu",
+   "lv": 2,
+   "g": "takut",
+   "c": "a"
+  },
+  {
+   "w": "gusar",
+   "s": "marah",
+   "a": "",
+   "m": "merasa sangat tidak senang",
+   "lv": 2,
+   "g": "marah",
+   "c": "a"
+  },
+  {
+   "w": "sukar",
+   "s": "sulit",
+   "a": "mudah",
+   "m": "tidak gampang dilakukan",
+   "lv": 1,
+   "g": "sulit",
+   "c": "a"
+  },
+  {
+   "w": "akibat",
+   "s": "dampak",
+   "a": "sebab",
+   "m": "hasil dari suatu peristiwa",
+   "lv": 1,
+   "g": "akibat",
+   "c": "n"
+  },
+  {
+   "w": "kabar",
+   "s": "berita",
+   "a": "",
+   "m": "laporan tentang suatu peristiwa",
+   "lv": 1,
+   "g": "kabar",
+   "c": "n"
+  },
+  {
+   "w": "kerap",
+   "s": "sering",
+   "a": "jarang",
+   "m": "berulang kali terjadi",
+   "lv": 1,
+   "g": "kerap",
+   "c": "a"
+  },
+  {
+   "w": "permanen",
+   "s": "tetap",
+   "a": "sementara",
+   "m": "berlangsung lama tanpa berubah",
+   "lv": 1,
+   "g": "tetap",
+   "c": "a"
+  },
+  {
+   "w": "stagnan",
+   "s": "mandek",
+   "a": "berkembang",
+   "m": "terhenti, tidak bergerak maju",
+   "lv": 3,
+   "g": "tetap",
+   "c": "a"
+  },
+  {
+   "w": "orisinal",
+   "s": "asli",
+   "a": "tiruan",
+   "m": "bukan salinan",
+   "lv": 1,
+   "g": "asli",
+   "c": "a"
+  },
+  {
+   "w": "autentik",
+   "s": "sejati",
+   "a": "palsu",
+   "m": "dapat dipercaya keasliannya",
+   "lv": 3,
+   "g": "asli",
+   "c": "a"
+  },
+  {
+   "w": "bersahaja",
+   "s": "sederhana",
+   "a": "mewah",
+   "m": "tidak berlebih-lebihan",
+   "lv": 2,
+   "g": "hemat",
+   "c": "a"
+  },
+  {
+   "w": "usul",
+   "s": "saran",
+   "a": "",
+   "m": "pendapat yang diajukan",
+   "lv": 1,
+   "g": "usul",
+   "c": "n"
+  },
+  {
+   "w": "ikrar",
+   "s": "janji",
+   "a": "",
+   "m": "pernyataan sungguh-sungguh untuk melakukan sesuatu",
+   "lv": 2,
+   "g": "janji",
+   "c": "n"
+  },
+  {
+   "w": "instruksi",
+   "s": "perintah",
+   "a": "",
+   "m": "arahan untuk melakukan sesuatu",
+   "lv": 1,
+   "g": "perintah",
+   "c": "n"
+  },
+  {
+   "w": "kokoh",
+   "s": "kuat",
+   "a": "rapuh",
+   "m": "tidak mudah rusak",
+   "lv": 1,
+   "g": "kokoh",
+   "c": "a"
+  },
+  {
+   "w": "akurat",
+   "s": "tepat",
+   "a": "meleset",
+   "m": "sesuai dengan kenyataan",
+   "lv": 2,
+   "g": "tepat",
+   "c": "a"
+  },
+  {
+   "w": "signifikan",
+   "s": "berarti",
+   "a": "sepele",
+   "m": "penting dan berpengaruh",
+   "lv": 2,
+   "g": "penting",
+   "c": "a"
+  },
+  {
+   "w": "fleksibel",
+   "s": "lentur",
+   "a": "kaku",
+   "m": "mudah menyesuaikan diri",
+   "lv": 1,
+   "g": "lentur",
+   "c": "a"
+  },
+  {
+   "w": "konkret",
+   "s": "nyata",
+   "a": "abstrak",
+   "m": "benar-benar ada wujudnya",
+   "lv": 2,
+   "g": "nyata",
+   "c": "a"
+  },
+  {
+   "w": "kolektif",
+   "s": "bersama",
+   "a": "individual",
+   "m": "dilakukan secara berkelompok",
+   "lv": 2,
+   "g": "bersama",
+   "c": "a"
+  },
+  {
+   "w": "kontribusi",
+   "s": "sumbangan",
+   "a": "",
+   "m": "peran serta yang diberikan",
+   "lv": 1,
+   "g": "sumbangan",
+   "c": "n"
+  },
+  {
+   "w": "evaluasi",
+   "s": "penilaian",
+   "a": "",
+   "m": "kegiatan mengukur hasil",
+   "lv": 1,
+   "g": "penilaian",
+   "c": "n"
+  },
+  {
+   "w": "komprehensif",
+   "s": "menyeluruh",
+   "a": "parsial",
+   "m": "mencakup semua bagian",
+   "lv": 2,
+   "g": "menyeluruh",
+   "c": "a"
+  },
+  {
+   "w": "eksplisit",
+   "s": "tersurat",
+   "a": "implisit",
+   "m": "dinyatakan secara langsung",
+   "lv": 3,
+   "g": "jelas",
+   "c": "a"
+  },
+  {
+   "w": "gamblang",
+   "s": "jelas",
+   "a": "samar",
+   "m": "mudah dimengerti",
+   "lv": 2,
+   "g": "jelas",
+   "c": "a"
+  },
+  {
+   "w": "inisiatif",
+   "s": "prakarsa",
+   "a": "",
+   "m": "langkah pertama yang diambil sendiri",
+   "lv": 2,
+   "g": "prakarsa",
+   "c": "n"
+  },
+  {
+   "w": "kompensasi",
+   "s": "ganti rugi",
+   "a": "",
+   "m": "imbalan atas kerugian",
+   "lv": 2,
+   "g": "ganti",
+   "c": "n"
+  },
+  {
+   "w": "transparan",
+   "s": "terbuka",
+   "a": "tertutup",
+   "m": "tidak ada yang disembunyikan",
+   "lv": 2,
+   "g": "jelas",
+   "c": "a"
+  },
+  {
+   "w": "fluktuatif",
+   "s": "naik turun",
+   "a": "stabil",
+   "m": "tidak tetap nilainya",
+   "lv": 2,
+   "g": "tetap",
+   "c": "a"
+  },
+  {
+   "w": "heterogen",
+   "s": "beragam",
+   "a": "homogen",
+   "m": "terdiri atas berbagai jenis",
+   "lv": 2,
+   "g": "beragam",
+   "c": "a"
+  },
+  {
+   "w": "spontan",
+   "s": "serta-merta",
+   "a": "",
+   "m": "terjadi tanpa direncanakan",
+   "lv": 2,
+   "g": "spontan",
+   "c": "a"
+  },
+  {
+   "w": "kendala",
+   "s": "hambatan",
+   "a": "",
+   "m": "hal yang menghalangi",
+   "lv": 1,
+   "g": "sulit",
+   "c": "n"
+  },
+  {
+   "w": "relevan",
+   "s": "berkaitan",
+   "a": "",
+   "m": "ada hubungannya",
+   "lv": 1,
+   "g": "kaitan",
+   "c": "a"
+  },
+  {
+   "w": "tenggat",
+   "s": "batas waktu",
+   "a": "",
+   "m": "saat terakhir yang ditentukan",
+   "lv": 2,
+   "g": "waktu",
+   "c": "n"
+  },
+  {
+   "w": "konflik",
+   "s": "perselisihan",
+   "a": "kerukunan",
+   "m": "pertentangan antara dua pihak",
+   "lv": 2,
+   "g": "konflik",
+   "c": "n"
+  },
+  {
+   "w": "kontradiksi",
+   "s": "pertentangan",
+   "a": "",
+   "m": "dua hal yang saling menyangkal",
+   "lv": 3,
+   "g": "konflik",
+   "c": "n"
+  },
+  {
+   "w": "rentan",
+   "s": "rawan",
+   "a": "kebal",
+   "m": "mudah terkena sesuatu",
+   "lv": 2,
+   "g": "kokoh",
+   "c": "a"
+  },
+  {
+   "w": "wajib",
+   "s": "mesti",
+   "a": "opsional",
+   "m": "harus dilakukan",
+   "lv": 1,
+   "g": "wajib",
+   "c": "a"
+  },
+  {
+   "w": "ekspansi",
+   "s": "perluasan",
+   "a": "penyusutan",
+   "m": "proses menjadi lebih besar",
+   "lv": 2,
+   "g": "turun",
+   "c": "n"
+  },
+  {
+   "w": "mayoritas",
+   "s": "sebagian besar",
+   "a": "minoritas",
+   "m": "jumlah terbanyak",
+   "lv": 1,
+   "g": "mayoritas",
+   "c": "n"
+  },
+  {
+   "w": "maksimum",
+   "s": "tertinggi",
+   "a": "minimum",
+   "m": "nilai paling besar",
+   "lv": 1,
+   "g": "maksimum",
+   "c": "a"
+  },
+  {
+   "w": "vertikal",
+   "s": "tegak",
+   "a": "horizontal",
+   "m": "berdiri lurus dari bawah ke atas",
+   "lv": 1,
+   "g": "tegak",
+   "c": "a"
+  },
+  {
+   "w": "mutu",
+   "s": "kualitas",
+   "a": "",
+   "m": "tingkat baik buruknya sesuatu",
+   "lv": 1,
+   "g": "mutu",
+   "c": "n"
+  },
+  {
+   "w": "prediksi",
+   "s": "ramalan",
+   "a": "",
+   "m": "perkiraan tentang masa depan",
+   "lv": 1,
+   "g": "ramalan",
+   "c": "n"
+  },
+  {
+   "w": "tendensi",
+   "s": "kecenderungan",
+   "a": "",
+   "m": "arah yang sering diikuti",
+   "lv": 2,
+   "g": "cenderung",
+   "c": "n"
+  },
+  {
+   "w": "absurd",
+   "s": "tidak masuk akal",
+   "a": "logis",
+   "m": "bertentangan dengan akal sehat",
+   "lv": 2,
+   "g": "logis",
+   "c": "a"
+  },
+  {
+   "w": "taksa",
+   "s": "ambigu",
+   "a": "",
+   "m": "mempunyai lebih dari satu makna",
+   "lv": 3,
+   "g": "taksa",
+   "c": "a"
+  },
+  {
+   "w": "nisbi",
+   "s": "relatif",
+   "a": "mutlak",
+   "m": "bergantung pada pembandingnya",
+   "lv": 3,
+   "g": "nisbi",
+   "c": "a"
+  },
+  {
+   "w": "intuisi",
+   "s": "gerak hati",
+   "a": "",
+   "m": "kemampuan mengetahui tanpa berpikir lama",
+   "lv": 3,
+   "g": "spontan",
+   "c": "n"
+  },
+  {
+   "w": "disparitas",
+   "s": "kesenjangan",
+   "a": "kesetaraan",
+   "m": "perbedaan yang mencolok",
+   "lv": 3,
+   "g": "jarak",
+   "c": "n"
+  },
+  {
+   "w": "degradasi",
+   "s": "kemerosotan",
+   "a": "peningkatan",
+   "m": "penurunan mutu atau derajat",
+   "lv": 2,
+   "g": "turun",
+   "c": "n"
+  },
+  {
+   "w": "elaborasi",
+   "s": "penjabaran",
+   "a": "",
+   "m": "penjelasan secara terperinci",
+   "lv": 3,
+   "g": "jabar",
+   "c": "n"
+  },
+  {
+   "w": "justifikasi",
+   "s": "pembenaran",
+   "a": "",
+   "m": "alasan yang mendukung suatu tindakan",
+   "lv": 2,
+   "g": "benar",
+   "c": "n"
+  },
+  {
+   "w": "apatis",
+   "s": "acuh tak acuh",
+   "a": "peduli",
+   "m": "tidak menaruh perhatian",
+   "lv": 2,
+   "g": "peduli",
+   "c": "a"
+  },
+  {
+   "w": "arbitrer",
+   "s": "sewenang-wenang",
+   "a": "",
+   "m": "tanpa dasar yang tetap",
+   "lv": 3,
+   "g": "spontan",
+   "c": "a"
+  },
+  {
+   "w": "bonafide",
+   "s": "tepercaya",
+   "a": "",
+   "m": "dapat dipercaya dengan baik",
+   "lv": 3,
+   "g": "asli",
+   "c": "a"
+  },
+  {
+   "w": "daur",
+   "s": "siklus",
+   "a": "",
+   "m": "putaran yang berulang",
+   "lv": 2,
+   "g": "daur",
+   "c": "n"
+  },
+  {
+   "w": "ekuivalen",
+   "s": "sepadan",
+   "a": "",
+   "m": "mempunyai nilai yang sama",
+   "lv": 2,
+   "g": "sepadan",
+   "c": "a"
+  },
+  {
+   "w": "harfiah",
+   "s": "literal",
+   "a": "kiasan",
+   "m": "sesuai dengan arti katanya",
+   "lv": 3,
+   "g": "harfiah",
+   "c": "a"
+  },
+  {
+   "w": "konsensus",
+   "s": "mufakat",
+   "a": "",
+   "m": "kesepakatan semua pihak",
+   "lv": 2,
+   "g": "sepakat",
+   "c": "n"
+  },
+  {
+   "w": "laik",
+   "s": "layak",
+   "a": "",
+   "m": "memenuhi syarat",
+   "lv": 3,
+   "g": "layak",
+   "c": "a"
+  },
+  {
+   "w": "restorasi",
+   "s": "pemulihan",
+   "a": "",
+   "m": "pengembalian ke keadaan semula",
+   "lv": 2,
+   "g": "pulih",
+   "c": "n"
+  },
+  {
+   "w": "tentatif",
+   "s": "belum pasti",
+   "a": "definitif",
+   "m": "masih bisa berubah",
+   "lv": 3,
+   "g": "tetap",
+   "c": "a"
+  },
+  {
+   "w": "asumsi",
+   "s": "anggapan",
+   "a": "",
+   "m": "dugaan yang dijadikan dasar",
+   "lv": 2,
+   "g": "ramalan",
+   "c": "n"
+  },
+  {
+   "w": "resiprokal",
+   "s": "timbal balik",
+   "a": "sepihak",
+   "m": "berlaku dari dua arah",
+   "lv": 3,
+   "g": "balas",
+   "c": "a"
+  },
+  {
+   "w": "solusi",
+   "s": "jalan keluar",
+   "a": "",
+   "m": "penyelesaian atas suatu masalah",
+   "lv": 1,
+   "g": "solusi",
+   "c": "n"
+  },
+  {
+   "w": "kronis",
+   "s": "menahun",
+   "a": "akut",
+   "m": "berlangsung lama",
+   "lv": 3,
+   "g": "tetap",
+   "c": "a"
+  },
+  {
+   "w": "primer",
+   "s": "utama",
+   "a": "sekunder",
+   "m": "yang pertama dan paling pokok",
+   "lv": 2,
+   "g": "penting",
+   "c": "a"
+  },
+  {
+   "w": "anonim",
+   "s": "tanpa nama",
+   "a": "",
+   "m": "tidak diketahui namanya",
+   "lv": 1,
+   "g": "nama",
+   "c": "a"
+  },
+  {
+   "w": "ofensif",
+   "s": "menyerang",
+   "a": "defensif",
+   "m": "bersifat mendahului serangan",
+   "lv": 2,
+   "g": "serang",
+   "c": "a"
+  },
+  {
+   "w": "aktif",
+   "s": "",
+   "a": "pasif",
+   "m": "bergerak atau bekerja",
+   "lv": 1,
+   "g": "gerak",
+   "c": "a"
+  },
+  {
+   "w": "internal",
+   "s": "",
+   "a": "eksternal",
+   "m": "di bagian dalam",
+   "lv": 1,
+   "g": "dalam",
+   "c": "a"
+  },
+  {
+   "w": "introver",
+   "s": "",
+   "a": "ekstrover",
+   "m": "lebih suka dunia dalam dirinya",
+   "lv": 2,
+   "g": "jelas",
+   "c": "a"
+  },
+  {
+   "w": "impor",
+   "s": "",
+   "a": "ekspor",
+   "m": "memasukkan barang dari luar negeri",
+   "lv": 1,
+   "g": "dagang",
+   "c": "n"
+  },
+  {
+   "w": "senior",
+   "s": "",
+   "a": "junior",
+   "m": "lebih berpengalaman",
+   "lv": 1,
+   "g": "pangkat",
+   "c": "a"
+  },
+  {
+   "w": "optimistis",
+   "s": "",
+   "a": "pesimistis",
+   "m": "selalu berpengharapan baik",
+   "lv": 1,
+   "g": "harap",
+   "c": "a"
+  },
+  {
+   "w": "makro",
+   "s": "",
+   "a": "mikro",
+   "m": "berskala besar",
+   "lv": 1,
+   "g": "skala",
+   "c": "a"
+  }
+ ],
+ "cats": {
+  "buah": [
+   "mangga",
+   "jambu",
+   "rambutan",
+   "salak",
+   "duku",
+   "manggis"
+  ],
+  "sayuran daun": [
+   "bayam",
+   "kangkung",
+   "sawi",
+   "selada",
+   "kubis"
+  ],
+  "umbi": [
+   "singkong",
+   "kentang",
+   "ubi jalar",
+   "talas",
+   "gembili"
+  ],
+  "rempah": [
+   "cengkih",
+   "pala",
+   "lada",
+   "kayu manis",
+   "kapulaga"
+  ],
+  "alat musik tiup": [
+   "suling",
+   "terompet",
+   "saksofon",
+   "klarinet",
+   "trombon"
+  ],
+  "alat musik petik": [
+   "gitar",
+   "kecapi",
+   "sasando",
+   "harpa",
+   "ukulele"
+  ],
+  "alat musik pukul": [
+   "gendang",
+   "rebana",
+   "gong",
+   "tifa",
+   "marimba"
+  ],
+  "mamalia laut": [
+   "paus",
+   "lumba-lumba",
+   "pesut",
+   "dugong",
+   "singa laut"
+  ],
+  "ikan": [
+   "tuna",
+   "salmon",
+   "lele",
+   "gurami",
+   "bandeng"
+  ],
+  "serangga": [
+   "semut",
+   "lebah",
+   "belalang",
+   "kupu-kupu",
+   "capung"
+  ],
+  "burung": [
+   "merpati",
+   "elang",
+   "kutilang",
+   "jalak",
+   "pipit"
+  ],
+  "reptil": [
+   "buaya",
+   "ular",
+   "komodo",
+   "kadal",
+   "kura-kura"
+  ],
+  "logam": [
+   "besi",
+   "tembaga",
+   "emas",
+   "timah",
+   "aluminium"
+  ],
+  "batu permata": [
+   "rubi",
+   "safir",
+   "zamrud",
+   "topas",
+   "berlian"
+  ],
+  "satuan panjang": [
+   "meter",
+   "inci",
+   "mil",
+   "kilometer",
+   "sentimeter"
+  ],
+  "satuan massa": [
+   "gram",
+   "kilogram",
+   "ton",
+   "kuintal",
+   "miligram"
+  ],
+  "satuan waktu": [
+   "detik",
+   "menit",
+   "jam",
+   "abad",
+   "dasawarsa"
+  ],
+  "bangun datar": [
+   "persegi",
+   "segitiga",
+   "trapesium",
+   "lingkaran",
+   "layang-layang"
+  ],
+  "bangun ruang": [
+   "kubus",
+   "balok",
+   "limas",
+   "tabung",
+   "kerucut"
+  ],
+  "benua": [
+   "Asia",
+   "Afrika",
+   "Eropa",
+   "Antarktika",
+   "Amerika Selatan"
+  ],
+  "ibu kota negara": [
+   "Tokyo",
+   "Bangkok",
+   "Manila",
+   "Hanoi",
+   "Kairo"
+  ],
+  "negara": [
+   "Jepang",
+   "Mesir",
+   "Brasil",
+   "Kanada",
+   "India"
+  ],
+  "profesi kesehatan": [
+   "dokter",
+   "perawat",
+   "bidan",
+   "apoteker",
+   "fisioterapis"
+  ],
+  "profesi hukum": [
+   "hakim",
+   "jaksa",
+   "pengacara",
+   "notaris",
+   "panitera"
+  ],
+  "alat tulis": [
+   "pensil",
+   "pulpen",
+   "spidol",
+   "krayon",
+   "kapur"
+  ],
+  "alat ukur": [
+   "termometer",
+   "barometer",
+   "timbangan",
+   "penggaris",
+   "speedometer"
+  ],
+  "olahraga raket": [
+   "tenis",
+   "bulu tangkis",
+   "skuas",
+   "tenis meja",
+   "padel"
+  ],
+  "olahraga air": [
+   "renang",
+   "selam",
+   "selancar",
+   "dayung",
+   "polo air"
+  ],
+  "bela diri": [
+   "karate",
+   "judo",
+   "silat",
+   "taekwondo",
+   "tinju"
+  ],
+  "kendaraan air": [
+   "kapal",
+   "perahu",
+   "rakit",
+   "kano",
+   "feri"
+  ],
+  "kendaraan darat": [
+   "bus",
+   "truk",
+   "sepeda motor",
+   "kereta api",
+   "becak"
+  ]
+ },
+ "near": [
+  [
+   "buah",
+   "sayuran daun"
+  ],
+  [
+   "buah",
+   "umbi"
+  ],
+  [
+   "sayuran daun",
+   "umbi"
+  ],
+  [
+   "rempah",
+   "umbi"
+  ],
+  [
+   "alat musik tiup",
+   "alat musik petik"
+  ],
+  [
+   "alat musik tiup",
+   "alat musik pukul"
+  ],
+  [
+   "alat musik petik",
+   "alat musik pukul"
+  ],
+  [
+   "mamalia laut",
+   "ikan"
+  ],
+  [
+   "serangga",
+   "burung"
+  ],
+  [
+   "reptil",
+   "burung"
+  ],
+  [
+   "reptil",
+   "ikan"
+  ],
+  [
+   "logam",
+   "batu permata"
+  ],
+  [
+   "satuan panjang",
+   "satuan massa"
+  ],
+  [
+   "satuan panjang",
+   "satuan waktu"
+  ],
+  [
+   "satuan massa",
+   "satuan waktu"
+  ],
+  [
+   "bangun datar",
+   "bangun ruang"
+  ],
+  [
+   "ibu kota negara",
+   "negara"
+  ],
+  [
+   "benua",
+   "negara"
+  ],
+  [
+   "benua",
+   "ibu kota negara"
+  ],
+  [
+   "profesi kesehatan",
+   "profesi hukum"
+  ],
+  [
+   "alat tulis",
+   "alat ukur"
+  ],
+  [
+   "olahraga raket",
+   "olahraga air"
+  ],
+  [
+   "olahraga raket",
+   "bela diri"
+  ],
+  [
+   "bela diri",
+   "olahraga air"
+  ],
+  [
+   "kendaraan air",
+   "kendaraan darat"
+  ]
+ ],
+ "hard": [
+  "alat musik tiup|alat musik petik",
+  "alat musik tiup|alat musik pukul",
+  "alat musik petik|alat musik pukul",
+  "mamalia laut|ikan",
+  "logam|batu permata",
+  "bangun datar|bangun ruang",
+  "satuan massa|satuan waktu",
+  "satuan panjang|satuan massa",
+  "ibu kota negara|negara",
+  "sayuran daun|umbi",
+  "rempah|umbi",
+  "olahraga raket|bela diri"
+ ],
+ "rel": [
+  {
+   "id": "fungsi",
+   "lv": 1,
+   "say": "{a} adalah alat untuk {b}",
+   "p": [
+    [
+     "gunting",
+     "memotong"
+    ],
+    [
+     "palu",
+     "memukul"
+    ],
+    [
+     "sekop",
+     "menggali"
+    ],
+    [
+     "jarum",
+     "menjahit"
+    ],
+    [
+     "kuas",
+     "mengecat"
+    ],
+    [
+     "sapu",
+     "menyapu"
+    ]
+   ],
+   "no": [
+    "ukur"
+   ]
+  },
+  {
+   "id": "tempat",
+   "lv": 1,
+   "say": "{a} bekerja di {b}",
+   "p": [
+    [
+     "guru",
+     "sekolah"
+    ],
+    [
+     "hakim",
+     "pengadilan"
+    ],
+    [
+     "petani",
+     "sawah"
+    ],
+    [
+     "koki",
+     "dapur"
+    ],
+    [
+     "nelayan",
+     "laut"
+    ],
+    [
+     "pustakawan",
+     "perpustakaan"
+    ]
+   ],
+   "no": []
+  },
+  {
+   "id": "bagian",
+   "lv": 1,
+   "say": "{a} adalah bagian dari {b}",
+   "p": [
+    [
+     "halaman",
+     "buku"
+    ],
+    [
+     "roda",
+     "mobil"
+    ],
+    [
+     "jari",
+     "tangan"
+    ],
+    [
+     "atap",
+     "rumah"
+    ],
+    [
+     "kelopak",
+     "bunga"
+    ],
+    [
+     "dahan",
+     "pohon"
+    ]
+   ],
+   "no": []
+  },
+  {
+   "id": "lawan",
+   "lv": 1,
+   "say": "{a} adalah lawan dari {b}",
+   "p": [
+    [
+     "siang",
+     "malam"
+    ],
+    [
+     "maju",
+     "mundur"
+    ],
+    [
+     "naik",
+     "turun"
+    ],
+    [
+     "masuk",
+     "keluar"
+    ],
+    [
+     "panjang",
+     "pendek"
+    ],
+    [
+     "tebal",
+     "tipis"
+    ]
+   ],
+   "no": [
+    "hilang",
+    "tingkat"
+   ]
+  },
+  {
+   "id": "bahan",
+   "lv": 2,
+   "say": "{a} adalah bahan untuk membuat {b}",
+   "p": [
+    [
+     "tepung",
+     "roti"
+    ],
+    [
+     "kapas",
+     "benang"
+    ],
+    [
+     "tanah liat",
+     "gerabah"
+    ],
+    [
+     "kedelai",
+     "tempe"
+    ],
+    [
+     "tebu",
+     "gula"
+    ],
+    [
+     "susu",
+     "keju"
+    ]
+   ],
+   "no": []
+  },
+  {
+   "id": "karya",
+   "lv": 2,
+   "say": "{a} adalah hasil karya {b}",
+   "p": [
+    [
+     "novel",
+     "penulis"
+    ],
+    [
+     "lukisan",
+     "pelukis"
+    ],
+    [
+     "lagu",
+     "komponis"
+    ],
+    [
+     "patung",
+     "pemahat"
+    ],
+    [
+     "tarian",
+     "koreografer"
+    ],
+    [
+     "film",
+     "sutradara"
+    ]
+   ],
+   "no": []
+  },
+  {
+   "id": "ukur",
+   "lv": 2,
+   "say": "{a} dipakai untuk mengukur {b}",
+   "p": [
+    [
+     "termometer",
+     "suhu"
+    ],
+    [
+     "barometer",
+     "tekanan udara"
+    ],
+    [
+     "speedometer",
+     "kecepatan"
+    ],
+    [
+     "penggaris",
+     "panjang benda"
+    ],
+    [
+     "stopwatch",
+     "waktu"
+    ],
+    [
+     "altimeter",
+     "ketinggian"
+    ]
+   ],
+   "no": [
+    "fungsi"
+   ]
+  },
+  {
+   "id": "ilmu",
+   "lv": 3,
+   "say": "{a} adalah ilmu yang mempelajari {b}",
+   "p": [
+    [
+     "botani",
+     "tumbuhan"
+    ],
+    [
+     "zoologi",
+     "hewan"
+    ],
+    [
+     "astronomi",
+     "benda langit"
+    ],
+    [
+     "sosiologi",
+     "masyarakat"
+    ],
+    [
+     "linguistik",
+     "bahasa"
+    ],
+    [
+     "entomologi",
+     "serangga"
+    ]
+   ],
+   "no": []
+  },
+  {
+   "id": "tingkat",
+   "lv": 3,
+   "say": "{b} adalah tingkat yang lebih kuat dari {a}",
+   "p": [
+    [
+     "hangat",
+     "panas"
+    ],
+    [
+     "gerimis",
+     "hujan deras"
+    ],
+    [
+     "angin sepoi",
+     "badai"
+    ],
+    [
+     "senyum",
+     "tawa"
+    ],
+    [
+     "basah",
+     "kuyup"
+    ],
+    [
+     "cemas",
+     "panik"
+    ]
+   ],
+   "no": [
+    "lawan"
+   ]
+  },
+  {
+   "id": "hilang",
+   "lv": 3,
+   "say": "{a} terjadi karena kekurangan {b}",
+   "p": [
+    [
+     "kekeringan",
+     "air"
+    ],
+    [
+     "kelaparan",
+     "makanan"
+    ],
+    [
+     "kebangkrutan",
+     "modal"
+    ],
+    [
+     "kegelapan",
+     "cahaya"
+    ],
+    [
+     "kemiskinan",
+     "penghasilan"
+    ],
+    [
+     "kesepian",
+     "teman"
+    ]
+   ],
+   "no": [
+    "lawan"
+   ]
+  }
+ ]
+}

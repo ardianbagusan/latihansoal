@@ -1,0 +1,37 @@
+{
+ "id": "diagnostik",
+ "kind": "diagnostik",
+ "order": 0,
+ "title": "Tes Diagnostik",
+ "design": "rancangan-sendiri",
+ "desc": "Lima belas soal untuk melihat keterampilan mana yang perlu kamu latih dulu.",
+ "levels": [
+  1,
+  2,
+  3
+ ],
+ "sections": [
+  {
+   "name": "Diagnostik",
+   "skill": "campuran",
+   "count": 15,
+   "seconds": 1080,
+   "mix": {
+    "tiu-deret": 1,
+    "tiu-cerita": 1,
+    "num-tabel": 1,
+    "ver-sinonim": 1,
+    "ver-antonim": 1,
+    "tiu-analogi": 1,
+    "log-tdd": 1,
+    "tiu-silogisme": 1,
+    "tiu-analitis": 1,
+    "tiu-figural-serial": 1,
+    "fig-matriks": 1,
+    "fig-kubus": 1,
+    "tel-simbol": 1,
+    "tel-kode": 2
+   }
+  }
+ ]
+}
