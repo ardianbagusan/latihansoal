@@ -126,27 +126,53 @@
   }
 
   /* ======================= PENGELOMPOKAN ======================= */
-  const FEAT = {
-    jumlah: [(p) => p.length, "jumlah benda"], hitam: [(p) => p.filter((x) => x.f === 2).length, "jumlah benda hitam"], lingkaran: [(p) => p.filter((x) => x.s === "lingkaran").length, "jumlah lingkaran"],
-    segitiga: [(p) => p.filter((x) => x.s === "segitiga").length, "jumlah segitiga"], jenis: [(p) => new Set(p.map((x) => x.s)).size, "banyaknya jenis bentuk"], putih: [(p) => p.filter((x) => x.f === 0).length, "jumlah benda putih"],
-    lingkaranHitam: [(p) => p.filter((x) => x.s === "lingkaran" && x.f === 2).length, "jumlah lingkaran hitam"], segitigaPutih: [(p) => p.filter((x) => x.s === "segitiga" && x.f === 0).length, "jumlah segitiga putih"],
+  // Simbol garis: digambar di sekitar titik (0,0) dengan jari-jari sekitar 11. Lengkung atau patah, tidak pernah campuran.
+  const spiral = (() => { let d = ""; for (let t = 0; t <= 44; t++) { const a = t * 0.34, r = 0.8 + t * 0.235; d += `${t ? "L" : "M"}${(r * Math.cos(a)).toFixed(1)} ${(r * Math.sin(a)).toFixed(1)}`; } return d; })();
+  const CURVY = { spiral, gelombang: "M-12 0C-9-11-3-11 0 0S9 11 12 0", simpul: "M-12 9C3 9 11-11 0-11S-3 9 12 9", busur: "M-11 6A11 11 0 0 1 11 6", coretan: "M-11-3C-6-15 3 9-4 9S-3-13 4-8S5 13 11 1" };
+  const BENT = { zigzag: "M-12 6L-6-7L0 6L6-7L12 6", silang: "M-9-9L9 9M9-9L-9 9", cabang: "M0 11V0L-9-10M0 0L9-10", tangga: "M-12 9H-4V0H4V-9H12" };
+  const LINES = Object.assign({}, CURVY, BENT), isLine = (x) => x.s in LINES, isCurvy = (x) => x.s in CURVY, isBent = (x) => x.s in BENT, one = (x) => (isLine(x) ? `garis ${x.s}` : `${sname(x.s)} ${FNAME[x.f]}`);
+  const mark = (x, cx, cy, r) => (isLine(x) ? `<path d="${LINES[x.s]}" transform="translate(${cx} ${cy}) scale(${(r / 11).toFixed(2)})" fill="none" stroke="${INK}" stroke-width="${(2.6 * 11 / Math.max(r, 8)).toFixed(1)}" stroke-linecap="round" stroke-linejoin="round"/>` : shape(x.s, cx, cy, r, x.f));
+  const cnt = (t) => (p) => p.filter(t).length, sign = (a, b) => (p) => Math.sign(cnt(a)(p) - cnt(b)(p)), black = (x) => x.f === 2, white = (x) => x.f === 0, closed = (x) => !isLine(x);
+
+  /* aturan: [fungsi, nama, nilai yang mungkin, kalimat untuk satu nilai] */
+  const say = (what) => (v) => `${what} = ${v}`, trio = (a, b) => (v) => (v ? `${v > 0 ? a : b} lebih banyak daripada ${v > 0 ? b : a}` : `jumlah ${a} sama dengan ${b}`);
+  const RULES = {
+    jumlah: [(p) => p.length, "jumlah semua benda", [3, 4, 5, 6], say("jumlah semua benda")], hitam: [cnt(black), "jumlah bentuk hitam", [0, 1, 2, 3, 4], say("jumlah bentuk hitam")], putih: [cnt(white), "jumlah bentuk putih", [0, 1, 2, 3, 4], say("jumlah bentuk putih")],
+    garis: [cnt(isLine), "jumlah garis", [0, 1, 2, 3, 4], say("jumlah garis")], lengkung: [cnt(isCurvy), "jumlah garis lengkung", [0, 1, 2, 3], say("jumlah garis lengkung")], patah: [cnt(isBent), "jumlah garis patah", [0, 1, 2, 3], say("jumlah garis patah")],
+    melengkung: [cnt((x) => isCurvy(x) || x.s === "lingkaran"), "jumlah benda yang melengkung, yaitu lingkaran dan garis lengkung", [0, 1, 2, 3, 4], say("jumlah benda yang melengkung")], bersudut: [cnt((x) => isBent(x) || (closed(x) && x.s !== "lingkaran")), "jumlah benda yang bersudut, yaitu garis patah dan bentuk selain lingkaran", [0, 1, 2, 3, 4], say("jumlah benda yang bersudut")],
+    hitamPutih: [sign(black, white), "perbandingan bentuk hitam dan putih", [-1, 0, 1], trio("bentuk hitam", "bentuk putih")], garisBentuk: [sign(isLine, closed), "perbandingan garis dan bentuk", [-1, 0, 1], trio("garis", "bentuk")], lengkungPatah: [sign(isCurvy, isBent), "perbandingan garis lengkung dan garis patah", [-1, 0, 1], trio("garis lengkung", "garis patah")],
+    dalam: [cnt((x) => x.in), "jumlah benda di dalam bingkai", [0, 1, 2, 3, 4], say("jumlah benda di dalam bingkai")], dalamLuar: [sign((x) => x.in, (x) => !x.in), "perbandingan benda di dalam dan di luar bingkai", [-1, 0, 1], trio("benda di dalam", "benda di luar")],
   };
-  const SPOT = [[22, 28], [50, 28], [78, 28], [22, 72], [50, 72], [78, 72]];
-  const bag = () => U.shuffle([0, 1, 2, 3, 4, 5]).slice(0, U.rint(3, 6)).map((at) => ({ at, s: U.pick(["lingkaran", "persegi", "segitiga"]), f: U.pick([0, 2]) }));
-  const bagSvg = (p) => svg(p.map((x) => shape(x.s, SPOT[x.at][0], SPOT[x.at][1], 11, x.f)).join(""), p.map((x) => `${x.s} ${FNAME[x.f]}`).join(", "));
-  // semua ciri yang bisa dilihat peserta, dipakai untuk memastikan hanya ada satu aturan yang memisahkan A dan B
-  const SEEN = Object.values(FEAT).map((x) => x[0]).concat(...["lingkaran", "persegi", "segitiga"].map((s) => [(p) => p.filter((x) => x.s === s).length, ...[0, 2].map((f) => (p) => p.filter((x) => x.s === s && x.f === f).length)]));
+  const BYLEVEL = { 1: ["jumlah", "hitam"], 2: ["garis", "lengkung", "patah", "hitam", "garisBentuk"], 3: ["melengkung", "bersudut", "hitamPutih", "lengkungPatah", "garisBentuk", "dalam", "dalamLuar"] };
+  // semua hal yang bisa diperhatikan peserta, dipakai untuk memastikan tidak ada aturan lain yang juga memisahkan A dan B
+  const WATCH = [...Object.values(RULES).map((r) => r[0]), (p) => new Set(p.map((x) => x.s)).size, cnt((x) => !x.in), cnt(closed), (p) => (p.rim === undefined ? 0 : p.rim), ...["lingkaran", "persegi", "segitiga", "belahketupat", ...Object.keys(LINES)].flatMap((k) => (k in LINES ? [cnt((x) => x.s === k)] : [cnt((x) => x.s === k), cnt((x) => x.s === k && x.f === 2), cnt((x) => x.s === k && x.f === 0)]))];
+
+  const SPOT = [[20, 28], [50, 28], [80, 28], [20, 72], [50, 72], [80, 72]], IN = [[37, 37], [63, 37], [37, 63], [63, 63]], OUT = [[12, 12], [88, 12], [12, 88], [88, 88]];
+  const RIM = ["bulat", "kotak", "berombak"], wavy = (() => { let d = ""; for (let t = 0; t < 72; t++) { const a = (t / 72) * 2 * Math.PI, r = 33 + 3.2 * Math.sin(a * 7); d += `${t ? "L" : "M"}${(50 + r * Math.cos(a)).toFixed(1)} ${(50 + r * Math.sin(a)).toFixed(1)}`; } return d + "Z"; })();
+  const rim = (k) => (k === 0 ? '<circle cx="50" cy="50" r="34" ' : k === 1 ? '<rect x="18.500" y="18.500" width="63" height="63" rx="5" ' : `<path d="${wavy}" `) + `fill="none" stroke="${INK}" stroke-width="2.4"/>`;
+  const group = (p) => (p.rim === undefined ? svg(p.map((x) => mark(x, ...SPOT[x.at], 11)).join(""), p.map(one).join(", ")) : svg(rim(p.rim) + p.map((x) => mark(x, ...(x.in ? IN : OUT)[x.at], 7.5)).join(""), `bingkai ${RIM[p.rim]}; di dalam: ${p.filter((x) => x.in).map(one).join(", ") || "kosong"}; di luar: ${p.filter((x) => !x.in).map(one).join(", ") || "kosong"}`));
+
   G.def("fig-kelompok", (lv, ctx) => {
-    ctx.key ??= U.rint(0, 2); ctx.feat ??= U.pick({ 1: ["jumlah", "hitam"], 2: ["lingkaran", "segitiga", "hitam"], 3: ["jenis", "lingkaranHitam", "segitigaPutih"] }[lv]);
-    const f = FEAT[ctx.feat][0], pool = ctx.feat === "jumlah" ? [3, 4, 5, 6] : ctx.feat === "jenis" ? [1, 2, 3] : [1, 2, 3], [a, b] = U.shuffle(pool), other = U.pick([0, 1, 2, 3, 4, 5, 6].filter((v) => v !== a && v !== b && (ctx.feat !== "jumlah" || v >= 3) && (ctx.feat !== "jenis" || (v >= 1 && v <= 3)) && v < (ctx.feat === "jumlah" ? 7 : 4)));
-    const find = (v) => { for (let t = 0; t < 400; t++) { const p = bag(); if (f(p) === v) return p; } return G.retry("tidak ketemu"); };
-    const four = (v) => { const out = []; while (out.length < 4) { const p = find(v); if (!out.some((o) => bagSvg(o) === bagSvg(p))) out.push(p); } return out; };
-    const A = four(a), B = four(b), test = find([a, b, other][ctx.key]);
-    // tidak boleh ada ciri lain yang juga memisahkan A dan B
-    const same = (g) => [...A, ...B, test].every((p) => g(p) === f(p));
-    for (const g of SEEN) { if (same(g)) continue; const va = new Set(A.map(g)), vb = new Set(B.map(g)); G.must([...vb].some((v) => va.has(v)) && (va.size > 1 || vb.size > 1), "ciri lain ikut memisahkan"); }
-    const name = FEAT[ctx.feat][1], set = (t, g) => `<div class="grp"><b>${t}</b><div>${g.map(bagSvg).join("")}</div></div>`;
-    return G.fixed({ cat: "Pengelompokan", q: `Setiap kelompok punya satu aturan. Gambar uji termasuk kelompok mana?<div class="grps">${set("Kelompok A", A)}${set("Kelompok B", B)}</div><div class="figrow"><b>Gambar uji:</b> ${bagSvg(test)}</div>`, sigx: bagSvg(test) },
-      ["Kelompok A", "Kelompok B", "Tidak keduanya"], ctx.key, `Yang membedakan adalah <b>${name}</b>. Kelompok A selalu ${a}, Kelompok B selalu ${b}. Gambar uji: ${f(test)}, jadi <b>${["Kelompok A", "Kelompok B", "tidak keduanya"][ctx.key]}</b>.`, [`Aturan A: ${name} = ${a}.`, `Aturan B: ${name} = ${b}.`, `Berlaku kalau ${name} bukan ${a} dan bukan ${b}.`]);
+    ctx.key ??= U.rint(0, 2); ctx.rule ??= U.pick(BYLEVEL[lv]);
+    // pengecoh: simbol yang hanya ada di satu kelompok. Paling sering menyesatkan, kadang searah, supaya tidak bisa ditebak dari polanya.
+    ctx.lure ??= lv === 1 ? "tidak" : U.pick(["sesat", "sesat", "sesat", "searah", "tidak"]);
+    const [f, name, values, tell] = RULES[ctx.rule], framed = ctx.rule.startsWith("dalam"), [a, b, other] = U.shuffle(values), shapes = U.shuffle(["lingkaran", "persegi", "segitiga", "belahketupat"]).slice(0, 3), kinds = U.shuffle(Object.keys(LINES)), pal = lv === 1 ? [] : kinds.slice(0, 4), odd = kinds[4];
+    if (!shapes.includes("lingkaran") && ctx.rule === "melengkung") shapes[0] = "lingkaran"; G.must(lv === 1 || (pal.some((k) => k in CURVY) && pal.some((k) => k in BENT)));
+    const item = () => (pal.length && U.rnd() < (framed ? 0.35 : 0.5) ? { s: U.pick(pal) } : { s: U.pick(shapes), f: U.pick([0, 2]) });
+    const make = (lured) => {
+      if (framed) { const p = [...U.shuffle([0, 1, 2, 3]).slice(0, U.rint(0, 4)).map((at) => ({ ...item(), at, in: true })), ...U.shuffle([0, 1, 2, 3]).slice(0, U.rint(0, 4)).map((at) => ({ ...item(), at, in: false }))]; if (p.length < 3) return null; p.rim = lured ? 2 : U.rint(0, 1); return p; }
+      const at = U.shuffle([0, 1, 2, 3, 4, 5]).slice(0, U.rint(lv === 1 ? 3 : 4, 6)); return at.map((x, k) => ({ ...(lured && k === 0 ? { s: odd } : item()), at: x }));
+    };
+    const find = (v, lured) => { for (let t = 0; t < 300; t++) { const p = make(lured); if (p && f(p) === v) return p; } return G.retry("tidak ketemu"); };
+    // kelompok tempat simbol pengecoh muncul: 0 = A, 1 = B
+    const side = ctx.lure === "tidak" ? -1 : ctx.key === 2 ? (ctx.side ??= U.rint(0, 1)) : ctx.lure === "sesat" ? 1 - ctx.key : ctx.key, miss = U.rint(0, 3);
+    const four = (v, g) => { const out = []; for (let t = 0; out.length < 4; t++) { G.must(t < 40); const q = find(v, g === side && out.length !== miss), d = group(q); if (!out.some((o) => group(o) === d)) out.push(q); } return out; };
+    const A = four(a, 0), B = four(b, 1), test = find([a, b, other][ctx.key], side >= 0), all = [...A, ...B, test], same = (g) => all.every((q) => g(q) === f(q));
+    for (const g of WATCH) { if (same(g)) continue; const va = new Set(A.map(g)), vb = new Set(B.map(g)); G.must([...vb].some((v) => va.has(v)), "ciri lain ikut memisahkan"); }
+    const set = (t, g) => `<div class="grp"><b>${t}</b><div>${g.map(group).join("")}</div></div>`, N = ["Kelompok A", "Kelompok B", "tidak keduanya"], thing = framed ? "Bingkai berombak" : `Garis ${odd}`;
+    const trap = side < 0 ? "" : ` ${thing} memang hanya terlihat di ${N[side]}, tetapi satu gambar di sana tidak memilikinya, jadi itu <b>bukan aturan</b>.${ctx.lure === "sesat" || ctx.key === 2 ? " Kemunculannya di gambar uji adalah jebakan." : ""}`;
+    return G.fixed({ cat: "Pengelompokan", form: ctx.rule, q: `Semua gambar dalam satu kelompok mengikuti aturan yang sama. Gambar uji termasuk kelompok mana?<div class="grps">${set("Kelompok A", A)}${set("Kelompok B", B)}</div><div class="figrow"><b>Gambar uji:</b> ${group(test)}</div>` },
+      ["Kelompok A", "Kelompok B", "Tidak keduanya"], ctx.key, `Yang membedakan adalah <b>${name}</b>. Di Kelompok A, ${tell(a)}. Di Kelompok B, ${tell(b)}. Di gambar uji, ${tell(f(test))}, jadi <b>${N[ctx.key]}</b>.${trap}`,
+      [`Aturannya: ${tell(a)}.`, `Aturannya: ${tell(b)}.`, "Berlaku kalau gambar uji tidak memenuhi aturan A maupun B."]);
   });
 })();

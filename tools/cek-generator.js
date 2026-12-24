@@ -12,7 +12,7 @@
 
   /* ---------- hitungan di pembahasan: semua "a op b = c" harus benar ---------- */
   function sums(exp) {
-    const t = text(exp.replace(/<sup>.*?<\/sup>/g, "^")).replace(/(\d),(\d)/g, "$1.$2").replace(/×/g, "*").replace(/÷/g, "/").replace(/−/g, "-");
+    const t = text(exp.replace(/<sup>.*?<\/sup>/g, "^")).replace(/(\d+)²/g, (_, x) => x * x).replace(/(\d+)³/g, (_, x) => x ** 3).replace(/(\d),(\d)/g, "$1.$2").replace(/×/g, "*").replace(/÷/g, "/").replace(/−/g, "-");
     let n = 0;
     const calc = (s) => { try { return Function(`"use strict";return (${s})`)(); } catch (e) { return NaN; } };
     // potong di setiap "=", lalu bandingkan rumus di kiri dengan rumus di kanan. Rangkaian a = b = c ikut diperiksa.
@@ -94,9 +94,39 @@
       else { const s = prop(t.match(/“(.+?)”/)[1]), neg = /Ingkaran/.test(t); hit = opt.filter((o) => { const c = prop(o); return worlds([s, c]).every((w) => c.f(w) === (neg ? !s.f(w) : s.f(w))); }); }
       if (hit.length !== 1) bad(`${hit.length} pilihan benar`); return hit[0];
     },
+    "num-tabel"(q) {
+      const el = U.h(`<div>${q.q}</div>`), t = text(q.q), n = U.num, r1 = (x) => Math.round(x * 10) / 10, sum = (a) => a.reduce((x, y) => x + y, 0), tr = [...el.querySelectorAll("tbody tr")].map((r) => [...r.children].map((c) => c.textContent)), row = (x) => tr.find((r) => r[0] === x).slice(1).map(Number), ch = labels(q.q)[0], V = ch ? Object.fromEntries([...ch.matchAll(/(\w+): (\d+)/g)].map((m) => [m[1], +m[2]])) : null, way = (x) => (x >= 0 ? "naik " : "turun ") + n(Math.abs(x)) + "%", best = (f, k = 0) => { const s = tr.map((r) => [f(r.slice(1).map(Number)), r[0]]).sort((a, b) => b[0] - a[0]); if (Math.abs(s[k][0] - (s[k + 1] || [-1])[0]) < 1e-9) bad("nilai kembar"); return s[k][1]; }; let m;
+      const pies = labels(q.q).filter((x) => x.startsWith("Diagram lingkaran")).map((x) => Object.fromEntries([...x.matchAll(/([A-Z][\w ]*): (\d+%|\d+°|\d+|\?)/g)].map((y) => [y[1], y[2]]))), raw = q.q.replace(/<svg.*?<\/svg>/gs, " ").replace(/<\/(figcaption|div|figure)>/g, " "), s = text(raw);
+      if (pies.length) {
+        // hitung dari sudut yang benar-benar digambar, bukan dari tulisannya, untuk memastikan gambar dan angka sama
+        el.querySelectorAll(".pie").forEach((f, i) => { const vals = Object.values(pies[i]); if (vals.length !== 5) bad("juring bukan 5"); [...f.querySelectorAll("path")].forEach((p, k) => { const c = p.getAttribute("d").match(/-?[\d.]+/g).map(Number), ang = (x, y) => (Math.atan2(x - c[0], c[1] - y) * 180) / Math.PI, w = (((ang(c[9], c[10]) - ang(c[2], c[3])) % 360) + 360) % 360, want = vals[k].endsWith("%") ? parseFloat(vals[k]) * 3.6 : vals[k] === "?" ? null : vals[k].endsWith("°") ? parseFloat(vals[k]) : (vals[k] / sum(vals.map(Number))) * 360; if (want !== null && Math.abs(w - want) > 0.6) bad(`juring ${k + 1} digambar ${w.toFixed(1)} derajat, seharusnya ${want}`); }); });
+        const A = pies[0], num = (x) => parseFloat(x), miss = Object.keys(A).find((k) => A[k] === "?"); if (miss) A[miss] = 100 - sum(Object.values(A).filter((x) => x !== "?").map(num)) + "%"; const all = sum(Object.values(A).map(num)); if (/[%°]$/.test(Object.values(A)[0]) && Math.abs(all - (Object.values(A)[0].endsWith("°") ? 360 : 100)) > 1e-9) bad("jumlah juring salah");
+        if ((m = s.match(/Jumlah seluruhnya (\d+) .*Berapa persen bagian (\w+)\?/))) { if (+m[1] !== all) bad("total tidak sama dengan jumlah juring"); return n((num(A[m[2]]) / all) * 100) + "%"; } if ((m = s.match(/Berapa persen bagian (\w+) dari seluruhnya\?/))) return n((num(A[m[1]]) / all) * 100) + "%"; if ((m = s.match(/Bagian (\w+) bertambah (\d+) .* sekarang\?/))) return n(((num(A[m[1]]) + +m[2]) / (all + +m[2])) * 100) + "%";
+        if (pies.length === 2) { const z = s.match(/tahun lalu (\d+) \w+, tahun ini (\d+)/), g = Object.keys(A).map((k) => [num(pies[1][k]) * z[2] - num(A[k]) * z[1], k]).sort((a, b) => b[0] - a[0]); if (g[0][0] === g[1][0]) bad("kembar"); return g[0][1]; }
+        if (/seluruh karyawan yang sudah ikut/.test(s)) { const T = +s.match(/total (\d+) orang/)[1]; return n(sum(tr.map((r) => (T * num(A[r[0]]) * r[1]) / 1e4))); }
+        if ((m = s.match(/Jumlah seluruhnya (\d+) .*Berapa jumlah (\w+) dan (\w+) digabung/))) return n(((num(A[m[2]]) + num(A[m[3]])) * m[1]) / 100); if ((m = s.match(/Jumlah seluruhnya (\d+) .*bagian (\w+)\?/))) return n((num(A[m[2]]) * m[1]) / 100);
+        if ((m = s.match(/sudut juring untuk (\w+)\?/))) return n(num(A[m[1]]) * 3.6) + "°"; if ((m = s.match(/Bagian (\w+) berjumlah (\d+) .*bagian (\w+)\?/))) return n(Math.round((m[2] / num(A[m[1]])) * num(A[m[3]]) * 1e6) / 1e6);
+        if ((m = s.match(/(\w+) lebih banyak (\d+) [\w ]+ daripada (\w+)\..*bagian (\w+)\?/))) return n(Math.round((m[2] / (num(A[m[1]]) - num(A[m[3]]))) * num(A[m[4]]) * 1e6) / 1e6); return bad("pertanyaan lingkaran tidak dikenali: " + s.slice(-80));
+      }
+      // tinggi batang yang digambar harus sebanding dengan angkanya
+      if (ch && ch.startsWith("Diagram batang")) { const hs = [...el.querySelectorAll("rect.b,rect.b2")].filter((r) => !r.classList.contains("key")).map((r) => +r.getAttribute("height")), vs = [...el.querySelectorAll("text.v")].map((x) => +x.textContent), k = hs[0] / vs[0]; if (hs.length !== vs.length || hs.some((h, i) => Math.abs(h - vs[i] * k) > 0.4)) bad("tinggi batang tidak sesuai angka"); }
+      if (ch && ch.startsWith("Diagram batang ganda")) { const g = [...ch.matchAll(/(\w+): \D+(\d+), \D+(\d+)/g)].map((x) => [x[1], +x[2], +x[3]]); if (g.length !== 5) bad("batang ganda bukan 5"); if (/naik berapa persen/.test(s)) { const a = sum(g.map((x) => x[1])), b = sum(g.map((x) => x[2])); return n(((b - a) / a) * 100) + "%"; } if (/margin keuntungannya/.test(s)) { const z = g.map((x) => [(x[1] - x[2]) / x[1], x[0]]).sort((a, b) => b[0] - a[0]); return z[0][1]; } bad("pertanyaan batang ganda tidak dikenali"); }
+      if (V && (m = s.match(/Dari (\w+) ke (\w+), nilainya/))) return way(((V[m[2]] - V[m[1]]) / V[m[1]]) * 100); if (V && (m = s.match(/Berapa persen \w+ (\w+) lebih banyak daripada \w+ (\w+)\?/))) return n(((V[m[1]] - V[m[2]]) / V[m[2]]) * 100) + "%";
+      if (V && (m = s.match(/Nilai \w+ (\w+) berapa persen di atas rata-rata/))) { const a = sum(Object.values(V)) / 5; return n(((V[m[1]] - a) / a) * 100) + "%"; }
+      if ((m = t.match(/Berapa total \w+ (\w+) dalam setahun/))) return n(sum(row(m[1]))); if (/selisih antara nilai tertinggi/.test(t)) return n(Math.max(...Object.values(V)) - Math.min(...Object.values(V))); if (/rata-rata kelima nilai itu\?/.test(t)) return n(sum(Object.values(V)) / 5);
+      if ((m = t.match(/Dari Triwulan (\d) ke Triwulan (\d), nilai \w+ (\w+)/))) { const r = row(m[3]); return way(((r[m[2] - 1] - r[m[1] - 1]) / r[m[1] - 1]) * 100); }
+      if ((m = t.match(/Rata-rata kelima nilai itu adalah (\d+)\. Berapa persen bagian \w+ (\w+)/))) { const T = 5 * m[1], known = sum(tr.filter((r) => r[1] !== "?").map((r) => +r[1])); if (tr.find((r) => r[0] === m[2])[1] !== "?") bad("yang ditanya bukan yang hilang"); return n(((T - known) / T) * 100) + "%"; }
+      if ((m = t.match(/Berapa persen bagian \w+ (\w+) dari keseluruhan/))) return n((V[m[1]] / sum(Object.values(V))) * 100) + "%"; if (/persentase kenaikannya paling besar/.test(t)) return best(([a, b]) => (b - a) / a);
+      if ((m = t.match(/Jika tahun depan \w+ (\w+) naik/))) { const [a, b] = row(m[1]); return n((b * b) / a); } if ((m = t.match(/perbandingan total setahun \w+ (\w+) dengan \w+ (\w+)\?/))) { const a = sum(row(m[1])), b = sum(row(m[2])), g = (x, y) => (y ? g(y, x % y) : x), d = g(a, b); return `${a / d} : ${b / d}`; }
+      if (/terbesar kedua/.test(t)) return best(([a, b]) => a * b, 1); if (/unit per orang per jam/.test(t)) return best(([a, w, h]) => a / w / h); if (/margin keuntungannya/.test(t)) return "Produk " + best(([a, b]) => 1 - b / a);
+      if ((m = t.match(/tahun lalu (\d+) unit, dan tahun ini (\d+) unit.*kategori ([\w ]+) …/))) { const [a, b] = row(m[3]), d = (b * m[2] - a * m[1]) / 100; return (d > 0 ? "bertambah " : "berkurang ") + n(Math.abs(d)); }
+      if ((m = t.match(/depan \w+ (\w+) naik (\d+)%, \w+ (\w+) turun (\d+)%/))) return way(r1(((row(m[1])[0] * m[2] - row(m[3])[0] * m[4]) / sum(tr.map((r) => +r[1])))));
+      if ((m = t.match(/paling sedikit (\d+)%/))) return String(tr.filter((r) => (+r[2] / +r[1]) * 100 >= m[1] - 1e-9).length); return bad("pertanyaan tidak dikenali: " + t.slice(-90));
+    },
     "num-matriks"(q) {
-      const r = [...U.h(`<div>${q.q}</div>`).querySelectorAll("tr")].map((x) => [...x.children].map((c) => +c.textContent)), ans = [...new Set(G.matrixFits(r.slice(0, 2)).map((f) => f(r[2][0], r[2][1])))];
-      if (ans.length !== 1) bad(`${ans.length} jawaban mungkin`); return String(ans[0]);
+      // coba setiap angka 1 sampai 200 di kotak kosong, lalu cek apakah ada aturan sederhana yang cocok di ketiga baris
+      const r = [...U.h(`<div>${q.q}</div>`).querySelectorAll("tr")].map((x) => [...x.children].map((c) => (c.textContent === "?" ? null : +c.textContent))), i = r.findIndex((x) => x.includes(null)), j = r[i].indexOf(null), ans = []; if (r.flat().filter((x) => x === null).length !== 1) bad("tanda tanya harus satu");
+      for (let x = 1; x <= 200; x++) { r[i][j] = x; if (G.matrixFits(r).length) ans.push(x); } if (ans.length !== 1) bad(`${ans.length} jawaban mungkin: ${ans}`); return String(ans[0]);
     },
     "tel-simbol"(q) {
       const el = U.h(`<div>${q.q}</div>`), map = Object.fromEntries([...el.querySelectorAll(".legend span")].map((s) => [s.querySelector("svg").getAttribute("aria-label"), s.querySelector("b").textContent])); return [...el.querySelectorAll(".symrow svg")].map((s) => map[s.getAttribute("aria-label")]).join("");
@@ -106,11 +136,14 @@
       const t = el.querySelector("code").textContent, hit = q.opts.filter((o) => text(o.t) === t); if (hit.length !== 1) bad(`${hit.length} kode sama`); return hit[0].t;
     },
     "tel-jumlah"(q) { const d = [...U.h(`<div>${q.q}</div>`).querySelectorAll(".digits span")].map((x) => +x.textContent); return d.slice(1).map((x, i) => (x + d[i]) % 10).join(" "); },
-    "fig-kelompok"(q) {
-      const el = U.h(`<div>${q.q}</div>`), it = (s) => s.getAttribute("aria-label").split(", ").map((x) => x.split(" ")), [A, B] = [...el.querySelectorAll(".grp")].map((g) => [...g.querySelectorAll("svg")].map(it)), T = it(el.querySelector(".figrow svg"));
-      const F = { "jumlah benda": (p) => p.length, "banyaknya jenis bentuk": (p) => new Set(p.map((x) => x[0])).size }; for (const s of ["lingkaran", "persegi", "segitiga"]) { F["jumlah " + s] = (p) => p.filter((x) => x[0] === s).length; for (const f of ["hitam", "putih"]) F[`jumlah ${s} ${f}`] = (p) => p.filter((x) => x[0] === s && x[1] === f).length; } for (const f of ["hitam", "putih"]) F["jumlah benda " + f] = (p) => p.filter((x) => x[1] === f).length;
-      const rules = Object.entries(F).filter(([, f]) => { const a = new Set(A.map(f)), b = new Set(B.map(f)); return a.size === 1 && b.size === 1 && [...a][0] !== [...b][0]; }), ans = new Set(rules.map(([, f]) => (f(T) === f(A[0]) ? "Kelompok A" : f(T) === f(B[0]) ? "Kelompok B" : "Tidak keduanya")));
-      if (ans.size !== 1) bad(`aturan ganda: ${rules.map((r) => r[0]).join(", ")}`); return [...ans][0];
+    "fig-kelompok"(q) { // baca isi setiap gambar, coba semua ciri yang masuk akal, dan pastikan semuanya menghasilkan jawaban yang sama
+      const el = U.h(`<div>${q.q}</div>`), CUR = ["spiral", "gelombang", "simpul", "busur", "coretan"], one = (x) => { const w = x.trim().split(" "); return w[0] === "garis" ? { l: w[1] } : { s: w.slice(0, -1).join(" "), f: w[w.length - 1] }; }, list = (x) => (!x || x === "kosong" ? [] : x.split(", ").map(one));
+      const read = (s) => { const L = s.getAttribute("aria-label"), m = L.match(/^bingkai (\w+); di dalam: (.*); di luar: (.*)$/); if (!m) { const p = list(L); p.in = p.out = 0; p.rim = ""; return p; } const x = list(m[2]), y = list(m[3]), p = [...x, ...y]; p.in = x.length; p.out = y.length; p.rim = m[1]; return p; };
+      const [A, B] = [...el.querySelectorAll(".grp")].map((g) => [...g.querySelectorAll("svg")].map(read)), T = read(el.querySelector(".figrow svg")), n = (f) => (p) => p.filter(f).length, F = { jumlah: (p) => p.length, jenis: (p) => new Set(p.map((x) => x.l || x.s)).size, bingkai: (p) => p.rim, dalam: (p) => p.in, luar: (p) => p.out, dalamLuar: (p) => Math.sign(p.in - p.out) };
+      const isL = (x) => !!x.l, cur = (x) => CUR.includes(x.l), bent = (x) => x.l && !cur(x), hi = (x) => x.f === "hitam", pu = (x) => x.f === "putih"; Object.assign(F, { garis: n(isL), bentuk: n((x) => x.s), hitam: n(hi), putih: n(pu), lengkung: n(cur), patah: n(bent), melengkung: n((x) => cur(x) || x.s === "lingkaran"), bersudut: n((x) => bent(x) || (x.s && x.s !== "lingkaran")), hp: (p) => Math.sign(n(hi)(p) - n(pu)(p)), gb: (p) => Math.sign(n(isL)(p) - n((x) => x.s)(p)), lp: (p) => Math.sign(n(cur)(p) - n(bent)(p)) });
+      for (const k of new Set([...A, ...B, T].flat().map((x) => x.l || x.s))) { F["n " + k] = n((x) => (x.l || x.s) === k); F["h " + k] = n((x) => x.s === k && hi(x)); F["p " + k] = n((x) => x.s === k && pu(x)); }
+      if (A.length !== 4 || B.length !== 4) bad("isi kelompok bukan 4"); const rules = Object.entries(F).filter(([, f]) => { const a = new Set(A.map(f)), b = new Set(B.map(f)); return a.size === 1 && b.size === 1 && [...a][0] !== [...b][0]; }), ans = new Set(rules.map(([, f]) => (f(T) === f(A[0]) ? "Kelompok A" : f(T) === f(B[0]) ? "Kelompok B" : "Tidak keduanya")));
+      if (ans.size !== 1) bad(`${rules.length} aturan: ${rules.map((r) => r[0]).join(", ")}`); return [...ans][0];
     },
     "fig-matriks"(q) {
       const L = labels(q.q).slice(0, 8); let want;

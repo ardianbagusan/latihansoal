@@ -63,7 +63,7 @@
   /* ---------------- progres ---------------- */
   const blank = () => ({
     v: 1, xp: 0, streak: { n: 0, last: null }, daily: { day: null, n: 0 },
-    lessons: {}, q: {}, cards: {}, topics: {}, tryouts: [], games: {}, used: {}, sims: [], kolom: [], custom: [], lastLesson: null,
+    lessons: {}, q: {}, cards: {}, topics: {}, tryouts: [], games: {}, used: {}, turn: {}, sims: [], kolom: [], custom: [], lastLesson: null,
     settings: { theme: "light", fs: 16, goal: 20, prof: "cpns", exam: "", track: "" },
   });
   const merge = (o) => { const b = blank(), s = Object.assign(b, o || {}); s.settings = Object.assign(blank().settings, s.settings || {}); if (s.settings.theme === "auto") s.settings.theme = "light"; return s; };
@@ -146,7 +146,7 @@
       fixed = lv ? [] : fixed.filter((x) => x[0] < 1).slice(0, Math.ceil(n / 2)).map((x) => x[1]);
       const out = fixed.slice(), seen = new Set();
       for (let k = 0; out.length < n && k < n * 20; k++) {
-        const t = gt[out.length % gt.length], q = SL.gen.make(t, lv || SL.bank.levelFor(t));
+        const t = gt[out.length % gt.length], q = SL.gen.next(t, lv || SL.bank.levelFor(t));
         if (q && !seen.has(q.sig)) { seen.add(q.sig); out.push(q); }
       }
       return U.shuffle(out);

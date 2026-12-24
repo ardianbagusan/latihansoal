@@ -16,7 +16,7 @@
       if (!SL.topics[t].gen) { // soal tetap: yang paling jarang dipakai dulu
         U.shuffle(SL.bank.byTopic(t)).sort((a, b) => (used[a.id] || 0) - (used[b.id] || 0)).slice(0, n).forEach((q) => { used[q.id] = (used[q.id] || 0) + 1; out.push([2, q.id]); }); continue;
       }
-      for (let k = 0, tries = 0; k < n && tries < n * 30; tries++) { const lv = levels[k % levels.length], q = SL.gen.make(t, lv); if (q && !seen.has(q.sig)) { seen.add(q.sig); out.push([lv, q.id]); k++; } }
+      for (let k = 0, tries = 0; k < n && tries < n * 30; tries++) { const lv = levels[k % levels.length], q = SL.gen.next(t, lv); if (q && !seen.has(q.sig)) { seen.add(q.sig); out.push([lv, q.id]); k++; } }
     }
     const list = U.shuffle(out).sort((a, b) => a[0] - b[0]).map((x) => x[1]); // dari mudah ke sulit
     const read = list.filter((x) => x.startsWith("ver-bac")).sort(); return list.filter((x) => !x.startsWith("ver-bac")).concat(read); // bacaan yang sama berdekatan

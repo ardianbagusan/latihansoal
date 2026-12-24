@@ -17,11 +17,11 @@
     "tiu-deret"
    ],
    "contoh": [
-    "g1.tiu-deret.1.66s",
-    "g1.tiu-deret.1.car",
-    "g1.tiu-deret.2.69l",
-    "g1.tiu-deret.2.cdk",
-    "g1.tiu-deret.3.6ce"
+    "g6.tiu-deret.1.66s",
+    "g6.tiu-deret.1.car",
+    "g6.tiu-deret.2.69l",
+    "g6.tiu-deret.2.cdk",
+    "g6.tiu-deret.3.6ce"
    ],
    "tanya": [
     [
@@ -59,9 +59,9 @@
     "tel-jumlah"
    ],
    "contoh": [
-    "g1.tel-jumlah.1.66s",
-    "g1.tel-jumlah.2.69l",
-    "g1.tel-jumlah.3.6ce"
+    "g6.tel-jumlah.1.66s",
+    "g6.tel-jumlah.2.69l",
+    "g6.tel-jumlah.3.6ce"
    ],
    "tanya": [
     [
@@ -104,12 +104,12 @@
     "ver-antonim"
    ],
    "contoh": [
-    "g1.ver-sinonim.1.66s",
-    "g1.ver-sinonim.2.69l",
-    "g1.ver-sinonim.3.6ce",
-    "g1.ver-antonim.1.66s",
-    "g1.ver-antonim.2.69l",
-    "g1.ver-antonim.3.6ce"
+    "g6.ver-sinonim.1.66s",
+    "g6.ver-sinonim.2.69l",
+    "g6.ver-sinonim.3.6ce",
+    "g6.ver-antonim.1.66s",
+    "g6.ver-antonim.2.69l",
+    "g6.ver-antonim.3.6ce"
    ],
    "tanya": [
     [
@@ -148,11 +148,11 @@
     "ver-beda"
    ],
    "contoh": [
-    "g1.tiu-analogi.1.66s",
-    "g1.tiu-analogi.2.69l",
-    "g1.tiu-analogi.3.6ce",
-    "g1.ver-beda.2.69l",
-    "g1.ver-beda.3.6ce"
+    "g6.tiu-analogi.1.66s",
+    "g6.tiu-analogi.2.69l",
+    "g6.tiu-analogi.3.6ce",
+    "g6.ver-beda.2.69l",
+    "g6.ver-beda.3.6ce"
    ],
    "tanya": [
     [
@@ -191,11 +191,11 @@
     "fig-kelompok"
    ],
    "contoh": [
-    "g1.tiu-figural-serial.1.66s",
-    "g1.tiu-figural-serial.2.69l",
-    "g1.fig-matriks.1.66s",
-    "g1.fig-matriks.2.69l",
-    "g1.fig-kelompok.2.69l"
+    "g6.tiu-figural-serial.1.66s",
+    "g6.tiu-figural-serial.2.69l",
+    "g6.fig-matriks.1.66s",
+    "g6.fig-matriks.2.69l",
+    "g6.fig-kelompok.2.69l"
    ],
    "tanya": [
     [
@@ -234,11 +234,11 @@
     "fig-potongan"
    ],
    "contoh": [
-    "g1.fig-kubus.1.66s",
-    "g1.fig-kubus.2.69y",
-    "g1.fig-kubus.3.6cr",
-    "g1.fig-potongan.1.66s",
-    "g1.fig-potongan.2.69l"
+    "g6.fig-kubus.1.66s",
+    "g6.fig-kubus.2.69y",
+    "g6.fig-kubus.3.6cr",
+    "g6.fig-potongan.1.66s",
+    "g6.fig-potongan.2.69l"
    ],
    "tanya": [
     [
@@ -276,11 +276,11 @@
     "log-tdd"
    ],
    "contoh": [
-    "g1.log-tdd.1.66s",
-    "g1.log-tdd.2.69l",
-    "g1.log-tdd.3.6ce",
-    "g1.tiu-silogisme.2.69l",
-    "g1.tiu-analitis.2.69l"
+    "g6.log-tdd.1.66s",
+    "g6.log-tdd.2.69l",
+    "g6.log-tdd.3.6ce",
+    "g6.tiu-silogisme.2.69l",
+    "g6.tiu-analitis.2.69l"
    ],
    "tanya": [
     [
@@ -318,11 +318,11 @@
     "num-tabel"
    ],
    "contoh": [
-    "g1.num-tabel.1.66s",
-    "g1.num-tabel.2.69l",
-    "g1.num-tabel.3.6ce",
-    "g1.tiu-cerita.1.66s",
-    "g1.tiu-cerita.2.69l"
+    "g6.num-tabel.1.675",
+    "g6.num-tabel.2.6br",
+    "g6.num-tabel.3.6d4",
+    "g6.tiu-cerita.1.66s",
+    "g6.tiu-cerita.2.69l"
    ],
    "tanya": [
     [
@@ -361,11 +361,11 @@
     "tel-simbol"
    ],
    "contoh": [
-    "g1.tel-kode.1.66s",
-    "g1.tel-kode.2.69l",
-    "g1.tel-kode.3.6ce",
-    "g1.tel-simbol.1.66s",
-    "g1.tel-simbol.2.69l"
+    "g6.tel-kode.1.66s",
+    "g6.tel-kode.2.69l",
+    "g6.tel-kode.3.6ce",
+    "g6.tel-simbol.1.66s",
+    "g6.tel-simbol.2.69l"
    ],
    "tanya": [
     [
@@ -522,10 +522,10 @@
     ]
    ],
    "contoh": [
-    "g1.num-tabel.2.cdk",
-    "g1.log-tdd.2.cdk",
-    "g1.fig-matriks.2.cdk",
-    "g1.tiu-deret.2.ihj"
+    "g6.num-tabel.2.cf0",
+    "g6.log-tdd.2.cdk",
+    "g6.fig-matriks.2.cdk",
+    "g6.tiu-deret.2.ihj"
    ],
    "tanya": [
     [
@@ -656,10 +656,10 @@
     ]
    ],
    "contoh": [
-    "g1.ver-sinonim.2.cdk",
-    "g1.tiu-deret.2.oli",
-    "g1.tiu-cerita.1.car",
-    "g1.tiu-analogi.2.cdk"
+    "g6.ver-sinonim.2.cdk",
+    "g6.tiu-deret.2.oli",
+    "g6.tiu-cerita.1.car",
+    "g6.tiu-analogi.2.cdk"
    ],
    "tanya": [
     [
@@ -800,10 +800,10 @@
     ]
    ],
    "contoh": [
-    "g1.num-tabel.1.car",
-    "g1.tiu-analitis.2.cdk",
-    "g1.ver-antonim.2.cdk",
-    "g1.tiu-figural-serial.2.cdk"
+    "g6.num-tabel.1.cbu",
+    "g6.tiu-analitis.2.cdk",
+    "g6.ver-antonim.2.cdk",
+    "g6.tiu-figural-serial.2.cdk"
    ],
    "tanya": [
     [
@@ -836,7 +836,7 @@
   }
  ],
  "soal": {
-  "g1.tiu-deret.1.66s": {
+  "g6.tiu-deret.1.66s": {
    "cat": "Deret",
    "q": "25, 32, 39, 46, 53, …",
    "opts": [
@@ -864,7 +864,7 @@
    "key": 0,
    "exp": "Selisihnya tetap: bertambah 7. Jadi 53 + 7 = <b>60</b>."
   },
-  "g1.tiu-deret.1.car": {
+  "g6.tiu-deret.1.car": {
    "cat": "Deret",
    "q": "A, E, I, M, Q, …",
    "opts": [
@@ -892,7 +892,7 @@
    "key": 3,
    "exp": "Ubah huruf menjadi angka (A = 1): 1, 5, 9, 13, 17. Lompatannya tetap 4. 17 + 4 = 21, yaitu <b>U</b>."
   },
-  "g1.tiu-deret.2.69l": {
+  "g6.tiu-deret.2.69l": {
    "cat": "Deret",
    "q": "4, 8, 12, 20, 32, 52, …",
    "opts": [
@@ -920,7 +920,7 @@
    "key": 2,
    "exp": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi 32 + 52 = <b>84</b>."
   },
-  "g1.tiu-deret.2.cdk": {
+  "g6.tiu-deret.2.cdk": {
    "cat": "Deret",
    "q": "5, 8, 16, 19, 38, 41, …",
    "opts": [
@@ -948,7 +948,7 @@
    "key": 0,
    "exp": "Dua operasi bergantian: + 3, lalu × 2. Setelah 38 + 3 = 41, giliran × 2: 41 × 2 = <b>82</b>."
   },
-  "g1.tiu-deret.3.6ce": {
+  "g6.tiu-deret.3.6ce": {
    "cat": "Deret",
    "q": "3, 10, 8, 30, 13, 90, 18, …",
    "opts": [
@@ -976,7 +976,7 @@
    "key": 4,
    "exp": "Ada dua deret yang berselang-seling. Posisi ganjil: 3, 8, 13, 18 (+ 5). Posisi genap: 10, 30, 90 (× 3). Suku ke-8 milik deret genap: 90 × 3 = <b>270</b>."
   },
-  "g1.tel-jumlah.1.66s": {
+  "g6.tel-jumlah.1.66s": {
    "cat": "Penjumlahan Bersebelahan",
    "q": "Jumlahkan setiap dua angka yang bersebelahan, lalu tulis <b>angka terakhirnya</b>.<div class=\"target digits\"><span>1</span><span>8</span><span>4</span><span>1</span><span>6</span></div>",
    "opts": [
@@ -1004,7 +1004,7 @@
    "key": 1,
    "exp": "1 + 8 = 9, tulis 9; 8 + 4 = 12, tulis 2; 4 + 1 = 5, tulis 5; 1 + 6 = 7, tulis 7."
   },
-  "g1.tel-jumlah.2.69l": {
+  "g6.tel-jumlah.2.69l": {
    "cat": "Penjumlahan Bersebelahan",
    "q": "Jumlahkan setiap dua angka yang bersebelahan, lalu tulis <b>angka terakhirnya</b>.<div class=\"target digits\"><span>4</span><span>8</span><span>8</span><span>2</span><span>4</span><span>3</span></div>",
    "opts": [
@@ -1032,7 +1032,7 @@
    "key": 3,
    "exp": "4 + 8 = 12, tulis 2; 8 + 8 = 16, tulis 6; 8 + 2 = 10, tulis 0; 2 + 4 = 6, tulis 6; 4 + 3 = 7, tulis 7."
   },
-  "g1.tel-jumlah.3.6ce": {
+  "g6.tel-jumlah.3.6ce": {
    "cat": "Penjumlahan Bersebelahan",
    "q": "Jumlahkan setiap dua angka yang bersebelahan, lalu tulis <b>angka terakhirnya</b>.<div class=\"target digits\"><span>6</span><span>3</span><span>8</span><span>1</span><span>9</span><span>8</span><span>1</span></div>",
    "opts": [
@@ -1060,7 +1060,7 @@
    "key": 0,
    "exp": "6 + 3 = 9, tulis 9; 3 + 8 = 11, tulis 1; 8 + 1 = 9, tulis 9; 1 + 9 = 10, tulis 0; 9 + 8 = 17, tulis 7; 8 + 1 = 9, tulis 9."
   },
-  "g1.ver-sinonim.1.66s": {
+  "g6.ver-sinonim.1.66s": {
    "cat": "Sinonim",
    "q": "Kata mana yang artinya paling dekat dengan <b class=\"word\">pandai</b>?",
    "opts": [
@@ -1088,7 +1088,7 @@
    "key": 3,
    "exp": "<b>Pandai</b> dan <b>pintar</b> sama-sama berarti cepat memahami sesuatu."
   },
-  "g1.ver-sinonim.2.69l": {
+  "g6.ver-sinonim.2.69l": {
    "cat": "Sinonim",
    "q": "Kata mana yang artinya paling dekat dengan <b class=\"word\">gamblang</b>?",
    "opts": [
@@ -1116,7 +1116,7 @@
    "key": 4,
    "exp": "<b>Gamblang</b> dan <b>jelas</b> sama-sama berarti mudah dimengerti."
   },
-  "g1.ver-sinonim.3.6ce": {
+  "g6.ver-sinonim.3.6ce": {
    "cat": "Sinonim",
    "q": "Kata mana yang artinya paling dekat dengan <b class=\"word\">sewenang-wenang</b>?",
    "opts": [
@@ -1144,7 +1144,7 @@
    "key": 2,
    "exp": "<b>Sewenang-wenang</b> dan <b>arbitrer</b> sama-sama berarti tanpa dasar yang tetap."
   },
-  "g1.ver-antonim.1.66s": {
+  "g6.ver-antonim.1.66s": {
    "cat": "Antonim",
    "q": "Kata mana yang artinya <b>berlawanan</b> dengan <b class=\"word\">awal</b>?",
    "opts": [
@@ -1172,7 +1172,7 @@
    "key": 2,
    "exp": "<b>Awal</b> berarti bagian yang pertama. Lawannya adalah <b>akhir</b>."
   },
-  "g1.ver-antonim.2.69l": {
+  "g6.ver-antonim.2.69l": {
    "cat": "Antonim",
    "q": "Kata mana yang artinya <b>berlawanan</b> dengan <b class=\"word\">kolektif</b>?",
    "opts": [
@@ -1200,7 +1200,7 @@
    "key": 2,
    "exp": "<b>Kolektif</b> berarti dilakukan secara berkelompok. Lawannya adalah <b>individual</b>."
   },
-  "g1.ver-antonim.3.6ce": {
+  "g6.ver-antonim.3.6ce": {
    "cat": "Antonim",
    "q": "Kata mana yang artinya <b>berlawanan</b> dengan <b class=\"word\">kesetaraan</b>?",
    "opts": [
@@ -1228,7 +1228,7 @@
    "key": 2,
    "exp": "<b>Disparitas</b> berarti perbedaan yang mencolok. Lawannya adalah <b>kesetaraan</b>."
   },
-  "g1.tiu-analogi.1.66s": {
+  "g6.tiu-analogi.1.66s": {
    "cat": "Analogi",
    "q": "<b class=\"word\">sekop : menggali</b><br>Pasangan mana yang hubungannya sama?",
    "opts": [
@@ -1256,7 +1256,7 @@
    "key": 4,
    "exp": "Buat kalimat: sekop adalah alat untuk menggali. Dengan pola yang sama, <b>jarum adalah alat untuk menjahit</b>."
   },
-  "g1.tiu-analogi.2.69l": {
+  "g6.tiu-analogi.2.69l": {
    "cat": "Analogi",
    "q": "<b class=\"word\">jari : tangan</b><br>Pasangan mana yang hubungannya sama?",
    "opts": [
@@ -1284,7 +1284,7 @@
    "key": 4,
    "exp": "Buat kalimat: jari adalah bagian dari tangan. Dengan pola yang sama, <b>dahan adalah bagian dari pohon</b>."
   },
-  "g1.tiu-analogi.3.6ce": {
+  "g6.tiu-analogi.3.6ce": {
    "cat": "Analogi",
    "q": "<b class=\"word\">linguistik : bahasa</b><br>Pasangan mana yang hubungannya sama?",
    "opts": [
@@ -1312,7 +1312,7 @@
    "key": 0,
    "exp": "Buat kalimat: linguistik adalah ilmu yang mempelajari bahasa. Dengan pola yang sama, <b>entomologi adalah ilmu yang mempelajari serangga</b>."
   },
-  "g1.ver-beda.2.69l": {
+  "g6.ver-beda.2.69l": {
    "cat": "Kata yang Berbeda",
    "q": "Kata mana yang <b>tidak sekelompok</b> dengan yang lain?",
    "opts": [
@@ -1340,7 +1340,7 @@
    "key": 0,
    "exp": "Empat kata termasuk <b>satuan panjang</b>: mil, kilometer, sentimeter, inci. <b>Abad</b> termasuk satuan waktu."
   },
-  "g1.ver-beda.3.6ce": {
+  "g6.ver-beda.3.6ce": {
    "cat": "Kata yang Berbeda",
    "q": "Kata mana yang <b>tidak sekelompok</b> dengan yang lain?",
    "opts": [
@@ -1368,7 +1368,7 @@
    "key": 2,
    "exp": "Empat kata termasuk <b>satuan massa</b>: kilogram, miligram, ton, kuintal. <b>Kilometer</b> termasuk satuan panjang."
   },
-  "g1.tiu-figural-serial.1.66s": {
+  "g6.tiu-figural-serial.1.66s": {
    "cat": "Seri Gambar",
    "q": "Gambar mana yang melanjutkan seri ini?<div class=\"figseq\"><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"titik di kanan bawah\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"84\" cy=\"84\" r=\"7\" fill=\"#111\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"titik di kanan atas\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"84\" cy=\"16\" r=\"7\" fill=\"#111\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"titik di kiri atas\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"16\" cy=\"16\" r=\"7\" fill=\"#111\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"titik di kiri bawah\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"16\" cy=\"84\" r=\"7\" fill=\"#111\"/></svg><span class=\"qmark\">?</span></div>",
    "opts": [
@@ -1396,7 +1396,7 @@
    "key": 4,
    "exp": "Titik bergeser 2 langkah berlawanan arah jarum jam di sepanjang tepi (8 posisi)."
   },
-  "g1.tiu-figural-serial.2.69l": {
+  "g6.tiu-figural-serial.2.69l": {
    "cat": "Seri Gambar",
    "q": "Gambar mana yang melanjutkan seri ini?<div class=\"figseq\"><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"segidelapan putih\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,17.0 73.3,26.7 83.0,50.0 73.3,73.3 50.0,83.0 26.7,73.3 17.0,50.0 26.7,26.7\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.6\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"segitujuh hitam\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,17.0 75.8,29.4 82.2,57.3 64.3,79.7 35.7,79.7 17.8,57.3 24.2,29.4\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.6\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"segienam putih\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,17.0 78.6,33.5 78.6,66.5 50.0,83.0 21.4,66.5 21.4,33.5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.6\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"segilima hitam\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,17.0 81.4,39.8 69.4,76.7 30.6,76.7 18.6,39.8\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.6\"/></svg><span class=\"qmark\">?</span></div>",
    "opts": [
@@ -1424,7 +1424,7 @@
    "key": 4,
    "exp": "Ada beberapa aturan yang berjalan sendiri-sendiri. Jumlah sisi berkurang satu di setiap langkah. Warna isi berulang: putih, hitam, dan seterusnya."
   },
-  "g1.fig-matriks.1.66s": {
+  "g6.fig-matriks.1.66s": {
    "cat": "Matriks Gambar",
    "q": "Gambar mana yang melengkapi kotak kosong?<div class=\"mat\"><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"1 segilima hitam besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,22.3 76.4,41.4 66.3,72.4 33.7,72.4 23.6,41.4\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"2 segilima hitam besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"29.0,31.5 46.6,44.3 39.9,65.0 18.1,65.0 11.4,44.3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"71.0,31.5 88.6,44.3 81.9,65.0 60.1,65.0 53.4,44.3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"3 segilima hitam besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,9.5 67.6,22.3 60.9,43.0 39.1,43.0 32.4,22.3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"28.0,51.5 45.6,64.3 38.9,85.0 17.1,85.0 10.4,64.3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"72.0,51.5 89.6,64.3 82.9,85.0 61.1,85.0 54.4,64.3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"1 segilima abu-abu besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,22.3 76.4,41.4 66.3,72.4 33.7,72.4 23.6,41.4\" fill=\"#9a9a9a\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"2 segilima abu-abu besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"29.0,31.5 46.6,44.3 39.9,65.0 18.1,65.0 11.4,44.3\" fill=\"#9a9a9a\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"71.0,31.5 88.6,44.3 81.9,65.0 60.1,65.0 53.4,44.3\" fill=\"#9a9a9a\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"3 segilima abu-abu besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,9.5 67.6,22.3 60.9,43.0 39.1,43.0 32.4,22.3\" fill=\"#9a9a9a\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"28.0,51.5 45.6,64.3 38.9,85.0 17.1,85.0 10.4,64.3\" fill=\"#9a9a9a\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"72.0,51.5 89.6,64.3 82.9,85.0 61.1,85.0 54.4,64.3\" fill=\"#9a9a9a\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"1 segilima putih besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,22.3 76.4,41.4 66.3,72.4 33.7,72.4 23.6,41.4\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"2 segilima putih besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"29.0,31.5 46.6,44.3 39.9,65.0 18.1,65.0 11.4,44.3\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"71.0,31.5 88.6,44.3 81.9,65.0 60.1,65.0 53.4,44.3\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><span class=\"qmark\">?</span></div>",
    "opts": [
@@ -1452,7 +1452,7 @@
    "key": 1,
    "exp": "Periksa ciri satu per satu. <b>Warna</b> sama dalam satu baris; baris 3: putih. <b>Jumlah</b> mengikuti kolom; kolom 3: 3."
   },
-  "g1.fig-matriks.2.69l": {
+  "g6.fig-matriks.2.69l": {
    "cat": "Matriks Gambar",
    "q": "Gambar mana yang melengkapi kotak kosong?<div class=\"mat\"><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"3 bintang hitam besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,7.0 55.6,20.4 70.0,21.5 59.0,30.9 62.3,45.0 50.0,37.5 37.7,45.0 41.0,30.9 30.0,21.5 44.4,20.4\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"28.0,49.0 33.6,62.4 48.0,63.5 37.0,72.9 40.3,87.0 28.0,79.5 15.7,87.0 19.0,72.9 8.0,63.5 22.4,62.4\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"72.0,49.0 77.6,62.4 92.0,63.5 81.0,72.9 84.3,87.0 72.0,79.5 59.7,87.0 63.0,72.9 52.0,63.5 66.4,62.4\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"2 segilima hitam besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"29.0,31.5 46.6,44.3 39.9,65.0 18.1,65.0 11.4,44.3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"71.0,31.5 88.6,44.3 81.9,65.0 60.1,65.0 53.4,44.3\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"1 lingkaran hitam besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"50\" cy=\"50\" r=\"25.200000000000003\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"2 bintang putih besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"29.0,29.0 34.6,42.4 49.0,43.5 38.0,52.9 41.3,67.0 29.0,59.5 16.7,67.0 20.0,52.9 9.0,43.5 23.4,42.4\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"71.0,29.0 76.6,42.4 91.0,43.5 80.0,52.9 83.3,67.0 71.0,59.5 58.7,67.0 62.0,52.9 51.0,43.5 65.4,42.4\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"1 segilima putih besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,22.3 76.4,41.4 66.3,72.4 33.7,72.4 23.6,41.4\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"3 lingkaran putih besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"50\" cy=\"28\" r=\"16.8\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"28\" cy=\"70\" r=\"16.8\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"72\" cy=\"70\" r=\"16.8\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"1 bintang abu-abu besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,18.5 58.3,38.5 80.0,40.3 63.5,54.4 68.5,75.5 50.0,64.2 31.5,75.5 36.5,54.4 20.0,40.3 41.7,38.5\" fill=\"#9a9a9a\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"3 segilima abu-abu besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,9.5 67.6,22.3 60.9,43.0 39.1,43.0 32.4,22.3\" fill=\"#9a9a9a\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"28.0,51.5 45.6,64.3 38.9,85.0 17.1,85.0 10.4,64.3\" fill=\"#9a9a9a\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"72.0,51.5 89.6,64.3 82.9,85.0 61.1,85.0 54.4,64.3\" fill=\"#9a9a9a\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><span class=\"qmark\">?</span></div>",
    "opts": [
@@ -1480,27 +1480,27 @@
    "key": 2,
    "exp": "Periksa ciri satu per satu. <b>Bentuk</b> mengikuti kolom; kolom 3: lingkaran. <b>Warna</b> sama dalam satu baris; baris 3: abu-abu. <b>Jumlah</b> muncul masing-masing sekali di setiap baris dan kolom; yang belum ada di baris 3: 2."
   },
-  "g1.fig-kelompok.2.69l": {
+  "g6.fig-kelompok.2.69l": {
    "cat": "Pengelompokan",
-   "q": "Setiap kelompok punya satu aturan. Gambar uji termasuk kelompok mana?<div class=\"grps\"><div class=\"grp\"><b>Kelompok A</b><div><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"lingkaran putih, segitiga hitam, lingkaran hitam, lingkaran putih, lingkaran putih\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"22\" cy=\"72\" r=\"11\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"50.0,59.0 61.2,78.5 38.8,78.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"50\" cy=\"28\" r=\"11\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"22\" cy=\"28\" r=\"11\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"78\" cy=\"28\" r=\"11\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"persegi hitam, persegi hitam, persegi putih\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"87.3,37.3 68.7,37.3 68.7,18.7 87.3,18.7\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"59.3,81.3 40.7,81.3 40.7,62.7 59.3,62.7\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"87.3,81.3 68.7,81.3 68.7,62.7 87.3,62.7\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"persegi hitam, persegi putih, segitiga hitam, lingkaran putih, lingkaran putih\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"87.3,81.3 68.7,81.3 68.7,62.7 87.3,62.7\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"87.3,37.3 68.7,37.3 68.7,18.7 87.3,18.7\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"22.0,15.0 33.2,34.5 10.8,34.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"50\" cy=\"72\" r=\"11\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"22\" cy=\"72\" r=\"11\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"lingkaran hitam, segitiga putih, persegi putih, persegi hitam\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"78\" cy=\"28\" r=\"11\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"78.0,59.0 89.2,78.5 66.8,78.5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"31.3,81.3 12.7,81.3 12.7,62.7 31.3,62.7\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"59.3,81.3 40.7,81.3 40.7,62.7 59.3,62.7\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg></div></div><div class=\"grp\"><b>Kelompok B</b><div><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"segitiga putih, persegi hitam, persegi putih\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"78.0,15.0 89.2,34.5 66.8,34.5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"31.3,37.3 12.7,37.3 12.7,18.7 31.3,18.7\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"31.3,81.3 12.7,81.3 12.7,62.7 31.3,62.7\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"segitiga putih, segitiga hitam, persegi putih, segitiga putih, segitiga putih\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"78.0,59.0 89.2,78.5 66.8,78.5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"50.0,15.0 61.2,34.5 38.8,34.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"31.3,81.3 12.7,81.3 12.7,62.7 31.3,62.7\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"22.0,15.0 33.2,34.5 10.8,34.5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"50.0,59.0 61.2,78.5 38.8,78.5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"lingkaran putih, persegi putih, segitiga hitam\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"22\" cy=\"28\" r=\"11\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"87.3,37.3 68.7,37.3 68.7,18.7 87.3,18.7\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"22.0,59.0 33.2,78.5 10.8,78.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"lingkaran hitam, persegi putih, segitiga putih, segitiga putih\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"50\" cy=\"72\" r=\"11\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"59.3,37.3 40.7,37.3 40.7,18.7 59.3,18.7\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"78.0,15.0 89.2,34.5 66.8,34.5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"22.0,15.0 33.2,34.5 10.8,34.5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg></div></div></div><div class=\"figrow\"><b>Gambar uji:</b> <svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"segitiga putih, segitiga putih, segitiga hitam, persegi putih\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"22.0,15.0 33.2,34.5 10.8,34.5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"50.0,59.0 61.2,78.5 38.8,78.5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"22.0,59.0 33.2,78.5 10.8,78.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"59.3,37.3 40.7,37.3 40.7,18.7 59.3,18.7\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg></div>",
+   "q": "Semua gambar dalam satu kelompok mengikuti aturan yang sama. Gambar uji termasuk kelompok mana?<div class=\"grps\"><div class=\"grp\"><b>Kelompok A</b><div><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"belah ketupat putih, segitiga hitam, segitiga hitam, garis simpul, garis simpul, garis zigzag\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"80.0,58.3 93.8,72.0 80.0,85.8 66.3,72.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"50.0,59.0 61.2,78.5 38.8,78.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"20.0,15.0 31.2,34.5 8.8,34.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M-12 9C3 9 11-11 0-11S-3 9 12 9\" transform=\"translate(20 72) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-12 9C3 9 11-11 0-11S-3 9 12 9\" transform=\"translate(50 28) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-12 6L-6-7L0 6L6-7L12 6\" transform=\"translate(80 28) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"segitiga putih, garis coretan, garis coretan, garis tangga, belah ketupat hitam, persegi hitam\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,59.0 61.2,78.5 38.8,78.5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M-11-3C-6-15 3 9-4 9S-3-13 4-8S5 13 11 1\" transform=\"translate(80 28) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11-3C-6-15 3 9-4 9S-3-13 4-8S5 13 11 1\" transform=\"translate(80 72) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-12 9H-4V0H4V-9H12\" transform=\"translate(20 72) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"20.0,14.3 33.8,28.0 20.0,41.8 6.3,28.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"59.3,37.3 40.7,37.3 40.7,18.7 59.3,18.7\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"garis tangga, segitiga putih, persegi hitam, garis zigzag, garis coretan, belah ketupat hitam\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><path d=\"M-12 9H-4V0H4V-9H12\" transform=\"translate(20 28) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"50.0,15.0 61.2,34.5 38.8,34.5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"59.3,81.3 40.7,81.3 40.7,62.7 59.3,62.7\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M-12 6L-6-7L0 6L6-7L12 6\" transform=\"translate(80 28) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11-3C-6-15 3 9-4 9S-3-13 4-8S5 13 11 1\" transform=\"translate(20 72) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"80.0,58.3 93.8,72.0 80.0,85.8 66.3,72.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"garis simpul, persegi hitam, belah ketupat putih, segitiga hitam, segitiga putih, garis tangga\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><path d=\"M-12 9C3 9 11-11 0-11S-3 9 12 9\" transform=\"translate(50 72) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"59.3,37.3 40.7,37.3 40.7,18.7 59.3,18.7\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"20.0,58.3 33.8,72.0 20.0,85.8 6.3,72.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"20.0,15.0 31.2,34.5 8.8,34.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"80.0,59.0 91.2,78.5 68.8,78.5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M-12 9H-4V0H4V-9H12\" transform=\"translate(80 28) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div><div class=\"grp\"><b>Kelompok B</b><div><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"garis cabang, garis coretan, segitiga hitam, segitiga hitam, belah ketupat hitam, garis tangga\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><path d=\"M0 11V0L-9-10M0 0L9-10\" transform=\"translate(80 28) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11-3C-6-15 3 9-4 9S-3-13 4-8S5 13 11 1\" transform=\"translate(20 72) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"50.0,15.0 61.2,34.5 38.8,34.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"50.0,59.0 61.2,78.5 38.8,78.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"20.0,14.3 33.8,28.0 20.0,41.8 6.3,28.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M-12 9H-4V0H4V-9H12\" transform=\"translate(80 72) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"garis cabang, persegi hitam, belah ketupat hitam, garis zigzag, garis tangga, belah ketupat hitam\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><path d=\"M0 11V0L-9-10M0 0L9-10\" transform=\"translate(20 72) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"89.3,37.3 70.7,37.3 70.7,18.7 89.3,18.7\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"50.0,58.3 63.8,72.0 50.0,85.8 36.3,72.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M-12 6L-6-7L0 6L6-7L12 6\" transform=\"translate(80 72) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-12 9H-4V0H4V-9H12\" transform=\"translate(20 28) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"50.0,14.3 63.8,28.0 50.0,41.8 36.3,28.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"garis cabang, persegi hitam, garis tangga, garis coretan, segitiga hitam, belah ketupat hitam\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><path d=\"M0 11V0L-9-10M0 0L9-10\" transform=\"translate(20 72) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"89.3,81.3 70.7,81.3 70.7,62.7 89.3,62.7\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M-12 9H-4V0H4V-9H12\" transform=\"translate(50 28) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11-3C-6-15 3 9-4 9S-3-13 4-8S5 13 11 1\" transform=\"translate(20 28) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"80.0,15.0 91.2,34.5 68.8,34.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"50.0,58.3 63.8,72.0 50.0,85.8 36.3,72.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"segitiga putih, garis tangga, garis simpul, segitiga hitam, segitiga hitam, segitiga hitam\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"80.0,59.0 91.2,78.5 68.8,78.5\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M-12 9H-4V0H4V-9H12\" transform=\"translate(50 72) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-12 9C3 9 11-11 0-11S-3 9 12 9\" transform=\"translate(50 28) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"20.0,15.0 31.2,34.5 8.8,34.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"80.0,15.0 91.2,34.5 68.8,34.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"20.0,59.0 31.2,78.5 8.8,78.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg></div></div></div><div class=\"figrow\"><b>Gambar uji:</b> <svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"garis cabang, persegi hitam, segitiga hitam, persegi hitam, persegi putih, garis coretan\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><path d=\"M0 11V0L-9-10M0 0L9-10\" transform=\"translate(80 72) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"59.3,37.3 40.7,37.3 40.7,18.7 59.3,18.7\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"20.0,15.0 31.2,34.5 8.8,34.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"89.3,37.3 70.7,37.3 70.7,18.7 89.3,18.7\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"59.3,81.3 40.7,81.3 40.7,62.7 59.3,62.7\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M-11-3C-6-15 3 9-4 9S-3-13 4-8S5 13 11 1\" transform=\"translate(20 72) scale(1.00)\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div>",
    "opts": [
     {
      "t": "Kelompok A",
-     "n": "Aturan A: jumlah benda hitam = 2."
+     "n": "Aturannya: jumlah bentuk hitam = 2."
     },
     {
      "t": "Kelompok B",
-     "n": "Aturan B: jumlah benda hitam = 1."
+     "n": "Aturannya: jumlah bentuk hitam = 3."
     },
     {
      "t": "Tidak keduanya",
-     "n": "Berlaku kalau jumlah benda hitam bukan 2 dan bukan 1."
+     "n": "Berlaku kalau gambar uji tidak memenuhi aturan A maupun B."
     }
    ],
    "key": 1,
-   "exp": "Yang membedakan adalah <b>jumlah benda hitam</b>. Kelompok A selalu 2, Kelompok B selalu 1. Gambar uji: 1, jadi <b>Kelompok B</b>."
+   "exp": "Yang membedakan adalah <b>jumlah bentuk hitam</b>. Di Kelompok A, jumlah bentuk hitam = 2. Di Kelompok B, jumlah bentuk hitam = 3. Di gambar uji, jumlah bentuk hitam = 3, jadi <b>Kelompok B</b>. Garis cabang memang hanya terlihat di Kelompok B, tetapi satu gambar di sana tidak memilikinya, jadi itu <b>bukan aturan</b>."
   },
-  "g1.fig-kubus.1.66s": {
+  "g6.fig-kubus.1.66s": {
    "cat": "Tumpukan Kubus",
    "q": "Berapa jumlah kubus dalam tumpukan ini?<svg class=\"fig big3d\" viewBox=\"-55.032 -86 110.064 146\" width=\"210\" height=\"279\" role=\"img\" aria-label=\"Tumpukan kubus. Tinggi kolom dari belakang ke depan: 3 1 / 2 1\"><rect x=\"-55.032\" y=\"-86\" width=\"110.064\" height=\"146\" fill=\"#fff\"/><polygon points=\"-22.5,13.0 0.0,26.0 0.0,0.0 -22.5,-13.0\" fill=\"#b9bcc2\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"22.5,13.0 0.0,26.0 0.0,0.0 22.5,-13.0\" fill=\"#8b8f98\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0.0,-26.0 22.5,-13.0 0.0,0.0 -22.5,-13.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"-22.5,-13.0 0.0,0.0 0.0,-26.0 -22.5,-39.0\" fill=\"#b9bcc2\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"22.5,-13.0 0.0,0.0 0.0,-26.0 22.5,-39.0\" fill=\"#8b8f98\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0.0,-52.0 22.5,-39.0 0.0,-26.0 -22.5,-39.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"-22.5,-39.0 0.0,-26.0 0.0,-52.0 -22.5,-65.0\" fill=\"#b9bcc2\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"22.5,-39.0 0.0,-26.0 0.0,-52.0 22.5,-65.0\" fill=\"#8b8f98\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0.0,-78.0 22.5,-65.0 0.0,-52.0 -22.5,-65.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0.0,26.0 22.5,39.0 22.5,13.0 0.0,0.0\" fill=\"#b9bcc2\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"45.0,26.0 22.5,39.0 22.5,13.0 45.0,0.0\" fill=\"#8b8f98\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"22.5,-13.0 45.0,0.0 22.5,13.0 0.0,0.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"-45.0,26.0 -22.5,39.0 -22.5,13.0 -45.0,0.0\" fill=\"#b9bcc2\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0.0,26.0 -22.5,39.0 -22.5,13.0 0.0,0.0\" fill=\"#8b8f98\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"-22.5,-13.0 0.0,0.0 -22.5,13.0 -45.0,0.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"-45.0,0.0 -22.5,13.0 -22.5,-13.0 -45.0,-26.0\" fill=\"#b9bcc2\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0.0,0.0 -22.5,13.0 -22.5,-13.0 0.0,-26.0\" fill=\"#8b8f98\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"-22.5,-39.0 0.0,-26.0 -22.5,-13.0 -45.0,-26.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"-22.5,39.0 0.0,52.0 0.0,26.0 -22.5,13.0\" fill=\"#b9bcc2\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"22.5,39.0 0.0,52.0 0.0,26.0 22.5,13.0\" fill=\"#8b8f98\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0.0,0.0 22.5,13.0 0.0,26.0 -22.5,13.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/></svg><p class=\"small\">Tumpukan tidak berongga. Kubus yang tertutup tetap ada.</p>",
    "opts": [
@@ -1528,7 +1528,7 @@
    "key": 1,
    "exp": "Hitung tinggi setiap kolom dari belakang ke depan, lalu jumlahkan: 3 + 1 + 2 + 1 = <b>7</b>."
   },
-  "g1.fig-kubus.2.69y": {
+  "g6.fig-kubus.2.69y": {
    "cat": "Jaring-jaring Kubus",
    "q": "Jaring-jaring ini dilipat menjadi kubus. Sisi mana yang <b>berhadapan</b> dengan sisi <b>C</b>?<svg class=\"fig\" viewBox=\"-4 -4 168 128\" width=\"176\" height=\"132\" role=\"img\" aria-label=\"Jaring-jaring. B baris 3 kolom 3, A baris 2 kolom 4, F baris 2 kolom 3, D baris 2 kolom 2, E baris 2 kolom 1, C baris 1 kolom 3\"><rect x=\"-4\" y=\"-4\" width=\"168\" height=\"128\" fill=\"#fff\"/><rect x=\"80\" y=\"80\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"100\" y=\"107\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#111\">B</text><rect x=\"120\" y=\"40\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"140\" y=\"67\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#111\">A</text><rect x=\"80\" y=\"40\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"100\" y=\"67\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#111\">F</text><rect x=\"40\" y=\"40\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"60\" y=\"67\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#111\">D</text><rect x=\"0\" y=\"40\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"20\" y=\"67\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#111\">E</text><rect x=\"80\" y=\"0\" width=\"40\" height=\"40\" fill=\"#ffd84d\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"100\" y=\"27\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#111\">C</text></svg>",
    "opts": [
@@ -1556,7 +1556,7 @@
    "key": 1,
    "exp": "Setelah dilipat, <b>B</b> berada di seberang <b>C</b>. Pasangan lain dalam jaring-jaring ini: A dan D, F dan E. Dalam satu garis lurus, dua sisi yang dipisahkan tepat satu sisi selalu berhadapan."
   },
-  "g1.fig-kubus.3.6cr": {
+  "g6.fig-kubus.3.6cr": {
    "cat": "Jaring-jaring Kubus",
    "q": "Jaring-jaring ini dilipat menjadi kubus. Sisi mana yang <b>berhadapan</b> dengan sisi <b>F</b>?<svg class=\"fig\" viewBox=\"-4 -4 168 128\" width=\"176\" height=\"132\" role=\"img\" aria-label=\"Jaring-jaring. F baris 3 kolom 4, C baris 3 kolom 3, B baris 2 kolom 3, E baris 2 kolom 2, A baris 1 kolom 2, D baris 1 kolom 1\"><rect x=\"-4\" y=\"-4\" width=\"168\" height=\"128\" fill=\"#fff\"/><rect x=\"120\" y=\"80\" width=\"40\" height=\"40\" fill=\"#ffd84d\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"140\" y=\"107\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#111\">F</text><rect x=\"80\" y=\"80\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"100\" y=\"107\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#111\">C</text><rect x=\"80\" y=\"40\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"100\" y=\"67\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#111\">B</text><rect x=\"40\" y=\"40\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"60\" y=\"67\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#111\">E</text><rect x=\"40\" y=\"0\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"60\" y=\"27\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#111\">A</text><rect x=\"0\" y=\"0\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"20\" y=\"27\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#111\">D</text></svg>",
    "opts": [
@@ -1584,7 +1584,7 @@
    "key": 4,
    "exp": "Setelah dilipat, <b>E</b> berada di seberang <b>F</b>. Pasangan lain dalam jaring-jaring ini: C dan A, B dan D. Dalam satu garis lurus, dua sisi yang dipisahkan tepat satu sisi selalu berhadapan."
   },
-  "g1.fig-potongan.1.66s": {
+  "g6.fig-potongan.1.66s": {
    "cat": "Potongan Bentuk",
    "q": "Bentuk mana yang bisa dibuat dari semua potongan ini? Potongan boleh diputar, tetapi tidak boleh dibalik.<div class=\"figrow\"><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"Kotak: 0-0 0-1 1-0\"><rect width=\"100\" height=\"100\" fill=\"#fff\"/><rect x=\"31.8\" y=\"31.8\" width=\"18.2\" height=\"18.2\" fill=\"#dfe2e7\" stroke=\"#8b8f98\" stroke-width=\"1\"/><rect x=\"50.0\" y=\"31.8\" width=\"18.2\" height=\"18.2\" fill=\"#dfe2e7\" stroke=\"#8b8f98\" stroke-width=\"1\"/><rect x=\"31.8\" y=\"50.0\" width=\"18.2\" height=\"18.2\" fill=\"#dfe2e7\" stroke=\"#8b8f98\" stroke-width=\"1\"/><line x1=\"31.8\" y1=\"31.8\" x2=\"50.0\" y2=\"31.8\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"31.8\" y1=\"31.8\" x2=\"31.8\" y2=\"50.0\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"31.8\" x2=\"68.2\" y2=\"31.8\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"50.0\" x2=\"68.2\" y2=\"50.0\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"68.2\" y1=\"31.8\" x2=\"68.2\" y2=\"50.0\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"31.8\" y1=\"68.2\" x2=\"50.0\" y2=\"68.2\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"31.8\" y1=\"50.0\" x2=\"31.8\" y2=\"68.2\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"50.0\" x2=\"50.0\" y2=\"68.2\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"Kotak: 0-0 0-1 0-2 1-2\"><rect width=\"100\" height=\"100\" fill=\"#fff\"/><rect x=\"22.7\" y=\"31.8\" width=\"18.2\" height=\"18.2\" fill=\"#dfe2e7\" stroke=\"#8b8f98\" stroke-width=\"1\"/><rect x=\"40.9\" y=\"31.8\" width=\"18.2\" height=\"18.2\" fill=\"#dfe2e7\" stroke=\"#8b8f98\" stroke-width=\"1\"/><rect x=\"59.1\" y=\"31.8\" width=\"18.2\" height=\"18.2\" fill=\"#dfe2e7\" stroke=\"#8b8f98\" stroke-width=\"1\"/><rect x=\"59.1\" y=\"50.0\" width=\"18.2\" height=\"18.2\" fill=\"#dfe2e7\" stroke=\"#8b8f98\" stroke-width=\"1\"/><line x1=\"22.7\" y1=\"31.8\" x2=\"40.9\" y2=\"31.8\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"22.7\" y1=\"50.0\" x2=\"40.9\" y2=\"50.0\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"22.7\" y1=\"31.8\" x2=\"22.7\" y2=\"50.0\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"40.9\" y1=\"31.8\" x2=\"59.1\" y2=\"31.8\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"40.9\" y1=\"50.0\" x2=\"59.1\" y2=\"50.0\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"59.1\" y1=\"31.8\" x2=\"77.3\" y2=\"31.8\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"77.3\" y1=\"31.8\" x2=\"77.3\" y2=\"50.0\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"59.1\" y1=\"68.2\" x2=\"77.3\" y2=\"68.2\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"59.1\" y1=\"50.0\" x2=\"59.1\" y2=\"68.2\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"77.3\" y1=\"50.0\" x2=\"77.3\" y2=\"68.2\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg></div>",
    "opts": [
@@ -1612,7 +1612,7 @@
    "key": 2,
    "exp": "Potongan berisi 3 + 4 = 7 kotak, dan semua pilihan juga 7 kotak, jadi yang menentukan adalah bentuknya. Mulai dari potongan terbesar atau yang paling tidak beraturan, lalu cari tempatnya di setiap pilihan."
   },
-  "g1.fig-potongan.2.69l": {
+  "g6.fig-potongan.2.69l": {
    "cat": "Potongan Bentuk",
    "q": "Bentuk mana yang bisa dibuat dari semua potongan ini? Potongan boleh diputar, tetapi tidak boleh dibalik.<div class=\"figrow\"><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"Kotak: 0-1 1-0 1-1 2-1\"><rect width=\"100\" height=\"100\" fill=\"#fff\"/><rect x=\"50.0\" y=\"22.7\" width=\"18.2\" height=\"18.2\" fill=\"#dfe2e7\" stroke=\"#8b8f98\" stroke-width=\"1\"/><rect x=\"31.8\" y=\"40.9\" width=\"18.2\" height=\"18.2\" fill=\"#dfe2e7\" stroke=\"#8b8f98\" stroke-width=\"1\"/><rect x=\"50.0\" y=\"40.9\" width=\"18.2\" height=\"18.2\" fill=\"#dfe2e7\" stroke=\"#8b8f98\" stroke-width=\"1\"/><rect x=\"50.0\" y=\"59.1\" width=\"18.2\" height=\"18.2\" fill=\"#dfe2e7\" stroke=\"#8b8f98\" stroke-width=\"1\"/><line x1=\"50.0\" y1=\"22.7\" x2=\"68.2\" y2=\"22.7\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"22.7\" x2=\"50.0\" y2=\"40.9\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"68.2\" y1=\"22.7\" x2=\"68.2\" y2=\"40.9\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"31.8\" y1=\"40.9\" x2=\"50.0\" y2=\"40.9\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"31.8\" y1=\"59.1\" x2=\"50.0\" y2=\"59.1\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"31.8\" y1=\"40.9\" x2=\"31.8\" y2=\"59.1\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"68.2\" y1=\"40.9\" x2=\"68.2\" y2=\"59.1\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"77.3\" x2=\"68.2\" y2=\"77.3\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"59.1\" x2=\"50.0\" y2=\"77.3\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"68.2\" y1=\"59.1\" x2=\"68.2\" y2=\"77.3\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><svg class=\"fig\" viewBox=\"0 0 100 100\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"Kotak: 0-1 1-1 2-0 2-1 2-2\"><rect width=\"100\" height=\"100\" fill=\"#fff\"/><rect x=\"40.9\" y=\"22.7\" width=\"18.2\" height=\"18.2\" fill=\"#dfe2e7\" stroke=\"#8b8f98\" stroke-width=\"1\"/><rect x=\"40.9\" y=\"40.9\" width=\"18.2\" height=\"18.2\" fill=\"#dfe2e7\" stroke=\"#8b8f98\" stroke-width=\"1\"/><rect x=\"22.7\" y=\"59.1\" width=\"18.2\" height=\"18.2\" fill=\"#dfe2e7\" stroke=\"#8b8f98\" stroke-width=\"1\"/><rect x=\"40.9\" y=\"59.1\" width=\"18.2\" height=\"18.2\" fill=\"#dfe2e7\" stroke=\"#8b8f98\" stroke-width=\"1\"/><rect x=\"59.1\" y=\"59.1\" width=\"18.2\" height=\"18.2\" fill=\"#dfe2e7\" stroke=\"#8b8f98\" stroke-width=\"1\"/><line x1=\"40.9\" y1=\"22.7\" x2=\"59.1\" y2=\"22.7\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"40.9\" y1=\"22.7\" x2=\"40.9\" y2=\"40.9\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"59.1\" y1=\"22.7\" x2=\"59.1\" y2=\"40.9\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"40.9\" y1=\"40.9\" x2=\"40.9\" y2=\"59.1\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"59.1\" y1=\"40.9\" x2=\"59.1\" y2=\"59.1\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"22.7\" y1=\"59.1\" x2=\"40.9\" y2=\"59.1\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"22.7\" y1=\"77.3\" x2=\"40.9\" y2=\"77.3\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"22.7\" y1=\"59.1\" x2=\"22.7\" y2=\"77.3\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"40.9\" y1=\"77.3\" x2=\"59.1\" y2=\"77.3\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"59.1\" y1=\"59.1\" x2=\"77.3\" y2=\"59.1\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"59.1\" y1=\"77.3\" x2=\"77.3\" y2=\"77.3\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"77.3\" y1=\"59.1\" x2=\"77.3\" y2=\"77.3\" stroke=\"#111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg></div>",
    "opts": [
@@ -1640,7 +1640,7 @@
    "key": 3,
    "exp": "Potongan berisi 4 + 5 = 9 kotak, dan semua pilihan juga 9 kotak, jadi yang menentukan adalah bentuknya. Mulai dari potongan terbesar atau yang paling tidak beraturan, lalu cari tempatnya di setiap pilihan."
   },
-  "g1.log-tdd.1.66s": {
+  "g6.log-tdd.1.66s": {
    "cat": "Benar atau Salah: Urutan",
    "q": "Empat orang (Hadi, Intan, Joko, Nanda) mengantre dalam satu baris. Posisi 1 adalah yang paling depan.<ul><li>Joko tepat di depan Hadi.</li><li>Hadi berada di depan Nanda.</li></ul><p class=\"stmt\"><b>Pernyataan:</b> Hadi dan Intan bersebelahan.</p>",
    "opts": [
@@ -1660,7 +1660,7 @@
    "key": 2,
    "exp": "Mulai dari aturan yang paling membatasi: “Joko tepat di depan Hadi.” Masukkan aturan lain satu per satu, lalu coret yang melanggar. Tersisa 3 susunan (dari posisi 1):<ul><li>Joko, Hadi, Intan, Nanda</li><li>Joko, Hadi, Nanda, Intan</li><li>Intan, Joko, Hadi, Nanda</li></ul> Pernyataan itu berlaku di sebagian kemungkinan dan tidak di yang lain, jadi <b>tidak dapat ditentukan</b>."
   },
-  "g1.log-tdd.2.69l": {
+  "g6.log-tdd.2.69l": {
    "cat": "Benar atau Salah: Jika-Maka",
    "q": "<ul><li>Jika pelanggan tidak puas, maka gudang penuh.</li><li>Jika gudang tidak penuh, maka target tercapai.</li><li>Pelanggan tidak puas.</li></ul><p class=\"stmt\"><b>Pernyataan:</b> Target tercapai.</p>",
    "opts": [
@@ -1680,7 +1680,7 @@
    "key": 2,
    "exp": "Faktanya tidak memicu rangkaian jika-maka ke arah pernyataan itu. “Jika P maka Q” tidak mengatakan apa pun ketika P tidak terjadi, dan Q bisa terjadi tanpa P. Pernyataan itu berlaku di sebagian kemungkinan dan tidak di yang lain, jadi <b>tidak dapat ditentukan</b>."
   },
-  "g1.log-tdd.3.6ce": {
+  "g6.log-tdd.3.6ce": {
    "cat": "Benar atau Salah: Jika-Maka",
    "q": "<ul><li>Jika rapat dimulai, maka anggaran tidak disetujui.</li><li>Jika anggaran disetujui, maka hujan tidak turun.</li><li>Jika hujan tidak turun, maka harga tidak naik.</li><li>Rapat dimulai.</li></ul><p class=\"stmt\"><b>Pernyataan:</b> Anggaran tidak disetujui.</p>",
    "opts": [
@@ -1700,7 +1700,7 @@
    "key": 0,
    "exp": "Mulai dari fakta terakhir, lalu ikuti rangkaian jika-maka satu per satu. Ingat, “jika P maka Q” juga berarti “jika tidak Q, maka tidak P”. Pernyataan itu berlaku di <b>semua</b> kemungkinan, jadi <b>Benar</b>."
   },
-  "g1.tiu-silogisme.2.69l": {
+  "g6.tiu-silogisme.2.69l": {
    "cat": "Logika Proposisi",
    "q": "Pernyataan yang <b>sama artinya</b> dengan <i>“Jika harga naik, maka mesin menyala.”</i> adalah …",
    "opts": [
@@ -1728,7 +1728,7 @@
    "key": 1,
    "exp": "“Jika <i>P</i> maka <i>Q</i>” sama artinya dengan “jika tidak <i>Q</i>, maka tidak <i>P</i>”. Membalik urutan saja, atau mengingkari saja, mengubah artinya. <span class=\"small\">(<i>P</i> = harga naik, <i>Q</i> = mesin menyala)</span>"
   },
-  "g1.tiu-analitis.2.69l": {
+  "g6.tiu-analitis.2.69l": {
    "cat": "Urutan",
    "q": "Lima orang (Dewa, Fajar, Intan, Joko, Laras) tinggal di gedung 5 lantai, satu orang di setiap lantai. Lantai 1 adalah yang paling bawah.<ul><li>Ada tepat satu lantai di antara lantai Fajar dan lantai Intan.</li><li>Laras tinggal di bawah Joko.</li><li>Intan tinggal tepat satu lantai di bawah Laras.</li></ul>Pernyataan mana yang <b>pasti benar</b>?",
    "opts": [
@@ -1756,91 +1756,91 @@
    "key": 0,
    "exp": "Mulai dari aturan yang paling membatasi: “Intan tinggal tepat satu lantai di bawah Laras.” Masukkan aturan lain satu per satu, lalu coret yang melanggar. Tersisa 4 susunan (dari lantai 1):<ul><li>Dewa, Intan, Laras, Fajar, Joko</li><li>Fajar, Dewa, Intan, Laras, Joko</li><li>Intan, Laras, Fajar, Dewa, Joko</li><li>Intan, Laras, Fajar, Joko, Dewa</li></ul>"
   },
-  "g1.num-tabel.1.66s": {
+  "g6.num-tabel.1.675": {
    "cat": "Tabel dan Diagram",
-   "q": "<div class=\"tbl\"><table class=\"t num\"><caption>Pesanan per tim (pesanan)</caption><thead><tr><th>Tim</th><th>T1</th><th>T2</th><th>T3</th><th>T4</th></tr></thead><tbody><tr><th>Merah</th><td>60</td><td>20</td><td>85</td><td>55</td></tr><tr><th>Biru</th><td>80</td><td>50</td><td>40</td><td>40</td></tr><tr><th>Hijau</th><td>115</td><td>70</td><td>85</td><td>80</td></tr><tr><th>Kuning</th><td>55</td><td>65</td><td>105</td><td>55</td></tr></tbody></table></div>T1 sampai T4 adalah triwulan. Berapa total Tim Merah dalam setahun?",
+   "q": "<figure class=\"chart\"><figcaption>Pesanan per tim (pesanan)</figcaption><svg viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"Diagram batang. Merah: 85, Biru: 95, Hijau: 20, Kuning: 65, Ungu: 65.\">\n      <line x1=\"30\" x2=\"320\" y1=\"140\" y2=\"140\" class=\"gl\"/><text x=\"26\" y=\"144\" text-anchor=\"end\">0</text><line x1=\"30\" x2=\"320\" y1=\"81\" y2=\"81\" class=\"gl\"/><text x=\"26\" y=\"85\" text-anchor=\"end\">50</text><line x1=\"30\" x2=\"320\" y1=\"22\" y2=\"22\" class=\"gl\"/><text x=\"26\" y=\"26\" text-anchor=\"end\">100</text>\n      <rect x=\"43.6\" y=\"39.7\" width=\"38\" height=\"100.3\" rx=\"3\" class=\"b\"/><text x=\"62.6\" y=\"34.7\" text-anchor=\"middle\" class=\"v\">85</text><text x=\"62.6\" y=\"157\" text-anchor=\"middle\">Merah</text><rect x=\"100.80000000000001\" y=\"27.900000000000006\" width=\"38\" height=\"112.1\" rx=\"3\" class=\"b\"/><text x=\"119.80000000000001\" y=\"22.900000000000006\" text-anchor=\"middle\" class=\"v\">95</text><text x=\"119.80000000000001\" y=\"157\" text-anchor=\"middle\">Biru</text><rect x=\"158\" y=\"116.4\" width=\"38\" height=\"23.599999999999994\" rx=\"3\" class=\"b\"/><text x=\"177\" y=\"111.4\" text-anchor=\"middle\" class=\"v\">20</text><text x=\"177\" y=\"157\" text-anchor=\"middle\">Hijau</text><rect x=\"215.20000000000002\" y=\"63.3\" width=\"38\" height=\"76.7\" rx=\"3\" class=\"b\"/><text x=\"234.20000000000002\" y=\"58.3\" text-anchor=\"middle\" class=\"v\">65</text><text x=\"234.20000000000002\" y=\"157\" text-anchor=\"middle\">Kuning</text><rect x=\"272.40000000000003\" y=\"63.3\" width=\"38\" height=\"76.7\" rx=\"3\" class=\"b\"/><text x=\"291.40000000000003\" y=\"58.3\" text-anchor=\"middle\" class=\"v\">65</text><text x=\"291.40000000000003\" y=\"157\" text-anchor=\"middle\">Ungu</text></svg></figure>Berapa rata-rata kelima nilai itu?",
    "opts": [
     {
-     "t": "230",
-     "n": ""
-    },
-    {
-     "t": "310",
-     "n": "Menjumlahkan kolom, bukan baris."
-    },
-    {
-     "t": "220",
+     "t": "66",
      "n": "Jawaban yang tepat."
     },
     {
-     "t": "225",
+     "t": "71",
      "n": ""
     },
     {
-     "t": "210",
-     "n": ""
-    }
-   ],
-   "key": 2,
-   "exp": "Jumlahkan satu baris: 60 + 20 + 85 + 55 = <b>220</b>."
-  },
-  "g1.num-tabel.2.69l": {
-   "cat": "Tabel dan Diagram",
-   "q": "<div class=\"tbl\"><table class=\"t num\"><caption>Pesanan per tim (pesanan)</caption><thead><tr><th>Tim</th><th>T1</th><th>T2</th><th>T3</th><th>T4</th></tr></thead><tbody><tr><th>Merah</th><td>100</td><td>30</td><td>60</td><td>50</td></tr><tr><th>Biru</th><td>100</td><td>35</td><td>110</td><td>30</td></tr><tr><th>Hijau</th><td>95</td><td>55</td><td>40</td><td>20</td></tr><tr><th>Kuning</th><td>50</td><td>45</td><td>85</td><td>70</td></tr></tbody></table></div>T1 sampai T4 adalah triwulan. Dari Triwulan 1 ke Triwulan 2, nilai Tim Kuning …",
-   "opts": [
-    {
-     "t": "turun 10%",
-     "n": "Jawaban yang tepat."
-    },
-    {
-     "t": "naik 10%",
-     "n": "Arahnya terbalik."
-    },
-    {
-     "t": "turun 5%",
+     "t": "64",
      "n": ""
     },
     {
-     "t": "turun 11,1%",
-     "n": "Dibagi nilai baru. Pembaginya harus nilai lama."
+     "t": "68",
+     "n": ""
     },
     {
-     "t": "turun 15%",
-     "n": ""
+     "t": "65",
+     "n": "Ini nilai tengah, bukan rata-rata."
     }
    ],
    "key": 0,
-   "exp": "Perubahan 45 − 50 = −5. Dibagi nilai lama: −5 ÷ 50 = <b>turun 10%</b>."
+   "exp": "(85 + 95 + 20 + 65 + 65) ÷ 5 = 330 ÷ 5 = <b>66</b>."
   },
-  "g1.num-tabel.3.6ce": {
+  "g6.num-tabel.2.6br": {
    "cat": "Tabel dan Diagram",
-   "q": "<div class=\"tbl\"><table class=\"t num\"><caption>Penjualan per cabang (unit)</caption><thead><tr><th>Cabang</th><th>Tahun lalu</th><th>Tahun ini</th></tr></thead><tbody><tr><th>Utara</th><td>60</td><td>87</td></tr><tr><th>Selatan</th><td>80</td><td>108</td></tr><tr><th>Timur</th><td>100</td><td>125</td></tr><tr><th>Barat</th><td>50</td><td>55</td></tr><tr><th>Tengah</th><td>120</td><td>138</td></tr></tbody></table></div>Cabang mana yang <b>persentase</b> kenaikannya paling besar?",
+   "q": "<figure class=\"chart pie\"><figcaption>Pengeluaran bulanan</figcaption><svg viewBox=\"0 -12 340 236\" role=\"img\" aria-label=\"Diagram lingkaran. Pengeluaran bulanan. Sewa: 20%, Makan: 24%, Hiburan: 8%, Tabungan: 36%, Transpor: ?.\"><path class=\"p0\" d=\"M170 104L170.0 30.0A74 74 0 0 1 240.4 81.1Z\"/><text x=\"221.1\" y=\"32.6\" text-anchor=\"start\">Sewa</text><text class=\"v\" x=\"221.1\" y=\"46.6\" text-anchor=\"start\">20%</text><path class=\"p1\" d=\"M170 104L240.4 81.1A74 74 0 0 1 197.2 172.8Z\"/><text x=\"248.7\" y=\"140.0\" text-anchor=\"start\">Makan</text><text class=\"v\" x=\"248.7\" y=\"154.0\" text-anchor=\"start\">24%</text><path class=\"p2\" d=\"M170 104L197.2 172.8A74 74 0 0 1 160.7 177.4Z\"/><text x=\"180.9\" y=\"200.3\" text-anchor=\"middle\">Hiburan</text><text class=\"v\" x=\"180.9\" y=\"214.3\" text-anchor=\"middle\">8%</text><path class=\"p3\" d=\"M170 104L160.7 177.4A74 74 0 0 1 119.3 50.1Z\"/><text x=\"87.3\" y=\"129.9\" text-anchor=\"end\">Tabungan</text><text class=\"v\" x=\"87.3\" y=\"143.9\" text-anchor=\"end\">36%</text><path class=\"p4\" d=\"M170 104L119.3 50.1A74 74 0 0 1 170.0 30.0Z\"/><text x=\"138.0\" y=\"22.1\" text-anchor=\"end\">Transpor</text><text class=\"v\" x=\"138.0\" y=\"36.1\" text-anchor=\"end\">?</text></svg></figure>Jumlah seluruhnya 800 ribu rupiah. Berapa ribu rupiah bagian Transpor?",
    "opts": [
     {
-     "t": "Selatan",
-     "n": "28 ÷ 80 = 35%. Tambahannya paling banyak, tetapi persentasenya bukan yang terbesar."
+     "t": "80",
+     "n": ""
     },
     {
-     "t": "Tengah",
-     "n": "18 ÷ 120 = 15%"
+     "t": "128",
+     "n": ""
     },
     {
-     "t": "Timur",
-     "n": "25 ÷ 100 = 25%"
+     "t": "12",
+     "n": "Ini persentasenya, bukan jumlahnya."
     },
     {
-     "t": "Utara",
+     "t": "64",
+     "n": "Ini jumlah Hiburan."
+    },
+    {
+     "t": "96",
+     "n": "Jawaban yang tepat."
+    }
+   ],
+   "key": 4,
+   "exp": "Semua bagian berjumlah 100%. Transpor: 100 − 20 − 24 − 8 − 36 = 12, jadi 12%. Jumlahnya 12 × 800 ÷ 100 = <b>96</b>."
+  },
+  "g6.num-tabel.3.6d4": {
+   "cat": "Tabel dan Diagram",
+   "q": "<div class=\"tbl\"><table class=\"t num\"><caption>Hasil kerja sehari</caption><thead><tr><th>Tim</th><th>Hasil (unit)</th><th>Orang</th><th>Jam kerja</th></tr></thead><tbody><tr><th>Merah</th><td>147</td><td>7</td><td>6</td></tr><tr><th>Biru</th><td>390</td><td>13</td><td>6</td></tr><tr><th>Hijau</th><td>180</td><td>8</td><td>5</td></tr><tr><th>Kuning</th><td>432</td><td>12</td><td>9</td></tr><tr><th>Ungu</th><td>50</td><td>4</td><td>5</td></tr></tbody></table></div>Tim mana yang menghasilkan <b>unit per orang per jam</b> paling banyak?",
+   "opts": [
+    {
+     "t": "Merah",
+     "n": "147 ÷ (7 × 6) = 3,5."
+    },
+    {
+     "t": "Kuning",
+     "n": "432 ÷ (12 × 9) = 4. Hasil totalnya paling banyak, tetapi orang atau jamnya juga lebih banyak."
+    },
+    {
+     "t": "Ungu",
+     "n": "50 ÷ (4 × 5) = 2,5."
+    },
+    {
+     "t": "Biru",
      "n": "Jawaban yang tepat."
     },
     {
-     "t": "Barat",
-     "n": "5 ÷ 50 = 10%"
+     "t": "Hijau",
+     "n": "180 ÷ (8 × 5) = 4,5."
     }
    ],
    "key": 3,
-   "exp": "Bagi kenaikan dengan nilai tahun lalu. Utara: 27 ÷ 60 = <b>45%</b>, paling besar. Selatan bertambah paling banyak (28), tetapi persentasenya hanya 35%."
+   "exp": "Bagi hasil dengan jumlah orang × jam kerja. Merah: 147 ÷ (7 × 6) = 3,5; Biru: 390 ÷ (13 × 6) = 5; Hijau: 180 ÷ (8 × 5) = 4,5; Kuning: 432 ÷ (12 × 9) = 4; Ungu: 50 ÷ (4 × 5) = 2,5. Terbanyak <b>Biru</b>."
   },
-  "g1.tiu-cerita.1.66s": {
+  "g6.tiu-cerita.1.66s": {
    "cat": "Soal Cerita",
    "q": "Sebuah tas seharga Rp200.000 mendapat diskon 30%. Berapa harga yang harus dibayar?",
    "opts": [
@@ -1868,35 +1868,35 @@
    "key": 0,
    "exp": "Harga yang dibayar 70% dari Rp200.000, yaitu <b>Rp140.000</b>."
   },
-  "g1.tiu-cerita.2.69l": {
+  "g6.tiu-cerita.2.69l": {
    "cat": "Soal Cerita",
-   "q": "Seorang kurir berangkat dengan kecepatan 88 km/jam dan kembali lewat jalan yang sama dengan kecepatan 40 km/jam. Berapa kecepatan rata-rata pergi-pulang (km/jam)?",
+   "q": "Nilai rata-rata 4 peserta adalah 60. Nilai rata-rata 6 peserta lain adalah 70. Berapa rata-rata gabungannya?",
    "opts": [
     {
-     "t": "55",
-     "n": "Jawaban yang tepat."
-    },
-    {
-     "t": "60",
-     "n": ""
-    },
-    {
-     "t": "57",
+     "t": "67",
      "n": ""
     },
     {
      "t": "64",
-     "n": "Rata-rata biasa. Waktu tempuh pergi dan pulang berbeda."
+     "n": ""
     },
     {
-     "t": "53",
+     "t": "68",
      "n": ""
+    },
+    {
+     "t": "66",
+     "n": "Jawaban yang tepat."
+    },
+    {
+     "t": "65",
+     "n": "Jumlah peserta kedua kelompok tidak sama, jadi tidak bisa langsung dirata-rata."
     }
    ],
-   "key": 0,
-   "exp": "Jaraknya sama, waktunya berbeda: 2 × 88 × 40 ÷ (88 + 40) = <b>55</b> km/jam."
+   "key": 3,
+   "exp": "Jumlah nilai: 4 × 60 + 6 × 70 = 660. Dibagi 10 peserta = <b>66</b>."
   },
-  "g1.tel-kode.1.66s": {
+  "g6.tel-kode.1.66s": {
    "cat": "Kode Identik",
    "q": "Kode mana yang <b>persis sama</b> dengan ini?<div class=\"target\"><code class=\"kode\">8527-4643</code></div>",
    "opts": [
@@ -1924,7 +1924,7 @@
    "key": 1,
    "exp": "Bandingkan per potongan, bukan per karakter. Berhenti begitu menemukan satu perbedaan, lalu pindah ke pilihan berikutnya."
   },
-  "g1.tel-kode.2.69l": {
+  "g6.tel-kode.2.69l": {
    "cat": "Kode Identik",
    "q": "Kode mana yang <b>persis sama</b> dengan ini?<div class=\"target\"><code class=\"kode\">R4P-GZ2-AN5</code></div>",
    "opts": [
@@ -1952,7 +1952,7 @@
    "key": 4,
    "exp": "Bandingkan per potongan, bukan per karakter. Berhenti begitu menemukan satu perbedaan, lalu pindah ke pilihan berikutnya."
   },
-  "g1.tel-kode.3.6ce": {
+  "g6.tel-kode.3.6ce": {
    "cat": "Kode Identik",
    "q": "Berapa baris yang kedua kodenya <b>persis sama</b>?<div class=\"tbl\"><table class=\"t kodes\"><tbody><tr><th>1</th><td><code class=\"kode\">3CPA-S54K-NC9V</code></td><td><code class=\"kode\">3CPA-SS4K-NC9V</code></td></tr><tr><th>2</th><td><code class=\"kode\">FBE5-7Z6T-R9A6</code></td><td><code class=\"kode\">FBE5-7Z6T-R9A6</code></td></tr><tr><th>3</th><td><code class=\"kode\">P5N2-5372-68PM</code></td><td><code class=\"kode\">P5N2-5372-6BPM</code></td></tr><tr><th>4</th><td><code class=\"kode\">GA36-NKKK-333G</code></td><td><code class=\"kode\">GA36-NKKK-833G</code></td></tr><tr><th>5</th><td><code class=\"kode\">9ATP-UM9G-N74A</code></td><td><code class=\"kode\">9ATP-UM9G-N74A</code></td></tr></tbody></table></div>",
    "opts": [
@@ -1980,7 +1980,7 @@
    "key": 1,
    "exp": "2 baris sama. Yang berbeda: baris 1 (karakter ke-6 seharusnya 5, bukan S); baris 3 (karakter ke-10 seharusnya 8, bukan B); baris 4 (karakter ke-9 seharusnya 3, bukan 8)."
   },
-  "g1.tel-simbol.1.66s": {
+  "g6.tel-simbol.1.66s": {
    "cat": "Sandi Simbol",
    "q": "<div class=\"legend\" role=\"group\" aria-label=\"Kunci sandi\"><span><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"persegi dengan titik\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 4H20V20H4Z\" fill=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"2.6\"/></svg><b>1</b></span><span><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"lingkaran, separuh kiri hitam\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"none\"/><path d=\"M12 3a9 9 0 0 0 0 18Z\"/></svg><b>2</b></span><span><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"lingkaran, separuh kanan hitam\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"none\"/><path d=\"M12 3a9 9 0 0 1 0 18Z\"/></svg><b>3</b></span><span><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"tanda tambah\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3V21M3 12H21\" fill=\"none\"/></svg><b>4</b></span><span><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"panah ke kiri\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 12H4M11 5L4 12L11 19\" fill=\"none\"/></svg><b>5</b></span><span><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"lingkaran dengan titik\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"2.6\"/></svg><b>6</b></span><span><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"belah ketupat putih\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3L21 12L12 21L3 12Z\" fill=\"none\"/></svg><b>7</b></span><span><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"panah ke kanan\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 12H20M13 5L20 12L13 19\" fill=\"none\"/></svg><b>8</b></span><span><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"belah ketupat hitam\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3L21 12L12 21L3 12Z\"/></svg><b>9</b></span></div>Kode angka mana yang sesuai?<div class=\"symrow\"><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"lingkaran dengan titik\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"2.6\"/></svg><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"tanda tambah\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3V21M3 12H21\" fill=\"none\"/></svg><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"panah ke kiri\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 12H4M11 5L4 12L11 19\" fill=\"none\"/></svg></div>",
    "opts": [
@@ -2008,7 +2008,7 @@
    "key": 0,
    "exp": "Terjemahkan satu per satu dari kiri: <svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"lingkaran dengan titik\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"2.6\"/></svg> = 6, <svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"tanda tambah\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3V21M3 12H21\" fill=\"none\"/></svg> = 4, <svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"panah ke kiri\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 12H4M11 5L4 12L11 19\" fill=\"none\"/></svg> = 5. Hasilnya <b>645</b>."
   },
-  "g1.tel-simbol.2.69l": {
+  "g6.tel-simbol.2.69l": {
    "cat": "Sandi Simbol",
    "q": "<div class=\"legend\" role=\"group\" aria-label=\"Kunci sandi\"><span><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"panah ke kiri\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 12H4M11 5L4 12L11 19\" fill=\"none\"/></svg><b>1</b></span><span><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"segitiga ke atas\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 4L21 20H3Z\"/></svg><b>2</b></span><span><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"belah ketupat hitam\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3L21 12L12 21L3 12Z\"/></svg><b>3</b></span><span><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"tanda tambah\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3V21M3 12H21\" fill=\"none\"/></svg><b>4</b></span><span><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"lingkaran, separuh kiri hitam\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"none\"/><path d=\"M12 3a9 9 0 0 0 0 18Z\"/></svg><b>5</b></span><span><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"segitiga ke bawah\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20L3 4H21Z\"/></svg><b>6</b></span><span><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"lingkaran, separuh kanan hitam\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"none\"/><path d=\"M12 3a9 9 0 0 1 0 18Z\"/></svg><b>7</b></span><span><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"belah ketupat putih\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3L21 12L12 21L3 12Z\" fill=\"none\"/></svg><b>8</b></span><span><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"panah ke kanan\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 12H20M13 5L20 12L13 19\" fill=\"none\"/></svg><b>9</b></span></div>Kode angka mana yang sesuai?<div class=\"symrow\"><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"panah ke kiri\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 12H4M11 5L4 12L11 19\" fill=\"none\"/></svg><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"lingkaran, separuh kanan hitam\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"none\"/><path d=\"M12 3a9 9 0 0 1 0 18Z\"/></svg><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"segitiga ke atas\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 4L21 20H3Z\"/></svg><svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"segitiga ke bawah\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20L3 4H21Z\"/></svg></div>",
    "opts": [
@@ -2036,35 +2036,35 @@
    "key": 0,
    "exp": "Terjemahkan satu per satu dari kiri: <svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"panah ke kiri\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 12H4M11 5L4 12L11 19\" fill=\"none\"/></svg> = 1, <svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"lingkaran, separuh kanan hitam\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"none\"/><path d=\"M12 3a9 9 0 0 1 0 18Z\"/></svg> = 7, <svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"segitiga ke atas\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 4L21 20H3Z\"/></svg> = 2, <svg class=\"sym\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" role=\"img\" aria-label=\"segitiga ke bawah\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20L3 4H21Z\"/></svg> = 6. Hasilnya <b>1726</b>."
   },
-  "g1.num-tabel.2.cdk": {
+  "g6.num-tabel.2.cf0": {
    "cat": "Tabel dan Diagram",
-   "q": "<figure class=\"chart\"><figcaption>Pengunjung per lokasi (orang)</figcaption><svg viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"Diagram batang. Taman: 80, Museum: 40, Pantai: 24, Galeri: 36, Kebun: 20.\">\n      <line x1=\"30\" x2=\"320\" y1=\"140\" y2=\"140\" class=\"gl\"/><text x=\"26\" y=\"144\" text-anchor=\"end\">0</text><line x1=\"30\" x2=\"320\" y1=\"81\" y2=\"81\" class=\"gl\"/><text x=\"26\" y=\"85\" text-anchor=\"end\">40</text><line x1=\"30\" x2=\"320\" y1=\"22\" y2=\"22\" class=\"gl\"/><text x=\"26\" y=\"26\" text-anchor=\"end\">80</text>\n      <rect x=\"43.6\" y=\"22\" width=\"38\" height=\"118\" rx=\"3\" class=\"b\"/><text x=\"62.6\" y=\"17\" text-anchor=\"middle\" class=\"v\">80</text><text x=\"62.6\" y=\"157\" text-anchor=\"middle\">Taman</text><rect x=\"100.80000000000001\" y=\"81\" width=\"38\" height=\"59\" rx=\"3\" class=\"b\"/><text x=\"119.80000000000001\" y=\"76\" text-anchor=\"middle\" class=\"v\">40</text><text x=\"119.80000000000001\" y=\"157\" text-anchor=\"middle\">Museum</text><rect x=\"158\" y=\"104.6\" width=\"38\" height=\"35.400000000000006\" rx=\"3\" class=\"b\"/><text x=\"177\" y=\"99.6\" text-anchor=\"middle\" class=\"v\">24</text><text x=\"177\" y=\"157\" text-anchor=\"middle\">Pantai</text><rect x=\"215.20000000000002\" y=\"86.9\" width=\"38\" height=\"53.099999999999994\" rx=\"3\" class=\"b\"/><text x=\"234.20000000000002\" y=\"81.9\" text-anchor=\"middle\" class=\"v\">36</text><text x=\"234.20000000000002\" y=\"157\" text-anchor=\"middle\">Galeri</text><rect x=\"272.40000000000003\" y=\"110.5\" width=\"38\" height=\"29.5\" rx=\"3\" class=\"b\"/><text x=\"291.40000000000003\" y=\"105.5\" text-anchor=\"middle\" class=\"v\">20</text><text x=\"291.40000000000003\" y=\"157\" text-anchor=\"middle\">Kebun</text></svg></figure>Berapa persen bagian Lokasi Kebun dari keseluruhan?",
+   "q": "<figure class=\"chart pie\"><figcaption>Penjualan toko</figcaption><svg viewBox=\"0 -12 340 236\" role=\"img\" aria-label=\"Diagram lingkaran. Penjualan toko. Tas: 8%, Topi: 20%, Buku: 24%, Jaket: 12%, Sepatu: 36%.\"><path class=\"p0\" d=\"M170 104L170.0 30.0A74 74 0 0 1 205.6 39.2Z\"/><text x=\"191.6\" y=\"7.7\" text-anchor=\"middle\">Tas</text><text class=\"v\" x=\"191.6\" y=\"21.7\" text-anchor=\"middle\">8%</text><path class=\"p1\" d=\"M170 104L205.6 39.2A74 74 0 0 1 242.7 117.9Z\"/><text x=\"248.7\" y=\"66.0\" text-anchor=\"start\">Topi</text><text class=\"v\" x=\"248.7\" y=\"80.0\" text-anchor=\"start\">20%</text><path class=\"p2\" d=\"M170 104L242.7 117.9A74 74 0 0 1 160.7 177.4Z\"/><text x=\"221.1\" y=\"173.4\" text-anchor=\"start\">Buku</text><text class=\"v\" x=\"221.1\" y=\"187.4\" text-anchor=\"start\">24%</text><path class=\"p3\" d=\"M170 104L160.7 177.4A74 74 0 0 1 113.0 151.2Z\"/><text x=\"128.1\" y=\"179.2\" text-anchor=\"end\">Jaket</text><text class=\"v\" x=\"128.1\" y=\"193.2\" text-anchor=\"end\">12%</text><path class=\"p4\" d=\"M170 104L113.0 151.2A74 74 0 0 1 170.0 30.0Z\"/><text x=\"91.3\" y=\"66.0\" text-anchor=\"end\">Sepatu</text><text class=\"v\" x=\"91.3\" y=\"80.0\" text-anchor=\"end\">36%</text></svg></figure>Berapa derajat sudut juring untuk Topi?",
    "opts": [
     {
-     "t": "5%",
+     "t": "54°",
      "n": ""
     },
     {
-     "t": "25%",
-     "n": "Dibandingkan dengan nilai tertinggi, bukan dengan total."
+     "t": "20°",
+     "n": "Persentase bukan derajat. Satu lingkaran 360°, bukan 100°."
     },
     {
-     "t": "13%",
-     "n": ""
-    },
-    {
-     "t": "10%",
+     "t": "72°",
      "n": "Jawaban yang tepat."
     },
     {
-     "t": "7%",
-     "n": ""
+     "t": "288°",
+     "n": "Ini sudut sisanya."
+    },
+    {
+     "t": "36°",
+     "n": "Dihitung dari setengah lingkaran (180°)."
     }
    ],
-   "key": 3,
-   "exp": "Total: 80 + 40 + 24 + 36 + 20 = 200. 20 ÷ 200 = <b>10%</b>."
+   "key": 2,
+   "exp": "Satu lingkaran penuh 360° = 100%, jadi 1% = 3,6°. 20 × 3,6 = <b>72°</b>."
   },
-  "g1.log-tdd.2.cdk": {
+  "g6.log-tdd.2.cdk": {
    "cat": "Benar atau Salah: Urutan",
    "q": "Lima orang (Ayu, Fajar, Gita, Joko, Nanda) mengantre dalam satu baris. Posisi 1 adalah yang paling depan.<ul><li>Joko tepat di depan Gita.</li><li>Fajar berada di depan Nanda.</li><li>Gita berada di depan Fajar.</li><li>Ayu dan Fajar bersebelahan.</li></ul><p class=\"stmt\"><b>Pernyataan:</b> Ayu dan Nanda bersebelahan.</p>",
    "opts": [
@@ -2084,7 +2084,7 @@
    "key": 2,
    "exp": "Mulai dari aturan yang paling membatasi: “Joko tepat di depan Gita.” Masukkan aturan lain satu per satu, lalu coret yang melanggar. Tersisa 2 susunan (dari posisi 1):<ul><li>Joko, Gita, Ayu, Fajar, Nanda</li><li>Joko, Gita, Fajar, Ayu, Nanda</li></ul> Pernyataan itu berlaku di sebagian kemungkinan dan tidak di yang lain, jadi <b>tidak dapat ditentukan</b>."
   },
-  "g1.fig-matriks.2.cdk": {
+  "g6.fig-matriks.2.cdk": {
    "cat": "Matriks Gambar",
    "q": "Gambar mana yang melengkapi kotak kosong?<div class=\"mat\"><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"1 bintang hitam besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,18.5 58.3,38.5 80.0,40.3 63.5,54.4 68.5,75.5 50.0,64.2 31.5,75.5 36.5,54.4 20.0,40.3 41.7,38.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"2 persegi hitam besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"43.3,64.3 14.7,64.3 14.7,35.7 43.3,35.7\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"85.3,64.3 56.7,64.3 56.7,35.7 85.3,35.7\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"3 belah ketupat hitam besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,7.0 71.0,28.0 50.0,49.0 29.0,28.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"28.0,49.0 49.0,70.0 28.0,91.0 7.0,70.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"72.0,49.0 93.0,70.0 72.0,91.0 51.0,70.0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"1 persegi abu-abu besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"71.4,71.4 28.6,71.4 28.6,28.6 71.4,28.6\" fill=\"#9a9a9a\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"2 belah ketupat abu-abu besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"29.0,29.0 50.0,50.0 29.0,71.0 8.0,50.0\" fill=\"#9a9a9a\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"71.0,29.0 92.0,50.0 71.0,71.0 50.0,50.0\" fill=\"#9a9a9a\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"3 bintang abu-abu besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,7.0 55.6,20.4 70.0,21.5 59.0,30.9 62.3,45.0 50.0,37.5 37.7,45.0 41.0,30.9 30.0,21.5 44.4,20.4\" fill=\"#9a9a9a\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"28.0,49.0 33.6,62.4 48.0,63.5 37.0,72.9 40.3,87.0 28.0,79.5 15.7,87.0 19.0,72.9 8.0,63.5 22.4,62.4\" fill=\"#9a9a9a\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"72.0,49.0 77.6,62.4 92.0,63.5 81.0,72.9 84.3,87.0 72.0,79.5 59.7,87.0 63.0,72.9 52.0,63.5 66.4,62.4\" fill=\"#9a9a9a\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"1 belah ketupat putih besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"50.0,18.5 81.5,50.0 50.0,81.5 18.5,50.0\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"2 bintang putih besar\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><polygon points=\"29.0,29.0 34.6,42.4 49.0,43.5 38.0,52.9 41.3,67.0 29.0,59.5 16.7,67.0 20.0,52.9 9.0,43.5 23.4,42.4\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"71.0,29.0 76.6,42.4 91.0,43.5 80.0,52.9 83.3,67.0 71.0,59.5 58.7,67.0 62.0,52.9 51.0,43.5 65.4,42.4\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg><span class=\"qmark\">?</span></div>",
    "opts": [
@@ -2112,7 +2112,7 @@
    "key": 0,
    "exp": "Periksa ciri satu per satu. <b>Bentuk</b> muncul masing-masing sekali di setiap baris dan kolom; yang belum ada di baris 3: persegi. <b>Jumlah</b> mengikuti kolom; kolom 3: 3. <b>Warna</b> sama dalam satu baris; baris 3: putih."
   },
-  "g1.tiu-deret.2.ihj": {
+  "g6.tiu-deret.2.ihj": {
    "cat": "Deret",
    "q": "6, 8, 12, 18, 26, 36, …",
    "opts": [
@@ -2140,7 +2140,7 @@
    "key": 2,
    "exp": "Selisih antarsuku: 2, 4, 6, 8, 10. Selisih itu bertambah 2, jadi selisih berikutnya 12. 36 + 12 = <b>48</b>."
   },
-  "g1.ver-sinonim.2.cdk": {
+  "g6.ver-sinonim.2.cdk": {
    "cat": "Sinonim",
    "q": "Kata mana yang artinya paling dekat dengan <b class=\"word\">degradasi</b>?",
    "opts": [
@@ -2168,7 +2168,7 @@
    "key": 1,
    "exp": "<b>Degradasi</b> dan <b>kemerosotan</b> sama-sama berarti penurunan mutu atau derajat."
   },
-  "g1.tiu-deret.2.oli": {
+  "g6.tiu-deret.2.oli": {
    "cat": "Deret",
    "q": "D, E, G, J, N, …",
    "opts": [
@@ -2196,35 +2196,35 @@
    "key": 1,
    "exp": "Ubah huruf menjadi angka (A = 1): 4, 5, 7, 10, 14. Lompatannya bertambah: 1, 2, 3, 4, jadi berikutnya 5. 14 + 5 = 19, yaitu <b>S</b>."
   },
-  "g1.tiu-cerita.1.car": {
+  "g6.tiu-cerita.1.car": {
    "cat": "Soal Cerita",
-   "q": "Sebuah tas seharga Rp100.000 mendapat diskon 15%. Berapa harga yang harus dibayar?",
+   "q": "Nilai rata-rata 3 peserta adalah 85. Nilai rata-rata 2 peserta lain adalah 60. Berapa rata-rata gabungannya?",
    "opts": [
     {
-     "t": "Rp15.000",
-     "n": "Ini besar diskonnya, bukan harga setelah diskon."
-    },
-    {
-     "t": "Rp95.000",
-     "n": ""
-    },
-    {
-     "t": "Rp80.000",
-     "n": ""
-    },
-    {
-     "t": "Rp90.000",
-     "n": ""
-    },
-    {
-     "t": "Rp85.000",
+     "t": "75",
      "n": "Jawaban yang tepat."
+    },
+    {
+     "t": "74",
+     "n": ""
+    },
+    {
+     "t": "77",
+     "n": ""
+    },
+    {
+     "t": "76",
+     "n": ""
+    },
+    {
+     "t": "72,5",
+     "n": "Jumlah peserta kedua kelompok tidak sama, jadi tidak bisa langsung dirata-rata."
     }
    ],
-   "key": 4,
-   "exp": "Harga yang dibayar 85% dari Rp100.000, yaitu <b>Rp85.000</b>."
+   "key": 0,
+   "exp": "Jumlah nilai: 3 × 85 + 2 × 60 = 375. Dibagi 5 peserta = <b>75</b>."
   },
-  "g1.tiu-analogi.2.cdk": {
+  "g6.tiu-analogi.2.cdk": {
    "cat": "Analogi",
    "q": "<b class=\"word\">patung : pemahat</b><br>Pasangan mana yang hubungannya sama?",
    "opts": [
@@ -2252,35 +2252,35 @@
    "key": 4,
    "exp": "Buat kalimat: patung adalah hasil karya pemahat. Dengan pola yang sama, <b>lukisan adalah hasil karya pelukis</b>."
   },
-  "g1.num-tabel.1.car": {
+  "g6.num-tabel.1.cbu": {
    "cat": "Tabel dan Diagram",
-   "q": "<div class=\"tbl\"><table class=\"t num\"><caption>Produksi per pabrik (ton)</caption><thead><tr><th>Pabrik</th><th>T1</th><th>T2</th><th>T3</th><th>T4</th></tr></thead><tbody><tr><th>P</th><td>45</td><td>50</td><td>30</td><td>120</td></tr><tr><th>Q</th><td>55</td><td>110</td><td>115</td><td>95</td></tr><tr><th>R</th><td>95</td><td>80</td><td>40</td><td>35</td></tr><tr><th>S</th><td>90</td><td>20</td><td>30</td><td>110</td></tr></tbody></table></div>T1 sampai T4 adalah triwulan. Berapa total Pabrik R dalam setahun?",
+   "q": "<figure class=\"chart\"><figcaption>Produksi per pabrik (ton)</figcaption><svg viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"Diagram batang. P: 40, Q: 45, R: 55, S: 90, T: 25.\">\n      <line x1=\"30\" x2=\"320\" y1=\"140\" y2=\"140\" class=\"gl\"/><text x=\"26\" y=\"144\" text-anchor=\"end\">0</text><line x1=\"30\" x2=\"320\" y1=\"81\" y2=\"81\" class=\"gl\"/><text x=\"26\" y=\"85\" text-anchor=\"end\">50</text><line x1=\"30\" x2=\"320\" y1=\"22\" y2=\"22\" class=\"gl\"/><text x=\"26\" y=\"26\" text-anchor=\"end\">100</text>\n      <rect x=\"43.6\" y=\"92.8\" width=\"38\" height=\"47.2\" rx=\"3\" class=\"b\"/><text x=\"62.6\" y=\"87.8\" text-anchor=\"middle\" class=\"v\">40</text><text x=\"62.6\" y=\"157\" text-anchor=\"middle\">P</text><rect x=\"100.80000000000001\" y=\"86.9\" width=\"38\" height=\"53.099999999999994\" rx=\"3\" class=\"b\"/><text x=\"119.80000000000001\" y=\"81.9\" text-anchor=\"middle\" class=\"v\">45</text><text x=\"119.80000000000001\" y=\"157\" text-anchor=\"middle\">Q</text><rect x=\"158\" y=\"75.1\" width=\"38\" height=\"64.9\" rx=\"3\" class=\"b\"/><text x=\"177\" y=\"70.1\" text-anchor=\"middle\" class=\"v\">55</text><text x=\"177\" y=\"157\" text-anchor=\"middle\">R</text><rect x=\"215.20000000000002\" y=\"33.8\" width=\"38\" height=\"106.2\" rx=\"3\" class=\"b\"/><text x=\"234.20000000000002\" y=\"28.799999999999997\" text-anchor=\"middle\" class=\"v\">90</text><text x=\"234.20000000000002\" y=\"157\" text-anchor=\"middle\">S</text><rect x=\"272.40000000000003\" y=\"110.5\" width=\"38\" height=\"29.5\" rx=\"3\" class=\"b\"/><text x=\"291.40000000000003\" y=\"105.5\" text-anchor=\"middle\" class=\"v\">25</text><text x=\"291.40000000000003\" y=\"157\" text-anchor=\"middle\">T</text></svg></figure>Berapa rata-rata kelima nilai itu?",
    "opts": [
     {
-     "t": "255",
+     "t": "53",
      "n": ""
     },
     {
-     "t": "240",
+     "t": "56",
      "n": ""
     },
     {
-     "t": "260",
+     "t": "49",
      "n": ""
     },
     {
-     "t": "250",
+     "t": "51",
      "n": "Jawaban yang tepat."
     },
     {
-     "t": "215",
-     "n": "Menjumlahkan kolom, bukan baris."
+     "t": "45",
+     "n": "Ini nilai tengah, bukan rata-rata."
     }
    ],
    "key": 3,
-   "exp": "Jumlahkan satu baris: 95 + 80 + 40 + 35 = <b>250</b>."
+   "exp": "(40 + 45 + 55 + 90 + 25) ÷ 5 = 255 ÷ 5 = <b>51</b>."
   },
-  "g1.tiu-analitis.2.cdk": {
+  "g6.tiu-analitis.2.cdk": {
    "cat": "Urutan",
    "q": "Lima orang (Bimo, Citra, Dewa, Intan, Laras) mengantre dalam satu baris. Posisi 1 adalah yang paling depan.<ul><li>Dewa berada di depan Intan.</li><li>Bimo tepat di depan Intan.</li><li>Ada tepat dua orang di antara Citra dan Intan.</li><li>Citra berada di depan Laras.</li></ul>Pernyataan mana yang <b>pasti benar</b>?",
    "opts": [
@@ -2308,7 +2308,7 @@
    "key": 4,
    "exp": "Mulai dari aturan yang paling membatasi: “Ada tepat dua orang di antara Citra dan Intan.” Masukkan aturan lain satu per satu, lalu coret yang melanggar. Tersisa 2 susunan (dari posisi 1):<ul><li>Citra, Dewa, Bimo, Intan, Laras</li><li>Dewa, Citra, Laras, Bimo, Intan</li></ul>"
   },
-  "g1.ver-antonim.2.cdk": {
+  "g6.ver-antonim.2.cdk": {
    "cat": "Antonim",
    "q": "Kata mana yang artinya <b>berlawanan</b> dengan <b class=\"word\">ekspansi</b>?",
    "opts": [
@@ -2336,7 +2336,7 @@
    "key": 1,
    "exp": "<b>Ekspansi</b> berarti proses menjadi lebih besar. Lawannya adalah <b>penyusutan</b>."
   },
-  "g1.tiu-figural-serial.2.cdk": {
+  "g6.tiu-figural-serial.2.cdk": {
    "cat": "Seri Gambar",
    "q": "Gambar mana yang melanjutkan seri ini?<div class=\"figseq\"><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"titik di kanan atas, 1 garis\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"84\" cy=\"16\" r=\"7\" fill=\"#111\"/><path d=\"M50 42v16\" stroke=\"#111\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"titik di kiri atas, 2 garis\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"16\" cy=\"16\" r=\"7\" fill=\"#111\"/><path d=\"M46 42v16\" stroke=\"#111\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><path d=\"M54 42v16\" stroke=\"#111\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"titik di kiri bawah, 3 garis\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"16\" cy=\"84\" r=\"7\" fill=\"#111\"/><path d=\"M42 42v16\" stroke=\"#111\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><path d=\"M50 42v16\" stroke=\"#111\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><path d=\"M58 42v16\" stroke=\"#111\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg><svg class=\"fig \" viewBox=\"0 0 100 100\" width=\"84\" height=\"84\" role=\"img\" aria-label=\"titik di kanan bawah, 4 garis\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" fill=\"#fff\" stroke=\"#9aa6b8\" stroke-width=\"2\" rx=\"4\"/><circle cx=\"84\" cy=\"84\" r=\"7\" fill=\"#111\"/><path d=\"M38 42v16\" stroke=\"#111\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><path d=\"M46 42v16\" stroke=\"#111\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><path d=\"M54 42v16\" stroke=\"#111\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><path d=\"M62 42v16\" stroke=\"#111\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg><span class=\"qmark\">?</span></div>",
    "opts": [

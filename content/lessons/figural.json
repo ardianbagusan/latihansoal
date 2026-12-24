@@ -268,7 +268,7 @@
   "id": "fig-kelompok",
   "sub": null,
   "title": "Mengelompokkan dengan Aturan Tersembunyi",
-  "mins": 9,
+  "mins": 12,
   "goal": "Menemukan ciri yang membedakan dua kelompok gambar.",
   "sections": [
    {
@@ -306,6 +306,59 @@
      {
       "t": "trap",
       "html": "Ciri yang cocok di tiga dari empat gambar bukan aturan. Aturan harus cocok di <b>semua</b> gambar."
+     }
+    ]
+   },
+   {
+    "h": "Simbol yang menipu",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Di soal sulit, sering ada simbol mencolok yang hanya muncul di satu kelompok, misalnya spiral. Simbol itu juga ada di gambar uji, seolah-olah menunjukkan jawabannya."
+     },
+     {
+      "t": "trap",
+      "html": "Periksa apakah simbol itu ada di <b>keempat</b> gambar. Kalau hanya ada di tiga gambar, itu bukan aturan, seberapa pun mencoloknya."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Yang dihitung",
+       "Contohnya"
+      ],
+      "rows": [
+       [
+        "Jenis garis",
+        "Lengkung (spiral, gelombang, busur) atau patah (zigzag, silang, tangga)"
+       ],
+       [
+        "Sifat bersama",
+        "Semua yang melengkung, termasuk lingkaran"
+       ],
+       [
+        "Perbandingan",
+        "Hitam lebih banyak daripada putih, atau garis sama banyak dengan bentuk"
+       ],
+       [
+        "Letak",
+        "Berapa benda di dalam bingkai, berapa yang di luar"
+       ]
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Spiral yang menyesatkan",
+      "problem": "Tiga dari empat gambar Kelompok A punya spiral, dan Kelompok B tidak punya sama sekali. Setiap gambar A punya 1 garis patah, setiap gambar B punya 2 garis patah. Gambar uji punya spiral dan 2 garis patah.",
+      "steps": [
+       "Spiral tidak ada di satu gambar Kelompok A, jadi itu bukan aturan.",
+       "Jumlah garis patah selalu 1 di A dan selalu 2 di B. Ini berlaku di semua gambar.",
+       "Gambar uji punya 2 garis patah."
+      ],
+      "answer": "<b>Kelompok B</b>, walaupun ada spiralnya."
+     },
+     {
+      "t": "key",
+      "html": "Mulai dari ciri yang paling <b>membosankan</b>: jumlah garis, jumlah hitam, letak. Ciri yang paling mencolok biasanya justru pengecoh."
      }
     ]
    },

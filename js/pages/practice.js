@@ -23,7 +23,7 @@
     for (let k = 0; k < n * 6 && out.length < n; k++) {
       const c = topics.length > 1 ? topics.filter((t) => t !== last) : topics; let r = U.rnd() * c.reduce((s, t) => s + weight(t), 0), tp = c[0];
       for (const t of c) { r -= weight(t); if (r <= 0) { tp = t; break; } }
-      const q = SL.bank.pickFor([tp], tp.startsWith("mem-") ? 1 : 4).find((x) => !seen.has(x.sig || x.id)); if (q) { out.push(q); seen.add(q.sig || q.id); last = tp; }
+      const q = SL.bank.pickFor([tp], tp.startsWith("mem-") || SL.topics[tp].gen ? 1 : 4).find((x) => !seen.has(x.sig || x.id)); if (q) { out.push(q); seen.add(q.sig || q.id); last = tp; }
     }
     return out;
   }

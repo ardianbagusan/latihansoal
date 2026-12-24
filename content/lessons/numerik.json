@@ -415,7 +415,7 @@
   "id": "num-tabel",
   "sub": null,
   "title": "Tabel dan Diagram",
-  "mins": 10,
+  "mins": 16,
   "goal": "Membaca data dengan cepat, lalu memilih hitungan yang tepat.",
   "sections": [
    {
@@ -501,6 +501,97 @@
     ]
    },
    {
+    "h": "Diagram lingkaran",
+    "blocks": [
+     {
+      "t": "key",
+      "html": "Satu lingkaran penuh = <b>100%</b> = <b>360°</b>. Jadi 1% = 3,6°, dan 10% = 36°."
+     },
+     {
+      "t": "list",
+      "items": [
+       "Ada bagian yang tidak ditulis? Kurangi 100% dengan semua bagian yang diketahui.",
+       "Diketahui jumlah satu bagian? Cari dulu nilai 1%, lalu kalikan.",
+       "Yang ditulis jumlahnya, bukan persennya? Jumlahkan semua bagian, lalu bagi: bagian ÷ total × 100%.",
+       "Ada dua lingkaran? Periksa <b>jumlah seluruhnya</b>. Juring yang lebih besar belum tentu jumlahnya lebih banyak."
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Dari satu bagian ke bagian lain",
+      "problem": "Bagian buku 20% dan bagian tas 35%. Buku terjual 80 unit. Berapa tas yang terjual?",
+      "steps": [
+       "1% = 80 ÷ 20 = 4 unit.",
+       "Tas: 35 × 4."
+      ],
+      "answer": "<b>140 unit</b>."
+     },
+     {
+      "t": "trap",
+      "html": "Jangan membandingkan dua lingkaran hanya dari besar juringnya. 25% dari 800 lebih banyak daripada 40% dari 400."
+     }
+    ]
+   },
+   {
+    "h": "Soal yang butuh beberapa langkah",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Soal sulit biasanya tidak memakai rumus baru. Yang membuatnya sulit adalah <b>langkah tambahan</b> dan angka yang terlihat seperti jawaban."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Jenis",
+       "Langkahnya",
+       "Jebakannya"
+      ],
+      "rows": [
+       [
+        "Jumlah × harga",
+        "Kalikan setiap baris, baru urutkan",
+        "Memilih yang jumlahnya atau harganya terbesar"
+       ],
+       [
+        "Persentase dengan total berbeda",
+        "Ubah dulu ke jumlah nyata",
+        "Mengurangkan persentasenya langsung"
+       ],
+       [
+        "Margin",
+        "(pendapatan − biaya) ÷ pendapatan",
+        "Memilih yang untungnya paling besar"
+       ],
+       [
+        "Perubahan total",
+        "Hitung tambahan dan pengurangan dalam angka, lalu bagi total",
+        "Menjumlahkan persentase"
+       ],
+       [
+        "Nilai yang hilang",
+        "Rata-rata × banyak data, lalu kurangi yang diketahui",
+        "Berhenti setelah menemukan nilainya"
+       ]
+      ]
+     },
+     {
+      "t": "ex",
+      "title": "Porsi turun, jumlah naik",
+      "problem": "Tahun lalu 30% dari 500 unit adalah minuman. Tahun ini 25% dari 800 unit adalah minuman. Penjualan minuman naik atau turun?",
+      "steps": [
+       "Tahun lalu: 30% × 500 = 150 unit.",
+       "Tahun ini: 25% × 800 = 200 unit.",
+       "Bandingkan jumlahnya, bukan persentasenya."
+      ],
+      "answer": "<b>Naik 50 unit</b>, walaupun porsinya turun."
+     },
+     {
+      "t": "key",
+      "html": "Sebelum menghitung, tulis satu kalimat: “yang ditanya adalah … dibagi …”. Kalimat itu mencegah sebagian besar salah langkah."
+     }
+    ]
+   },
+   {
     "h": "Latihan tanpa batas",
     "blocks": [
      {
@@ -522,7 +613,7 @@
   "id": "num-matriks",
   "sub": null,
   "title": "Matriks Angka",
-  "mins": 8,
+  "mins": 10,
   "goal": "Menemukan aturan yang menghubungkan angka dalam kotak 3×3.",
   "sections": [
    {
@@ -571,6 +662,34 @@
      {
       "t": "tip",
       "html": "Kalau hasil kali “hampir” cocok, lihat selisihnya. Selisih yang sama di dua baris adalah petunjuk."
+     }
+    ]
+   },
+   {
+    "h": "Kalau tanda tanyanya bukan di ujung",
+    "blocks": [
+     {
+      "t": "p",
+      "html": "Tanda tanya bisa berada di mana saja. Caranya tetap sama: temukan aturan dari <b>dua baris yang lengkap</b>, lalu pakai di baris yang kosong."
+     },
+     {
+      "t": "ex",
+      "title": "Hitung mundur",
+      "problem": "<table class=\"nm\"><tbody><tr><td>3</td><td>4</td><td>14</td></tr><tr><td>5</td><td>?</td><td>32</td></tr><tr><td>2</td><td>7</td><td>16</td></tr></tbody></table>",
+      "steps": [
+       "Baris 1: 3 × 4 = 12, kurang 2 dari 14. Coba a × b + 2.",
+       "Baris 3: 2 × 7 + 2 = 16. Cocok.",
+       "Baris 2: 5 × ? + 2 = 32, jadi 5 × ? = 30."
+      ],
+      "answer": "<b>6</b>."
+     },
+     {
+      "t": "key",
+      "html": "Saat menghitung mundur, kerjakan dari langkah <b>terakhir</b>: kalau aturannya kali lalu tambah, maka kurangi dulu, baru bagi."
+     },
+     {
+      "t": "tip",
+      "html": "Setelah dapat jawabannya, masukkan kembali ke barisnya. Pemeriksaan ini hanya butuh beberapa detik."
      }
     ]
    },
